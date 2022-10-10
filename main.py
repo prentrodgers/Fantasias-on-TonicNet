@@ -21,13 +21,15 @@ if len(sys.argv) > 1:
         TonicNet_sanity_test(num_batches=1, train_emb_freq=1)
 
     elif sys.argv[1] in ['--sample', '-s']:
-        x = sample_TonicNet_random(load_path='eval/TonicNet_epoch-56_loss-0.328_acc-90.750.pt', temperature=1.0)
+      #   x = sample_TonicNet_random(load_path='eval/TonicNet_epoch-56_loss-0.328_acc-90.750.pt', 
+        x = sample_TonicNet_random(load_path='eval/TonicNet_epoch-58_loss-0.322_acc-90.745.pt', 
+        temperature=1.0)
         indices_to_stream(x)
         smooth_rhythm()
 
     elif sys.argv[1] in ['--eval_nn', '-e']:
         eval_on_test_set(
-            'eval/TonicNet_epoch-58_loss-0.317_acc-90.928.pt',
+            'eval/TonicNet_epoch-58_loss-0.322_acc-90.745.pt',
             TonicNet(nb_tags=98, z_dim=32, nb_layers=3, nb_rnn_units=256, dropout=0.0),
             CrossEntropyTimeDistributedLoss(), set='test', notes_only=True)
 

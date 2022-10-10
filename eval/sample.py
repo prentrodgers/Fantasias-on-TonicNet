@@ -73,8 +73,7 @@ def sample_TonicNet_random(load_path, max_tokens=2999, temperature=1.0):
 
         next_inst = inst_conv_dict[(i + 1) % 5]
 
-        print("")
-        print(i + 1)
+      #   print(f'{i + 1}',end = '\t')
 
         if current_token_dict[next_inst] == token:
             pos_dict[next_inst] += 1

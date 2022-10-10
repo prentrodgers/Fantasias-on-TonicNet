@@ -1,0 +1,148 @@
+Improving Polyphonic Music Models with Feature-Rich Encoding
+14 Sep 2020 ·  Omar Peracha
+Paper: https://paperswithcode.com/paper/improving-polyphonic-music-models-with
+Code: https://github.com/omarperacha/TonicNet
+TonicNet, a GRU-based model trained to initially predict the chord at a given time-step before then predicting the notes of each voice at that time-step, in contrast with the typical approach of predicting only the notes. We then evaluate TonicNet on the canonical JSB Chorales dataset and obtain state-of-the-art results.
+Someone else's version https://github.com/AI-Guru/tonicnet
+He also conducted experiments on a Transformer encoder with input masking. Trained to first predict the chord, and then to predict the notes of each voice seemed to improve the performance. Results improve when more musical information is contained in the sequence being predicted. TonicNet is an order of magnitude smaller than Music Transformer, with lower validation set loss on the JSB chorales than reported by Huang. 
+Smaller, faster, better: I like that.
+Refers to C. Huang, A. Vaswani, J. Uszkoreit, N. Shazeer, I. Simon, C. Hawthorne, A. Dai, M. Hoffman, M. Dinculescu and D. Eck, “Music Transformer”, arXiv:1809.04281 [cs], 2018
+"The Transformer and its derived architectures have been popular choices for more recent polyphonic music models, and are emerging as strong alternatives to RNNs more broadly due to the self-attention mechanism demonstrating great effectiveness at capturing long-term dependencies in training data [7]. Music Transformer adds a novel relative attention mechanism to the vanilla Transformer and is evaluated on the JSB chorales dataset. LakhNES [4] uses the Transformer-XL architecture [16] and is pretrained on a large corpus of four-part music before being fine-tuned on the NES Music Database [17]"
+"In the method proposed in this paper, chords are in fact must be predicted along with the other four voices, rather than being used as a secondary conditioning input."
+I wonder if he limited his source files to the 32 1/16th note time steps. Nope.
+Both coconet and DeepBach "require the length of the sample in time-steps to be preset in order to facilitate the orderless Gibbs-like sampling methods used." I would like to get rid of that restriction, and allow longer sections to be generated, not just concatenated together.
+"We include chords in our encoding. We first derive the chords for each 16th-note time-step by analysing the pitches of the four voices at said time-steps, using the music21 chord module. We then create a single ordered sequence for each sample in the form C0, S0, B0, A0, T0, C1, S1, B1, A1, T1..." Chord, Soprano, Bass, Alto, Tenor at each time step. N is number of time steps in the sample. "The longest sequence observed in the dataset is 2,881 tokens in length."
+MIDI # 37 - C# - was never observed. That's interesting. 
+Set of 98 possible tokens: 
+      MIDI values 36 through 81 represent 46 note classes, plus rest and end = 48 note classes. 
+      50 chord classes: 12 major, 12 minor, 12 dimished, 12 augmented, other, chord rest.
+He also tracks the number of repetitions of a note, which to me is basically how long it is held. He calls those Z-inputs. 
+Data Augmentation:
+      - transpose all pieces as many times as possible while keeping pitches within the 36 - 81 range, plus not outside the natural vocal range of the voice-type in which it appears. Total training samples to 1,968
+      - Crude conversion of all major pieces to minor and visa versa, only touching the 3rd, 6th, and 7th. This had negligible impact on model performance, hurt training time, harmed sample quality.
+Input: concatenation of: chord, 4 MIDI numbers, Z-input. Converted to one-hot encoding. 
+Model: Training on the transposed dataset took roughly 3.25hrs on a T4 Tensor Core GPU. So I can expect 30 hours or so on the HP800.
+--------------------------------------------
+Ran the training code for about 30 hours, and it ended at around 59 epochs. It saved the result after 57 epochs as 
+      eval/TonicNet_epoch-57_loss-0.325_acc-90.756.pt. 
+      I had the change the source code of main.py as shown:
+      elif sys.argv[1] in ['--sample', '-s']:
+            #   x = sample_TonicNet_random(load_path='eval/TonicNet_epoch-56_loss-0.328_acc-90.750.pt', temperature=1.0)
+            x = sample_TonicNet_random(load_path='eval/TonicNet_epoch-57_loss-0.325_acc-90.756.pt', temperature=1.0)
+            # 
+            indices_to_stream(x)
+            smooth_rhythm()
+
+      elif sys.argv[1] in ['--eval_nn', '-e']:
+            eval_on_test_set(
+                  # 'eval/TonicNet_epoch-58_loss-0.317_acc-90.928.pt',
+                  'eval/TonicNet_epoch-57_loss-0.325_acc-90.756.pt',
+                  TonicNet(nb_tags=98, z_dim=32, nb_layers=3, nb_rnn_units=256, dropout=0.0),
+                  CrossEntropyTimeDistributedLoss(), set='test', notes_only=True)
+      I ran  the evaluation code:
+            python main.py --eval_nn
+      loaded params from eval/TonicNet_epoch-57_loss-0.325_acc-90.756.pt
+
+      TonicNet(
+      (embedding): Embedding(98, 256)
+      (pos_emb): Embedding(64, 0)
+      (z_embedding): Embedding(80, 32)
+      (dropout_i): VariationalDropout()
+      (rnn): GRU(288, 256, num_layers=3, batch_first=True)
+      (dropout_o): VariationalDropout()
+      (hidden_to_tag): Linear(in_features=288, out_features=98, bias=False)
+      )
+                  [1] loss: 0.209, acc: 93.969
+                  [2] loss: 0.276, acc: 91.837
+                  [3] loss: 0.187, acc: 94.770                 
+                  ...
+                  [72] loss: 0.159, acc: 94.817
+                  [73] loss: 0.159, acc: 95.417
+                  [74] loss: 0.277, acc: 91.582
+                  [75] loss: 0.230, acc: 94.231
+                  [76] loss: 0.243, acc: 93.648
+                  [77] loss: 0.151, acc: 95.330
+
+      Then ran the sample:
+            python main.py --sample
+      ...
+      239
+      ending
+      SAVED sample to ./eval/sample.mid
+      SAVED rhythmically 'smoothed' sample to ./eval/sample_smoothed.mid
+      That one was barely 4 measuers. Ran it again and it went up to 1264, 16 measures
+      sample_smoothed.mid was pretty good.
+      The sample.mid was all 1/16 notes repeated. Interesting.
+      Another one ended after 199, only three measures.
+I'm wondering if I could insist that the generated chorale be over a certain length? 
+      find /var/home/prent/Dropbox/Tutorials/TonicNet -name "*.py" -exec grep -Hni "sample_TonicNet_random" {} \;
+I found it here: eval/sample.py
+I wonder what the temperature does? Read the paper.  It doesn't say. I think it has something to do with the degree of randomness. 
+
+-----------------------------------------------------------
+JS Fake Chorales: a Synthetic Dataset of Polyphonic Music with Human Annotation
+Paper: https://arxiv.org/pdf/2107.10388v4.pdf
+Code: https://github.com/omarperacha/TonicNet
+More code: https://github.com/omarperacha/js-fakes
+Web page: https://omarperacha.github.io/make-js-fake/ - generates a fake ch00orale while you wait.
+3/31/2022 
+Omar A. Peracha Humtap, Inc. London, U.K. omar@humtap.com
+Synthetic Bach Chorales JS Fake Chorales. Uses an algorithm called KS_Chorus.
+They discuss TonicNet, which can create chorales from original Bach input chorales. They feed their Synthetic Chorales into TonicNet, and it creates new synthetic chorales not significantly different from ones that were created from actual Bach chorale input. Mentions MusicBERT
+He also created the TonicNet paper, which is used in JS Fake Chorales.
+Video lecture: https://program.ismir2020.net/poster_2-01.html (click on the video button)
+I'm trying to read the saved file from the  https://github.com/omarperacha/js-fakes git hub. I cloned it into the Tuturials as js-fakes but I'm struggling. js-fakes-16thSeparated.npz is a pickle file. I read it in, and found that it's a dictionary with 'pitches' and 'chords' as keys. Then if I iterate over pitches, I get sequences of from 112 to 520 notes. But how do I translate those into SATB? 
+He says: "If a voice is silent at a given time step, its pitch is -1." But I'm not finding any -1. I searched every sequence and there are no -1's . Maybe zero? Lots of zeros. That's because you were looking at 'chords' not 'pitches'. Don't get stuck on stupid.
+
+If I compare the pickle dictionary 'chords' file #5, the shortest chorale at 112 notes, with the midi file called 5.mid, I see no relationship between the pickle file #5 and 5.mid. 5.mid is 7 measures. If we count each measure as 4 quarter notes, 16 1/16th notes, 16*7 = 112 time steps. Is there another place where the other 3 voices are represented? And what do the numbers represent.  3,  3,  3,  3,  3,  3,  3,  3,  starts and ends it. If I switch to looking at jsf['pitches'][5] then I see the four voices across 112 time steps. The pitches look right. 
+
+------------------------------------
+7/5/22 To do today:
+      Now that I've found the chorale arrays inside the jsb['pitches'][chorale_num], how can I send them through the python codes to evaluate them. Start there.
+      Interesting results. The longest is number 176.mid, which has a very long held note. It looks to be an anomoly. 
+      The other longer pieces are all very good. 
+      I also used music21 to find the key it's in. 
+      I chose (cherry pick, you might say) only those chorales of last time step of 50,000 (over half are that long) amd class entropy of more than 3.0. I get 106 files, out of the 500 in the set. After all, I only need a few. 
+      The plan is to read in a MIDI file and use that as the basis for my modifications.
+------------------
+7/14/22 Tried the training again starting yesterday. 
+      Last saved model:
+      SAVED MODEL TO: eval/TonicNet_epoch-42_loss-0.329_acc-90.598.pt
+      Beginning EPOCH 46
+      Last time it made it to 59 before failing. Who knows if it makes a difference.
+      What is amazing is that the model is only 4.9MB, compared to the coconet model at 1.6 GB, 99.69% smaller. 0.31% the size of coconet model. Amazing. Much smaller, and we could argue better results. 
+      But it doesn't support sending "seed" chorales into the model. From the Feb 2020 paper by Peracha: 
+      "Both DeepBach and COCONET [6] are trained with the primary goal of completing partially-filled musical scores, for example harmonising a given melody, though both areable to generate entire four-voice samples from an empty or  randomly-initialised score."
+      "Theoretically one could fix the chords or the notes of a given voice when sampling from TonicNet by ignoring predicted output for the relevant part, instead using the token from the corresponding time-step of the fixed sequence as input to the model at the next time-step. However, this kind of forced sampling has not been tested empirically and so sample quality under these conditions can-not be attested."
+      On the remaining problem with time_step data modeling: "A partial workaround to lack of repeated note boundaries during sampling is to simply tie together consecutive occurrences of the same pitch in a voice, which we refer to as rhythmic ’smoothing’, however this inevitably sacrifices some rhythmic integrity of the original chorales."
+      Plus, your smoothing algorithm doesn't work. 
+----------------------
+7/15/22 To do today:
+      finished train phase [60] loss: 0.284, acc: 91.338
+
+                  PHASE: val
+                        [50] loss: 0.316, acc: 91.019
+                  finished val phase [60] loss: 0.322, acc: 90.762
+
+                  time: 31m 40s 
+
+                  LOSS DID NOT IMPROVE FROM 0.322 
+
+            Beginning EPOCH 61
+
+                  PHASE: train
+            Traceback (most recent call last):
+            File "/home/prent/Dropbox/Tutorials/TonicNet/main.py", line 12, in <module>
+            train_TonicNet(3000, shuffle_batches=1, train_emb_freq=1, load_path='')
+            File "/home/prent/Dropbox/Tutorials/TonicNet/train/train_nn.py", line 161, in train_TonicNet
+            scheduler.step()
+            File "/home/prent/miniconda3/envs/gym/lib/python3.9/site-packages/torch/optim/lr_scheduler.py", line 152, in step
+            values = self.get_lr()
+            File "/home/prent/Dropbox/Tutorials/TonicNet/train/external.py", line 360, in get_lr
+            raise ValueError("Tried to step {} times. The specified number of total steps is {}"
+            ValueError: Tried to step 113522 times. The specified number of total steps is 113520
+            ​      
+      Last saved model step: eval/TonicNet_epoch-58_loss-0.322_acc-90.745.pt
+-----------------------
+7/26/22 Notes. I had a jupyter notebook that generated 500 chorales, and the associated numpy chorale structures. What happened to it? I must have deleted those cells sometime between 7/15 and 7/24. I need to go back to Dropbox and download versions from that time. What is the date of the TonicNet/eval/midi_samples directory? 7/15/22. So if I grab the notebook from 7/15 I should be good.
+------------------------------
