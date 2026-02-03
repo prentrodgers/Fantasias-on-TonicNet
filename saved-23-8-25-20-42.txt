@@ -1,0 +1,122 @@
+numpy_dir = '/home/prent/Dropbox/Tutorials/TonicNet/Archive/opt'
+tonal_diamond.shape = (469, 3)
+Testing build_straw_man_chord_sa_greedy on bwv253 (all chords)
+Temperature: 0.5
+
+Results for bwv253:
+Total chords processed: 58
+Pitch class mismatches: 0
+Total time: 0.306s (avg: 0.005s per chord)
+Initial scores - mean: 342.4, median: 203.5
+Final scores - mean: 54.8, median: 45.0
+Average improvement: 287.7
+Testing build_straw_man_chord_sa_greedy on bwv254 (all chords)
+Temperature: 0.5
+
+Results for bwv254:
+Total chords processed: 76
+Pitch class mismatches: 0
+Total time: 0.507s (avg: 0.007s per chord)
+Initial scores - mean: 1974.3, median: 2217.0
+Final scores - mean: 66.3, median: 47.0
+Average improvement: 1908.1
+Testing build_straw_man_chord_sa_greedy on bwv255 (all chords)
+Temperature: 0.5
+
+Results for bwv255:
+Total chords processed: 43
+Pitch class mismatches: 0
+Total time: 0.241s (avg: 0.006s per chord)
+Initial scores - mean: 1946.0, median: 2217.0
+Final scores - mean: 55.5, median: 45.0
+Average improvement: 1890.5
+Testing build_straw_man_chord_sa_greedy on bwv256 (all chords)
+Temperature: 0.5
+
+Results for bwv256:
+Total chords processed: 71
+Pitch class mismatches: 0
+Total time: 0.365s (avg: 0.005s per chord)
+Initial scores - mean: 1800.4, median: 2217.0
+Final scores - mean: 66.1, median: 47.0
+Average improvement: 1734.3
+Testing build_straw_man_chord_sa_greedy on bwv257 (all chords)
+Temperature: 0.5
+
+Results for bwv257:
+Total chords processed: 67
+Pitch class mismatches: 0
+Total time: 0.326s (avg: 0.005s per chord)
+Initial scores - mean: 1621.7, median: 1387.0
+Final scores - mean: 70.5, median: 47.0
+Average improvement: 1551.2
+Testing build_straw_man_chord_sa_greedy on bwv258 (all chords)
+Temperature: 0.5
+
+Results for bwv258:
+Total chords processed: 62
+Pitch class mismatches: 0
+Total time: 0.335s (avg: 0.005s per chord)
+Initial scores - mean: 1815.0, median: 2217.0
+Final scores - mean: 72.9, median: 47.0
+Average improvement: 1742.0
+Testing build_straw_man_chord_sa_greedy on bwv259 (all chords)
+Temperature: 0.5
+
+Results for bwv259:
+Total chords processed: 83
+Pitch class mismatches: 0
+Total time: 0.409s (avg: 0.005s per chord)
+Initial scores - mean: 1953.7, median: 2217.0
+Final scores - mean: 66.4, median: 47.0
+Average improvement: 1887.3
+Testing build_straw_man_chord_sa_greedy on bwv260 (all chords)
+Temperature: 0.5
+
+Results for bwv260:
+Total chords processed: 77
+Pitch class mismatches: 0
+Total time: 0.309s (avg: 0.004s per chord)
+Initial scores - mean: 1909.1, median: 2217.0
+Final scores - mean: 59.1, median: 47.0
+Average improvement: 1850.1
+Testing build_straw_man_chord_sa_greedy on bwv261 (all chords)
+Temperature: 0.5
+
+Results for bwv261:
+Total chords processed: 97
+Pitch class mismatches: 0
+Total time: 0.506s (avg: 0.005s per chord)
+Initial scores - mean: 1711.6, median: 2217.0
+Final scores - mean: 70.6, median: 60.0
+Average improvement: 1640.9
+Testing build_straw_man_chord_sa_greedy on bwv262 (all chords)
+Temperature: 0.5
+
+Results for bwv262:
+Total chords processed: 64
+Pitch class mismatches: 0
+Total time: 0.245s (avg: 0.004s per chord)
+Initial scores - mean: 1926.5, median: 2217.0
+Final scores - mean: 60.0, median: 47.0
+Average improvement: 1866.5
+Testing build_straw_man_chord_sa_greedy on bwv263 (all chords)
+Temperature: 0.5
+
+Results for bwv263:
+Total chords processed: 81
+Pitch class mismatches: 0
+Total time: 0.279s (avg: 0.003s per chord)
+Initial scores - mean: 2104.7, median: 2217.0
+Final scores - mean: 57.4, median: 43.0
+Average improvement: 2047.3
+Testing build_straw_man_chord_sa_greedy on bwv264 (all chords)
+Temperature: 0.5
+
+Results for bwv264:
+Total chords processed: 54
+Pitch class mismatches: 0
+Total time: 0.134s (avg: 0.002s per chord)
+Initial scores - mean: 2123.8, median: 2217.0
+Final scores - mean: 61.1, median: 45.0
+Average improvement: 2062.6

@@ -1,7 +1,7 @@
 """
 diamond_music_utils.py — Internal copy
 This file is an internal repository copy of the project's diamond music utilities.
-Author: Prent (project owner).
+Author: Prent Rodgers (project owner).
 Date: 2026-02-03
 """
 

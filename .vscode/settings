@@ -1,0 +1,17 @@
+{
+      "git.ignoreLimitWarning": true,
+      "git.confirmSync": false,
+      "ansible.python.interpreterPath": "/home/prent/virtual_python3.11/bin/python",
+      "cSpell.words": [
+            "gliss",
+            "guev",
+            "perc"
+      ],
+      "wolf.disableHotModeWarning": true,
+      "yaml.schemas": {
+            "file:///c%3A/Users/prent/.vscode/extensions/continue.continue-1.2.1-win32-x64/config-yaml-schema.json": [
+                  ".continue/**/*.yaml"
+            ],
+            "kubernetes://schema/batch/v1%40job": "file:///home/prent/Dropbox/Tutorials/TonicNet/parallel-jobs/parallel-job.yaml"
+      }
+}

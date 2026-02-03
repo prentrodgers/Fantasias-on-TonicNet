@@ -1,0 +1,28 @@
+../../csound/McGill/Partition I/FingerP
+../../csound/McGill/Partition F/VIOLIN-PIZZ
+../../csound/McGill/Partition F/VIOLA-PIZZ
+../../csound/McGill/Partition A/CELLO PIZZ
+../../csound/McGill/Partition C/MARIMBA
+../../csound/McGill/Partition G/XYLOPHONE
+../../csound/McGill/Partition F/VIBRAPHONE
+../../csound/McGill/Partition C/HARP
+../../csound/McGill/Partition F/VIOLIN-MART
+../../csound/McGill/Partition F/VIOLA-MARTEL
+../../csound/McGill/Partition A/CELLOMARTELE
+../../csound/McGill/Partition A/BASSOON
+../../csound/McGill/Partition A/BASSOON
+../../csound/McGill/Partition A/B- CLARINET
+../../csound/McGill/Partition B/FLUTE NO-VIB
+../../csound/McGill/Partition C/OBOE
+../../csound/McGill/Partition B/FRENCH HORN
+../../csound/McGill/Partition F/VIOLIN W-VIB
+../../csound/McGill/Partition F/VIOLA W-VIB
+../../csound/McGill/Partition A/CELLO W-VIB
+../../csound/McGill/Partition I/Baritone Guitar
+../../csound/McGill/Partition I/ErnieBall-038
+../../csound/McGill/Partition I/LongString-024
+../../csound/McGill/Partition I/Strings
+../../csound/McGill/Partition I/Bass FingerP
+../../csound/McGill/Partition E/TRUMPET-C
+../../csound/McGill/Partition E/TROMBONE-TNR
+../../csound/McGill/Partition E/TUBA

@@ -1,0 +1,82 @@
+# Kubernetes Job to run all bwv253-264 chorales across tolerances 1-4.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: new-tune-midi-batch
+  labels:
+    app: new-tune-midi
+spec:
+  completions: 12
+  parallelism: 2 # it starts to have trouble when this is set to anything more than 6
+  completionMode: Indexed
+  backoffLimit: 24
+  template:
+    metadata:
+      labels:
+        app: new-tune-midi
+    spec:
+      restartPolicy: OnFailure
+      securityContext:
+        fsGroup: 1000
+        fsGroupChangePolicy: OnRootMismatch
+      topologySpreadConstraints:
+        - maxSkew: 1
+          topologyKey: kubernetes.io/hostname
+          whenUnsatisfiable: ScheduleAnyway
+          labelSelector:
+            matchLabels:
+              app: new-tune-midi
+      # nodeSelector:
+        # kubernetes.io/hostname: fs6
+        # intel.feature.node.kubernetes.io/gpu: "true"
+      containers:
+        - name: new-tune-midi
+          image: quay.io/prentrodgers/python-music:0.4
+          imagePullPolicy: IfNotPresent
+          workingDir: /home/prent/Dropbox/Tutorials/TonicNet
+          securityContext:
+            runAsUser: 1000
+            runAsGroup: 1000
+          env:
+            - name: PYTHONUNBUFFERED
+              value: "1"
+            - name: SFDIR
+              value: "/home/prent/Music/sflib"
+            - name: SSDIR
+              value: "/home/prent/Music/sflib"
+            - name: TZ
+              value: "America/Los_Angeles"
+            - name: HOME
+              value: "/home/prent"
+            - name: IMAGE_VERSION
+              value: "/quay.io/prentrodgers/python-music:0.4"
+          resources:
+            requests:
+              cpu: "0.5"
+              memory: "2Gi"
+            limits:
+              cpu: "4"
+              memory: "6Gi"
+          volumeMounts:
+            - mountPath: /home/prent
+              name: ceph-files
+          command: ["/bin/bash", "-c"]
+          args:
+            - |
+              set -euxo pipefail
+              script=/home/prent/Dropbox/Tutorials/TonicNet/optimize_chords_sa.py
+              if [ ! -f "$script" ]; then
+                echo "Missing expected script at $script" >&2
+                exit 3
+              fi
+              cd /home/prent/Dropbox/Tutorials/TonicNet
+              echo "Starting chord tuning optimization (Simulated Annealing)"
+              python optimize_chords_sa.py
+              echo "Optimization complete"
+      volumes:
+        - name: ceph-files
+          persistentVolumeClaim:
+            claimName: dropbox-pvc
+            readOnly: false
+      imagePullSecrets:
+        - name: regcred

@@ -1,0 +1,6 @@
+03 09:14:34 - INFO - numpy_dir = '/home/prent/Dropbox/Tutorials/TonicNet', diamond_dir = '/home/prent/Dropbox/Tutorials/Diamond_Music'
+03 09:14:34 - INFO - limit_value = 19, limit_denominator = 50, tonal_diamond_values.shape = (84, 3)
+03 09:14:34 - INFO - save_midi_file = False, 
+03 09:14:34 - INFO - version = 'bwv256', chorale.shape = (4, 160), root = 9, keys[root] = 'A♮', mode = 'minor', time_sig = '4/4'
+03 09:14:34 - INFO - In load_chorale_in_cents. About to load top_notes from file_name = '/home/prent/Dropbox/Tutorials/TonicNet/Archive/opt/bwv256top-notes.npy'
+03 09:14:34 - INFO - chorale_in_cents.shape = (4, 160), chorale.shape = (4, 160)

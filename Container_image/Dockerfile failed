@@ -1,0 +1,7 @@
+# USER root
+FROM quay.io/jupyter/scipy-notebook:latest
+# RUN apt-get update && apt-get install csound sox libsox-fmt-all libchromaprint-dev
+# USER $NB_UID
+RUN python3 -m pip install muspy music21 
+
+# CMD ["bash", "jupyter", "lab", "--allow-root", "--port 8888", "--ip=0.0.0.0" "--no-browser"]

@@ -1,0 +1,819 @@
+Running COMPREHENSIVE grid search with primes...
+
+============================================================
+Experiment: limit17_tol1_fast_runs3
+============================================================
+Results: mean=56.5, median=47.0, min=21.0, max=145.0
+Time: 13.7s, Mismatches: 0
+Cache: 349359 hits, 3408 misses
+Saved: bwv261-limit17_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit17_tol1_medium_runs3
+============================================================
+Results: mean=56.5, median=47.0, min=21.0, max=145.0
+Time: 13.7s, Mismatches: 0
+Cache: 349359 hits, 3408 misses
+Saved: bwv261-limit17_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit17_tol1_medium_runs3
+============================================================
+Results: mean=56.6, median=47.0, min=21.0, max=145.0
+Time: 29.6s, Mismatches: 0
+Cache: 1221409 hits, 9690 misses
+Saved: bwv261-limit17_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit17_tol1_deep_runs3
+============================================================
+Results: mean=56.6, median=47.0, min=21.0, max=145.0
+Time: 29.6s, Mismatches: 0
+Cache: 1221409 hits, 9690 misses
+Saved: bwv261-limit17_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit17_tol1_deep_runs3
+============================================================
+Results: mean=55.2, median=47.0, min=21.0, max=140.0
+Time: 82.7s, Mismatches: 0
+Cache: 3847590 hits, 20880 misses
+Saved: bwv261-limit17_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit17_tol3_fast_runs3
+============================================================
+Results: mean=55.2, median=47.0, min=21.0, max=140.0
+Time: 82.7s, Mismatches: 0
+Cache: 3847590 hits, 20880 misses
+Saved: bwv261-limit17_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit17_tol3_fast_runs3
+============================================================
+Results: mean=54.8, median=47.0, min=21.0, max=116.0
+Time: 12.4s, Mismatches: 0
+Cache: 4197255 hits, 24825 misses
+Saved: bwv261-limit17_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit17_tol3_medium_runs3
+============================================================
+Results: mean=54.8, median=47.0, min=21.0, max=116.0
+Time: 12.4s, Mismatches: 0
+Cache: 4197255 hits, 24825 misses
+Saved: bwv261-limit17_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit17_tol3_medium_runs3
+============================================================
+Results: mean=55.5, median=47.0, min=21.0, max=109.0
+Time: 29.6s, Mismatches: 0
+Cache: 5072015 hits, 32454 misses
+Saved: bwv261-limit17_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit17_tol3_deep_runs3
+============================================================
+Results: mean=55.5, median=47.0, min=21.0, max=109.0
+Time: 29.6s, Mismatches: 0
+Cache: 5072015 hits, 32454 misses
+Saved: bwv261-limit17_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit17_tol3_deep_runs3
+============================================================
+Results: mean=54.3, median=47.0, min=21.0, max=109.0
+Time: 84.1s, Mismatches: 0
+Cache: 7699642 hits, 47904 misses
+Saved: bwv261-limit17_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit17_tol5_fast_runs3
+============================================================
+Results: mean=54.3, median=47.0, min=21.0, max=109.0
+Time: 84.1s, Mismatches: 0
+Cache: 7699642 hits, 47904 misses
+Saved: bwv261-limit17_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit17_tol5_fast_runs3
+============================================================
+Results: mean=55.3, median=47.0, min=27.0, max=116.0
+Time: 13.0s, Mismatches: 0
+Cache: 8049080 hits, 52669 misses
+Saved: bwv261-limit17_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit17_tol5_medium_runs3
+============================================================
+Results: mean=55.3, median=47.0, min=27.0, max=116.0
+Time: 13.0s, Mismatches: 0
+Cache: 8049080 hits, 52669 misses
+Saved: bwv261-limit17_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit17_tol5_medium_runs3
+============================================================
+Results: mean=54.5, median=47.0, min=21.0, max=116.0
+Time: 29.8s, Mismatches: 0
+Cache: 8924709 hits, 60650 misses
+Saved: bwv261-limit17_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit17_tol5_deep_runs3
+============================================================
+Results: mean=54.5, median=47.0, min=21.0, max=116.0
+Time: 29.8s, Mismatches: 0
+Cache: 8924709 hits, 60650 misses
+Saved: bwv261-limit17_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit17_tol5_deep_runs3
+============================================================
+Results: mean=53.3, median=47.0, min=21.0, max=101.0
+Time: 87.0s, Mismatches: 0
+Cache: 11552514 hits, 78437 misses
+Saved: bwv261-limit17_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit19_tol1_fast_runs3
+============================================================
+Results: mean=53.3, median=47.0, min=21.0, max=101.0
+Time: 87.0s, Mismatches: 0
+Cache: 11552514 hits, 78437 misses
+Saved: bwv261-limit17_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit19_tol1_fast_runs3
+============================================================
+Results: mean=56.5, median=47.0, min=21.0, max=145.0
+Time: 14.1s, Mismatches: 0
+Cache: 348948 hits, 3571 misses
+Saved: bwv261-limit19_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit19_tol1_medium_runs3
+============================================================
+Results: mean=56.5, median=47.0, min=21.0, max=145.0
+Time: 14.1s, Mismatches: 0
+Cache: 348948 hits, 3571 misses
+Saved: bwv261-limit19_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit19_tol1_medium_runs3
+============================================================
+Results: mean=55.4, median=47.0, min=21.0, max=145.0
+Time: 29.9s, Mismatches: 0
+Cache: 1222739 hits, 9752 misses
+Saved: bwv261-limit19_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit19_tol1_deep_runs3
+============================================================
+Results: mean=55.4, median=47.0, min=21.0, max=145.0
+Time: 29.9s, Mismatches: 0
+Cache: 1222739 hits, 9752 misses
+Saved: bwv261-limit19_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit19_tol1_deep_runs3
+============================================================
+Results: mean=55.4, median=47.0, min=21.0, max=149.0
+Time: 83.4s, Mismatches: 0
+Cache: 3843370 hits, 20863 misses
+Saved: bwv261-limit19_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit19_tol3_fast_runs3
+============================================================
+Results: mean=55.4, median=47.0, min=21.0, max=149.0
+Time: 83.4s, Mismatches: 0
+Cache: 3843370 hits, 20863 misses
+Saved: bwv261-limit19_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit19_tol3_fast_runs3
+============================================================
+Results: mean=55.3, median=47.0, min=21.0, max=149.0
+Time: 12.4s, Mismatches: 0
+Cache: 4192710 hits, 24797 misses
+Saved: bwv261-limit19_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit19_tol3_medium_runs3
+============================================================
+Results: mean=55.3, median=47.0, min=21.0, max=149.0
+Time: 12.4s, Mismatches: 0
+Cache: 4192710 hits, 24797 misses
+Saved: bwv261-limit19_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit19_tol3_medium_runs3
+============================================================
+Results: mean=55.4, median=47.0, min=21.0, max=109.0
+Time: 30.2s, Mismatches: 0
+Cache: 5065670 hits, 32780 misses
+Saved: bwv261-limit19_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit19_tol3_deep_runs3
+============================================================
+Results: mean=55.4, median=47.0, min=21.0, max=109.0
+Time: 30.2s, Mismatches: 0
+Cache: 5065670 hits, 32780 misses
+Saved: bwv261-limit19_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit19_tol3_deep_runs3
+============================================================
+Results: mean=54.2, median=47.0, min=21.0, max=149.0
+Time: 84.8s, Mismatches: 0
+Cache: 7692673 hits, 47500 misses
+Saved: bwv261-limit19_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit19_tol5_fast_runs3
+============================================================
+Results: mean=54.2, median=47.0, min=21.0, max=149.0
+Time: 84.8s, Mismatches: 0
+Cache: 7692673 hits, 47500 misses
+Saved: bwv261-limit19_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit19_tol5_fast_runs3
+============================================================
+Results: mean=54.2, median=47.0, min=21.0, max=101.0
+Time: 13.5s, Mismatches: 0
+Cache: 8042490 hits, 52648 misses
+Saved: bwv261-limit19_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit19_tol5_medium_runs3
+============================================================
+Results: mean=54.2, median=47.0, min=21.0, max=101.0
+Time: 13.5s, Mismatches: 0
+Cache: 8042490 hits, 52648 misses
+Saved: bwv261-limit19_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit19_tol5_medium_runs3
+============================================================
+Results: mean=54.5, median=47.0, min=21.0, max=149.0
+Time: 30.1s, Mismatches: 0
+Cache: 8918132 hits, 61126 misses
+Saved: bwv261-limit19_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit19_tol5_deep_runs3
+============================================================
+Results: mean=54.5, median=47.0, min=21.0, max=149.0
+Time: 30.1s, Mismatches: 0
+Cache: 8918132 hits, 61126 misses
+Saved: bwv261-limit19_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit19_tol5_deep_runs3
+============================================================
+Results: mean=53.8, median=47.0, min=21.0, max=149.0
+Time: 89.1s, Mismatches: 0
+Cache: 11542670 hits, 80500 misses
+Saved: bwv261-limit19_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit23_tol1_fast_runs3
+============================================================
+Results: mean=53.8, median=47.0, min=21.0, max=149.0
+Time: 89.1s, Mismatches: 0
+Cache: 11542670 hits, 80500 misses
+Saved: bwv261-limit19_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit23_tol1_fast_runs3
+============================================================
+Results: mean=56.5, median=47.0, min=21.0, max=135.0
+Time: 14.8s, Mismatches: 0
+Cache: 349333 hits, 3912 misses
+Saved: bwv261-limit23_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit23_tol1_medium_runs3
+============================================================
+Results: mean=56.5, median=47.0, min=21.0, max=135.0
+Time: 14.8s, Mismatches: 0
+Cache: 349333 hits, 3912 misses
+Saved: bwv261-limit23_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit23_tol1_medium_runs3
+============================================================
+Results: mean=54.9, median=47.0, min=21.0, max=135.0
+Time: 29.6s, Mismatches: 0
+Cache: 1225789 hits, 9730 misses
+Saved: bwv261-limit23_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit23_tol1_deep_runs3
+============================================================
+Results: mean=54.9, median=47.0, min=21.0, max=135.0
+Time: 29.6s, Mismatches: 0
+Cache: 1225789 hits, 9730 misses
+Saved: bwv261-limit23_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit23_tol1_deep_runs3
+============================================================
+Results: mean=54.9, median=47.0, min=21.0, max=135.0
+Time: 82.1s, Mismatches: 0
+Cache: 3859133 hits, 20887 misses
+Saved: bwv261-limit23_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit23_tol3_fast_runs3
+============================================================
+Results: mean=54.9, median=47.0, min=21.0, max=135.0
+Time: 82.1s, Mismatches: 0
+Cache: 3859133 hits, 20887 misses
+Saved: bwv261-limit23_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit23_tol3_fast_runs3
+============================================================
+Results: mean=55.2, median=47.0, min=21.0, max=106.0
+Time: 13.3s, Mismatches: 0
+Cache: 4210217 hits, 25606 misses
+Saved: bwv261-limit23_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit23_tol3_medium_runs3
+============================================================
+Results: mean=55.2, median=47.0, min=21.0, max=106.0
+Time: 13.3s, Mismatches: 0
+Cache: 4210217 hits, 25606 misses
+Saved: bwv261-limit23_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit23_tol3_medium_runs3
+============================================================
+Results: mean=55.1, median=47.0, min=21.0, max=116.0
+Time: 31.1s, Mismatches: 0
+Cache: 5085704 hits, 34154 misses
+Saved: bwv261-limit23_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit23_tol3_deep_runs3
+============================================================
+Results: mean=55.1, median=47.0, min=21.0, max=116.0
+Time: 31.1s, Mismatches: 0
+Cache: 5085704 hits, 34154 misses
+Saved: bwv261-limit23_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit23_tol3_deep_runs3
+============================================================
+Results: mean=54.0, median=47.0, min=21.0, max=101.0
+Time: 86.7s, Mismatches: 0
+Cache: 7721044 hits, 49628 misses
+Saved: bwv261-limit23_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit23_tol5_fast_runs3
+============================================================
+Results: mean=54.0, median=47.0, min=21.0, max=101.0
+Time: 86.7s, Mismatches: 0
+Cache: 7721044 hits, 49628 misses
+Saved: bwv261-limit23_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit23_tol5_fast_runs3
+============================================================
+Results: mean=54.4, median=47.0, min=21.0, max=101.0
+Time: 14.1s, Mismatches: 0
+Cache: 8073757 hits, 55177 misses
+Saved: bwv261-limit23_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit23_tol5_medium_runs3
+============================================================
+Results: mean=54.4, median=47.0, min=21.0, max=101.0
+Time: 14.1s, Mismatches: 0
+Cache: 8073757 hits, 55177 misses
+Saved: bwv261-limit23_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit23_tol5_medium_runs3
+============================================================
+Results: mean=53.8, median=47.0, min=21.0, max=101.0
+Time: 30.2s, Mismatches: 0
+Cache: 8952044 hits, 63398 misses
+Saved: bwv261-limit23_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit23_tol5_deep_runs3
+============================================================
+Results: mean=53.8, median=47.0, min=21.0, max=101.0
+Time: 30.2s, Mismatches: 0
+Cache: 8952044 hits, 63398 misses
+Saved: bwv261-limit23_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit23_tol5_deep_runs3
+============================================================
+Results: mean=53.3, median=47.0, min=21.0, max=92.0
+Time: 88.6s, Mismatches: 0
+Cache: 11583993 hits, 82368 misses
+Saved: bwv261-limit23_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit29_tol1_fast_runs3
+============================================================
+Results: mean=53.3, median=47.0, min=21.0, max=92.0
+Time: 88.6s, Mismatches: 0
+Cache: 11583993 hits, 82368 misses
+Saved: bwv261-limit23_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit29_tol1_fast_runs3
+============================================================
+Results: mean=55.6, median=47.0, min=21.0, max=105.0
+Time: 14.7s, Mismatches: 0
+Cache: 349907 hits, 3623 misses
+Saved: bwv261-limit29_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit29_tol1_medium_runs3
+============================================================
+Results: mean=55.6, median=47.0, min=21.0, max=105.0
+Time: 14.7s, Mismatches: 0
+Cache: 349907 hits, 3623 misses
+Saved: bwv261-limit29_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit29_tol1_medium_runs3
+============================================================
+Results: mean=55.2, median=47.0, min=21.0, max=105.0
+Time: 29.7s, Mismatches: 0
+Cache: 1226603 hits, 9412 misses
+Saved: bwv261-limit29_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit29_tol1_deep_runs3
+============================================================
+Results: mean=55.2, median=47.0, min=21.0, max=105.0
+Time: 29.7s, Mismatches: 0
+Cache: 1226603 hits, 9412 misses
+Saved: bwv261-limit29_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit29_tol1_deep_runs3
+============================================================
+Results: mean=54.8, median=47.0, min=21.0, max=105.0
+Time: 83.3s, Mismatches: 0
+Cache: 3855992 hits, 20969 misses
+Saved: bwv261-limit29_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit29_tol3_fast_runs3
+============================================================
+Results: mean=54.8, median=47.0, min=21.0, max=105.0
+Time: 83.3s, Mismatches: 0
+Cache: 3855992 hits, 20969 misses
+Saved: bwv261-limit29_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit29_tol3_fast_runs3
+============================================================
+Results: mean=55.0, median=47.0, min=21.0, max=109.0
+Time: 12.6s, Mismatches: 0
+Cache: 4206627 hits, 24881 misses
+Saved: bwv261-limit29_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit29_tol3_medium_runs3
+============================================================
+Results: mean=55.0, median=47.0, min=21.0, max=109.0
+Time: 12.6s, Mismatches: 0
+Cache: 4206627 hits, 24881 misses
+Saved: bwv261-limit29_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit29_tol3_medium_runs3
+============================================================
+Results: mean=54.3, median=47.0, min=21.0, max=101.0
+Time: 29.9s, Mismatches: 0
+Cache: 5082869 hits, 32080 misses
+Saved: bwv261-limit29_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit29_tol3_deep_runs3
+============================================================
+Results: mean=54.3, median=47.0, min=21.0, max=101.0
+Time: 29.9s, Mismatches: 0
+Cache: 5082869 hits, 32080 misses
+Saved: bwv261-limit29_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit29_tol3_deep_runs3
+============================================================
+Results: mean=53.7, median=47.0, min=21.0, max=101.0
+Time: 85.4s, Mismatches: 0
+Cache: 7716077 hits, 47298 misses
+Saved: bwv261-limit29_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit29_tol5_fast_runs3
+============================================================
+Results: mean=53.7, median=47.0, min=21.0, max=101.0
+Time: 85.4s, Mismatches: 0
+Cache: 7716077 hits, 47298 misses
+Saved: bwv261-limit29_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit29_tol5_fast_runs3
+============================================================
+Results: mean=54.6, median=47.0, min=21.0, max=109.0
+Time: 12.2s, Mismatches: 0
+Cache: 8067453 hits, 50958 misses
+Saved: bwv261-limit29_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit29_tol5_medium_runs3
+============================================================
+Results: mean=54.6, median=47.0, min=21.0, max=109.0
+Time: 12.2s, Mismatches: 0
+Cache: 8067453 hits, 50958 misses
+Saved: bwv261-limit29_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit29_tol5_medium_runs3
+============================================================
+Results: mean=53.7, median=47.0, min=21.0, max=101.0
+Time: 30.0s, Mismatches: 0
+Cache: 8944798 hits, 58216 misses
+Saved: bwv261-limit29_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit29_tol5_deep_runs3
+============================================================
+Results: mean=53.7, median=47.0, min=21.0, max=101.0
+Time: 30.0s, Mismatches: 0
+Cache: 8944798 hits, 58216 misses
+Saved: bwv261-limit29_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit29_tol5_deep_runs3
+============================================================
+Results: mean=53.0, median=47.0, min=21.0, max=96.0
+Time: 86.0s, Mismatches: 0
+Cache: 11580738 hits, 74336 misses
+Saved: bwv261-limit29_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit31_tol1_fast_runs3
+============================================================
+Results: mean=53.0, median=47.0, min=21.0, max=96.0
+Time: 86.0s, Mismatches: 0
+Cache: 11580738 hits, 74336 misses
+Saved: bwv261-limit29_tol5_deep_runs3.npy
+
+============================================================
+Experiment: limit31_tol1_fast_runs3
+============================================================
+Results: mean=55.8, median=47.0, min=21.0, max=127.0
+Time: 14.5s, Mismatches: 0
+Cache: 349348 hits, 3437 misses
+Saved: bwv261-limit31_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit31_tol1_medium_runs3
+============================================================
+Results: mean=55.8, median=47.0, min=21.0, max=127.0
+Time: 14.5s, Mismatches: 0
+Cache: 349348 hits, 3437 misses
+Saved: bwv261-limit31_tol1_fast_runs3.npy
+
+============================================================
+Experiment: limit31_tol1_medium_runs3
+============================================================
+Results: mean=55.1, median=47.0, min=21.0, max=106.0
+Time: 30.5s, Mismatches: 0
+Cache: 1224383 hits, 9417 misses
+Saved: bwv261-limit31_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit31_tol1_deep_runs3
+============================================================
+Results: mean=55.1, median=47.0, min=21.0, max=106.0
+Time: 30.5s, Mismatches: 0
+Cache: 1224383 hits, 9417 misses
+Saved: bwv261-limit31_tol1_medium_runs3.npy
+
+============================================================
+Experiment: limit31_tol1_deep_runs3
+============================================================
+Results: mean=53.9, median=47.0, min=21.0, max=105.0
+Time: 82.4s, Mismatches: 0
+Cache: 3851798 hits, 20749 misses
+Saved: bwv261-limit31_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit31_tol3_fast_runs3
+============================================================
+Results: mean=53.9, median=47.0, min=21.0, max=105.0
+Time: 82.4s, Mismatches: 0
+Cache: 3851798 hits, 20749 misses
+Saved: bwv261-limit31_tol1_deep_runs3.npy
+
+============================================================
+Experiment: limit31_tol3_fast_runs3
+============================================================
+Results: mean=54.9, median=47.0, min=21.0, max=106.0
+Time: 12.2s, Mismatches: 0
+Cache: 4201768 hits, 24286 misses
+Saved: bwv261-limit31_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit31_tol3_medium_runs3
+============================================================
+Results: mean=54.9, median=47.0, min=21.0, max=106.0
+Time: 12.2s, Mismatches: 0
+Cache: 4201768 hits, 24286 misses
+Saved: bwv261-limit31_tol3_fast_runs3.npy
+
+============================================================
+Experiment: limit31_tol3_medium_runs3
+============================================================
+Results: mean=54.5, median=47.0, min=21.0, max=101.0
+Time: 29.2s, Mismatches: 0
+Cache: 5077058 hits, 30689 misses
+Saved: bwv261-limit31_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit31_tol3_deep_runs3
+============================================================
+Results: mean=54.5, median=47.0, min=21.0, max=101.0
+Time: 29.2s, Mismatches: 0
+Cache: 5077058 hits, 30689 misses
+Saved: bwv261-limit31_tol3_medium_runs3.npy
+
+============================================================
+Experiment: limit31_tol3_deep_runs3
+============================================================
+Results: mean=53.8, median=47.0, min=21.0, max=101.0
+Time: 87.0s, Mismatches: 0
+Cache: 7710186 hits, 45835 misses
+Saved: bwv261-limit31_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit31_tol5_fast_runs3
+============================================================
+Results: mean=53.8, median=47.0, min=21.0, max=101.0
+Time: 87.0s, Mismatches: 0
+Cache: 7710186 hits, 45835 misses
+Saved: bwv261-limit31_tol3_deep_runs3.npy
+
+============================================================
+Experiment: limit31_tol5_fast_runs3
+============================================================
+Results: mean=55.1, median=47.0, min=21.0, max=127.0
+Time: 12.5s, Mismatches: 0
+Cache: 8059595 hits, 49664 misses
+Saved: bwv261-limit31_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit31_tol5_medium_runs3
+============================================================
+Results: mean=55.1, median=47.0, min=21.0, max=127.0
+Time: 12.5s, Mismatches: 0
+Cache: 8059595 hits, 49664 misses
+Saved: bwv261-limit31_tol5_fast_runs3.npy
+
+============================================================
+Experiment: limit31_tol5_medium_runs3
+============================================================
+Results: mean=53.5, median=47.0, min=21.0, max=101.0
+Time: 29.2s, Mismatches: 0
+Cache: 8933685 hits, 56438 misses
+Saved: bwv261-limit31_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit31_tol5_deep_runs3
+============================================================
+Results: mean=53.5, median=47.0, min=21.0, max=101.0
+Time: 29.2s, Mismatches: 0
+Cache: 8933685 hits, 56438 misses
+Saved: bwv261-limit31_tol5_medium_runs3.npy
+
+============================================================
+Experiment: limit31_tol5_deep_runs3
+============================================================
+Results: mean=53.2, median=47.0, min=21.0, max=98.0
+Time: 85.7s, Mismatches: 0
+Cache: 11567454 hits, 72119 misses
+Saved: bwv261-limit31_tol5_deep_runs3.npy
+
+============================================================
+SUMMARY OF ALL EXPERIMENTS
+============================================================
+Experiment                               Mean     Min      Time(s) 
+------------------------------------------------------------
+limit29_tol5_deep_runs3                  53.0     21.0     86.0    
+limit31_tol5_deep_runs3                  53.2     21.0     85.7    
+limit17_tol5_deep_runs3                  53.3     21.0     87.0    
+limit23_tol5_deep_runs3                  53.3     21.0     88.6    
+limit31_tol5_medium_runs3                53.5     21.0     29.2    
+limit29_tol3_deep_runs3                  53.7     21.0     85.4    
+limit29_tol5_medium_runs3                53.7     21.0     30.0    
+limit31_tol3_deep_runs3                  53.8     21.0     87.0    
+limit19_tol5_deep_runs3                  53.8     21.0     89.1    
+limit23_tol5_medium_runs3                53.8     21.0     30.2    
+limit31_tol1_deep_runs3                  53.9     21.0     82.4    
+limit23_tol3_deep_runs3                  54.0     21.0     86.7    
+limit19_tol3_deep_runs3                  54.2     21.0     84.8    
+limit19_tol5_fast_runs3                  54.2     21.0     13.5    
+limit29_tol3_medium_runs3                54.3     21.0     29.9    
+limit17_tol3_deep_runs3                  54.3     21.0     84.1    
+limit23_tol5_fast_runs3                  54.4     21.0     14.1    
+limit19_tol5_medium_runs3                54.5     21.0     30.1    
+limit17_tol5_medium_runs3                54.5     21.0     29.8    
+limit31_tol3_medium_runs3                54.5     21.0     29.2    
+limit29_tol5_fast_runs3                  54.6     21.0     12.2    
+limit29_tol1_deep_runs3                  54.8     21.0     83.3    
+limit17_tol3_fast_runs3                  54.8     21.0     12.4    
+limit23_tol1_deep_runs3                  54.9     21.0     82.1    
+limit23_tol1_medium_runs3                54.9     21.0     29.6    
+limit31_tol3_fast_runs3                  54.9     21.0     12.2    
+limit29_tol3_fast_runs3                  55.0     21.0     12.6    
+limit31_tol5_fast_runs3                  55.1     21.0     12.5    
+limit31_tol1_medium_runs3                55.1     21.0     30.5    
+limit23_tol3_medium_runs3                55.1     21.0     31.1    
+limit23_tol3_fast_runs3                  55.2     21.0     13.3    
+limit17_tol1_deep_runs3                  55.2     21.0     82.7    
+limit29_tol1_medium_runs3                55.2     21.0     29.7    
+limit17_tol5_fast_runs3                  55.3     27.0     13.0    
+limit19_tol3_fast_runs3                  55.3     21.0     12.4    
+limit19_tol1_medium_runs3                55.4     21.0     29.9    
+limit19_tol3_medium_runs3                55.4     21.0     30.2    
+limit19_tol1_deep_runs3                  55.4     21.0     83.4    
+limit17_tol3_medium_runs3                55.5     21.0     29.6    
+limit29_tol1_fast_runs3                  55.6     21.0     14.7    
+limit31_tol1_fast_runs3                  55.8     21.0     14.5    
+limit17_tol1_fast_runs3                  56.5     21.0     13.7    
+limit19_tol1_fast_runs3                  56.5     21.0     14.1    
+limit23_tol1_fast_runs3                  56.5     21.0     14.8    
+limit17_tol1_medium_runs3                56.6     21.0     29.6    
+Results: mean=53.2, median=47.0, min=21.0, max=98.0
+Time: 85.7s, Mismatches: 0
+Cache: 11567454 hits, 72119 misses
+Saved: bwv261-limit31_tol5_deep_runs3.npy
+
+============================================================
+SUMMARY OF ALL EXPERIMENTS
+============================================================
+Experiment                               Mean     Min      Time(s) 
+------------------------------------------------------------
+limit29_tol5_deep_runs3                  53.0     21.0     86.0    
+limit31_tol5_deep_runs3                  53.2     21.0     85.7    
+limit17_tol5_deep_runs3                  53.3     21.0     87.0    
+limit23_tol5_deep_runs3                  53.3     21.0     88.6    
+limit31_tol5_medium_runs3                53.5     21.0     29.2    
+limit29_tol3_deep_runs3                  53.7     21.0     85.4    
+limit29_tol5_medium_runs3                53.7     21.0     30.0    
+limit31_tol3_deep_runs3                  53.8     21.0     87.0    
+limit19_tol5_deep_runs3                  53.8     21.0     89.1    
+limit23_tol5_medium_runs3                53.8     21.0     30.2    
+limit31_tol1_deep_runs3                  53.9     21.0     82.4    
+limit23_tol3_deep_runs3                  54.0     21.0     86.7    
+limit19_tol3_deep_runs3                  54.2     21.0     84.8    
+limit19_tol5_fast_runs3                  54.2     21.0     13.5    
+limit29_tol3_medium_runs3                54.3     21.0     29.9    
+limit17_tol3_deep_runs3                  54.3     21.0     84.1    
+limit23_tol5_fast_runs3                  54.4     21.0     14.1    
+limit19_tol5_medium_runs3                54.5     21.0     30.1    
+limit17_tol5_medium_runs3                54.5     21.0     29.8    
+limit31_tol3_medium_runs3                54.5     21.0     29.2    
+limit29_tol5_fast_runs3                  54.6     21.0     12.2    
+limit29_tol1_deep_runs3                  54.8     21.0     83.3    
+limit17_tol3_fast_runs3                  54.8     21.0     12.4    
+limit23_tol1_deep_runs3                  54.9     21.0     82.1    
+limit23_tol1_medium_runs3                54.9     21.0     29.6    
+limit31_tol3_fast_runs3                  54.9     21.0     12.2    
+limit29_tol3_fast_runs3                  55.0     21.0     12.6    
+limit31_tol5_fast_runs3                  55.1     21.0     12.5    
+limit31_tol1_medium_runs3                55.1     21.0     30.5    
+limit23_tol3_medium_runs3                55.1     21.0     31.1    
+limit23_tol3_fast_runs3                  55.2     21.0     13.3    
+limit17_tol1_deep_runs3                  55.2     21.0     82.7    
+limit29_tol1_medium_runs3                55.2     21.0     29.7    
+limit17_tol5_fast_runs3                  55.3     27.0     13.0    
+limit19_tol3_fast_runs3                  55.3     21.0     12.4    
+limit19_tol1_medium_runs3                55.4     21.0     29.9    
+limit19_tol3_medium_runs3                55.4     21.0     30.2    
+limit19_tol1_deep_runs3                  55.4     21.0     83.4    
+limit17_tol3_medium_runs3                55.5     21.0     29.6    
+limit29_tol1_fast_runs3                  55.6     21.0     14.7    
+limit31_tol1_fast_runs3                  55.8     21.0     14.5    
+limit17_tol1_fast_runs3                  56.5     21.0     13.7    
+limit19_tol1_fast_runs3                  56.5     21.0     14.1    
+limit23_tol1_fast_runs3                  56.5     21.0     14.8    
+limit17_tol1_medium_runs3                56.6     21.0     29.6    

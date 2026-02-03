@@ -1,0 +1,55 @@
+save_midi_file = False, include_list = [], save_chorale_in_cents = True, min_repeats = 3, use_werck_top_notes = True
+cooling_rate = 0.999, initial_temperature = 2.5, r_value = 0.3, elbow_percent = 0.5, perm = False, rolls = 20, spread = 5
+max_attempts = 10000, max_intervals = 15 limit_max = 17, num_cores = 24, tolerance = 4, max_same_score = 15, max_gap = 50
+key: B♮ minor, number of chords: 280
+loaded data from /home/prent/Dropbox/Tutorials/TonicNet/Archive/tolerance-4/bwv261-w-top_notes.npy
+      index: 	0	1	2	3	4	5	6	7	8	9	10	11
+midi values: 	11	2	6	4	1	9	7	10	3	8	5	0
+cent values: 	1098	204	600	396	96	900	702	1002	300	792	504	0
+Previous average score: 999, current average score: 54.6, no_big_gaps = False
+keeping the existing score. 999, and no_big_gaps = False
+version = 'bwv261' Average score: 54.6 Max score: 102, Max chord: 206, Elapsed time: 11.75 seconds
+save_midi_file = False, include_list = [], save_chorale_in_cents = True, min_repeats = 3, use_werck_top_notes = True
+cooling_rate = 0.999, initial_temperature = 2.5, r_value = 0.3, elbow_percent = 0.5, perm = False, rolls = 20, spread = 5
+max_attempts = 10000, max_intervals = 15 limit_max = 17, num_cores = 24, tolerance = 4, max_same_score = 15, max_gap = 50
+key: B♮ minor, number of chords: 280
+loaded data from /home/prent/Dropbox/Tutorials/TonicNet/Archive/tolerance-4/bwv261-w-top_notes.npy
+      index: 	0	1	2	3	4	5	6	7	8	9	10	11
+midi values: 	11	2	6	4	1	9	7	10	3	8	5	0
+cent values: 	1098	204	600	396	96	900	702	1002	300	792	504	0
+Previous average score: 999, current average score: 54.6, no_big_gaps = False
+keeping the existing score. 999, and no_big_gaps = False
+version = 'bwv261' Average score: 54.6 Max score: 102, Max chord: 206, Elapsed time: 11.08 seconds
+save_midi_file = False, include_list = [], save_chorale_in_cents = True, min_repeats = 3, use_werck_top_notes = True
+cooling_rate = 0.999, initial_temperature = 2.5, r_value = 0.3, elbow_percent = 0.5, perm = False, rolls = 20, spread = 5
+max_attempts = 10000, max_intervals = 15 limit_max = 17, num_cores = 24, tolerance = 4, max_same_score = 15, max_gap = 50
+key: B♮ minor, number of chords: 280
+loaded data from /home/prent/Dropbox/Tutorials/TonicNet/Archive/tolerance-4/bwv261-w-top_notes.npy
+      index: 	0	1	2	3	4	5	6	7	8	9	10	11
+midi values: 	11	2	6	4	1	9	7	10	3	8	5	0
+cent values: 	1098	204	600	396	96	900	702	1002	300	792	504	0
+Failed the final transposition step. max_gap = 50. Try boosting max_gap. 
+Untransposable chord 250: cent_value = array([605, 991, 151, 605]), midi_notes = array([78, 70, 62, 54])
+Additional information: shift, target_midi, target_cents = (None, None, None)
+save_midi_file = False, include_list = [], save_chorale_in_cents = True, min_repeats = 3, use_werck_top_notes = True
+cooling_rate = 0.999, initial_temperature = 2.5, r_value = 0.3, elbow_percent = 0.5, perm = False, rolls = 20, spread = 5
+max_attempts = 10000, max_intervals = 15 limit_max = 17, num_cores = 24, tolerance = 4, max_same_score = 15, max_gap = 50
+key: B♮ minor, number of chords: 280
+loaded data from /home/prent/Dropbox/Tutorials/TonicNet/Archive/tolerance-4/bwv261-w-top_notes.npy
+      index: 	0	1	2	3	4	5	6	7	8	9	10	11
+midi values: 	11	2	6	4	1	9	7	10	3	8	5	0
+cent values: 	1098	204	600	396	96	900	702	1002	300	792	504	0
+Previous average score: 999, current average score: 54.5, no_big_gaps = False
+keeping the existing score. 999, and no_big_gaps = False
+version = 'bwv261' Average score: 54.5 Max score: 102, Max chord: 206, Elapsed time: 12.75 seconds
+save_midi_file = False, include_list = [], save_chorale_in_cents = True, min_repeats = 3, use_werck_top_notes = True
+cooling_rate = 0.999, initial_temperature = 2.5, r_value = 0.3, elbow_percent = 0.5, perm = False, rolls = 20, spread = 5
+max_attempts = 10000, max_intervals = 15 limit_max = 17, num_cores = 24, tolerance = 4, max_same_score = 15, max_gap = 50
+key: B♮ minor, number of chords: 280
+loaded data from /home/prent/Dropbox/Tutorials/TonicNet/Archive/tolerance-4/bwv261-w-top_notes.npy
+      index: 	0	1	2	3	4	5	6	7	8	9	10	11
+midi values: 	11	2	6	4	1	9	7	10	3	8	5	0
+cent values: 	1098	204	600	396	96	900	702	1002	300	792	504	0
+Previous average score: 999, current average score: 54.6, no_big_gaps = False
+keeping the existing score. 999, and no_big_gaps = False
+version = 'bwv261' Average score: 54.6 Max score: 102, Max chord: 206, Elapsed time: 11.15 seconds

@@ -1,5 +1,0 @@
-534.0 - INFO - time signatures: 4/4
-536.0 - INFO - music.resolution: q = 24. q16 = 6, time_steps = 257 1/16th notes. piano_roll.shape = (1537, 128)
-541.0 - INFO - piano_roll.shape = (1537, 128), pit_cl_ent = 3.0856061837938578, pcu = 12, sample.shape = (257, 4)
-587.0 - INFO - sample.shape = (257, 4)
-590.0 - INFO - sample.shape = (256, 4)

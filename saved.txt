@@ -1,0 +1,301 @@
+sa_chorale_list = ['bwv253', 'bwv254', 'bwv255', 'bwv256', 'bwv257', 'bwv258', 'bwv259', 'bwv260', 'bwv261', 'bwv262', 'bwv263', 'bwv264']
+Compares bwv253-opt.npy saved @ Mon Dec  8 15:03:39 2025 with bwv253-opt-sa.npy saved @ Tue Dec  9 13:03:39 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv253-opt.npy
+mean: 54.6, median: 43.0, min: 28.0, max: 172.0, argmax: 22, deciles: [ 28.  43.  43.  43.  43.  43.  45.  47.  55. 100.]
+Scores for bwv253-opt-sa.npy
+mean: 53.4, median: 43.0, min: 28.0, max: 133.0, argmax: 54, deciles: [28. 43. 43. 43. 43. 43. 45. 47. 55. 96.]
+
+Worst 6 chords:
+bwv253-opt.npy
+#	Cent values		score
+ 23: 1102  604  200  698	 172.0
+ 22: 1102  604  200  698	 172.0
+ 54:  132  416 1065  914	 148.0
+ 55:  132  416 1065  914	 148.0
+106:  914  282  914  598	 119.0
+107:  914  282  914  598	 119.0
+
+bwv253-opt-sa.npy
+#	Cent values		score
+ 54:  100  914  416  914	 133.0
+ 55:  100  914  416  914	 133.0
+106:  100  914  416  914	 119.0
+107:  100  914  416  914	 119.0
+ 23:  100  914  416  914	 114.0
+ 22:  100  914  416  914	 114.0
+Compares bwv254-opt.npy saved @ Sat Oct 25 15:59:27 2025 with bwv254-opt-sa.npy saved @ Tue Dec  9 13:03:40 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv254-opt.npy
+mean: 59.1, median: 45.0, min: 28.0, max: 296.0, argmax: 158, deciles: [28. 43. 43. 45. 45. 45. 63. 67. 67. 82.]
+Scores for bwv254-opt-sa.npy
+mean: 61.4, median: 47.0, min: 28.0, max: 133.0, argmax: 42, deciles: [ 28.  43.  43.  45.  45.  47.  60.  64.  79. 112.]
+
+Worst 6 chords:
+bwv254-opt.npy
+#	Cent values		score
+158:  698  400 1014   84	 296.0
+159:  698  400 1014   84	 296.0
+ 71:  884    0  498  698	 195.0
+ 70:  884    0  498  698	 195.0
+106:  698  382 1014  698	  87.0
+107:  698  382 1014  698	  87.0
+
+bwv254-opt-sa.npy
+#	Cent values		score
+170:  200  902  516  200	 133.0
+171:  200  902  516  200	 133.0
+147:  200  902  516  200	 133.0
+ 79:  200  902  516  200	 133.0
+ 43:  500  184  886  184	 133.0
+ 42:  500  184  886  184	 133.0
+Compares bwv255-opt.npy saved @ Sat Oct 25 15:59:27 2025 with bwv255-opt-sa.npy saved @ Tue Dec  9 13:03:41 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv255-opt.npy
+mean: 62.9, median: 44.0, min: 43.0, max: 195.0, argmax: 86, deciles: [ 43.  43.  43.  43.  43.  44.  55.  64.  67. 111.]
+Scores for bwv255-opt-sa.npy
+mean: 55.4, median: 45.0, min: 43.0, max: 124.0, argmax: 10, deciles: [43.  43.  43.  43.  43.  45.  47.  59.  62.4 74. ]
+
+Worst 6 chords:
+bwv255-opt.npy
+#	Cent values		score
+ 87:  386  702    0 1084	 195.0
+ 86:  386  702    0 1084	 195.0
+112:  386    0  698  698	 181.0
+113:  386    0  698  698	 181.0
+ 96:  698  698 1196  386	 181.0
+ 97:  698  698 1196  386	 181.0
+
+bwv255-opt-sa.npy
+#	Cent values		score
+ 11:    0  702  386    0	 124.0
+ 10:    0  702  386    0	 124.0
+ 59:    0  702  386    0	 124.0
+ 58:    0  702  386    0	 124.0
+ 55: 1100  714  216  714	 119.0
+ 54: 1100  714  216  714	 119.0
+Compares bwv256-opt.npy saved @ Sat Oct 25 15:59:27 2025 with bwv256-opt-sa.npy saved @ Tue Dec  9 13:03:42 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv256-opt.npy
+mean: 85.2, median: 47.0, min: 36.0, max: 336.0, argmax: 58, deciles: [ 36.   43.   43.   43.   47.   47.   64.   67.  123.6 197.4]
+Scores for bwv256-opt-sa.npy
+mean: 57.7, median: 47.0, min: 36.0, max: 124.0, argmax: 52, deciles: [36.  43.  43.  43.  45.  47.  55.  64.  70.8 79.5]
+
+Worst 6 chords:
+bwv256-opt.npy
+#	Cent values		score
+ 58: 1084  768  155  386	 336.0
+ 59: 1084  768  155  386	 336.0
+ 72:  386  698  698  386	 316.0
+ 73:  386  698  698  386	 316.0
+102:  200  698  900  386	 252.0
+103:  200  698  900  386	 252.0
+
+bwv256-opt-sa.npy
+#	Cent values		score
+149:    0  386    0  884	 124.0
+148:    0  386    0  884	 124.0
+ 54:    0  498    0  884	 124.0
+ 55:    0  498    0  884	 124.0
+ 52:    0  702    0  386	 124.0
+ 53:    0  702    0  386	 124.0
+Compares bwv257-opt.npy saved @ Sat Oct 25 15:59:27 2025 with bwv257-opt-sa.npy saved @ Tue Dec  9 13:03:42 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv257-opt.npy
+mean: 146.8, median: 47.0, min: 27.0, max: 3064.0, argmax: 46, deciles: [ 27.   43.   43.   43.   45.   47.   63.4  67.  115.  153.8]
+Scores for bwv257-opt-sa.npy
+mean: 62.7, median: 47.0, min: 27.0, max: 158.0, argmax: 86, deciles: [ 27.   43.   43.   43.   46.2  47.   59.   65.6  71.  114.1]
+
+Worst 6 chords:
+bwv257-opt.npy
+#	Cent values		score
+ 46:    0  884  386  700	3064.0
+ 47:    0  884  386  700	3064.0
+ 99:    0  884  386  700	3064.0
+ 98:    0  884  386  700	3064.0
+ 86:   14  828  245 1100	 307.0
+ 87:   14  828  245 1100	 307.0
+
+bwv257-opt-sa.npy
+#	Cent values		score
+ 86:    0  884  386  884	 158.0
+ 87:    0  884  386  884	 158.0
+ 10:    0  884  386  884	 144.0
+ 11:    0  884  386  884	 144.0
+ 78:    0  702  386  386	 137.0
+ 79:    0  702  386  386	 137.0
+Compares bwv258-opt.npy saved @ Sat Oct 25 15:59:27 2025 with bwv258-opt-sa.npy saved @ Tue Dec  9 13:03:43 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv258-opt.npy
+mean: 58.9, median: 47.0, min: 43.0, max: 188.0, argmax: 80, deciles: [43.  43.  43.  43.  45.  47.  55.8 64.9 67.  81.1]
+Scores for bwv258-opt-sa.npy
+mean: 61.3, median: 56.0, min: 43.0, max: 124.0, argmax: 52, deciles: [ 43.   43.   43.   45.   47.   56.   59.   64.3  74.2 100.5]
+
+Worst 6 chords:
+bwv258-opt.npy
+#	Cent values		score
+ 83:  416  732  100  984	 188.0
+ 82:  416  732  100  984	 188.0
+ 81:  416  732  100  984	 188.0
+ 80:  416  732  100  984	 188.0
+139:  100  984  416  416	 119.0
+138:  100  984  416  416	 119.0
+
+bwv258-opt-sa.npy
+#	Cent values		score
+148:  200  586  200 1084	 124.0
+149:  200  586  200 1084	 124.0
+150:  200  698  200 1084	 124.0
+151:  200  698  200 1084	 124.0
+ 52:  200  902  200  586	 124.0
+ 53:  200  902  200  586	 124.0
+Compares bwv259-opt.npy saved @ Sat Oct 25 15:59:28 2025 with bwv259-opt-sa.npy saved @ Tue Dec  9 13:03:44 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv259-opt.npy
+mean: 53.4, median: 45.0, min: 43.0, max: 104.0, argmax: 74, deciles: [43. 43. 43. 45. 45. 45. 47. 63. 67. 71.]
+Scores for bwv259-opt-sa.npy
+mean: 58.0, median: 47.0, min: 43.0, max: 155.0, argmax: 80, deciles: [43. 43. 43. 45. 45. 47. 56. 63. 70. 82.]
+
+Worst 6 chords:
+bwv259-opt.npy
+#	Cent values		score
+ 74: 1084  586  725  270	 104.0
+173:  698  586 1084  382	  82.0
+  6:  382 1084  698  586	  82.0
+172:  698  586 1084  382	  82.0
+ 99:  382  698 1084  586	  82.0
+107:  200  586 1084   88	  82.0
+
+bwv259-opt-sa.npy
+#	Cent values		score
+ 80:  400 1102  716  400	 155.0
+ 81:  400 1102  716  400	 155.0
+ 87:  400 1102  716  604	 143.0
+112:  400 1102  716  604	 124.0
+ 55:  400 1102  716  716	 124.0
+113:  400 1102  716  716	 124.0
+Compares bwv260-opt.npy saved @ Sat Oct 25 15:59:28 2025 with bwv260-opt-sa.npy saved @ Tue Dec  9 13:03:45 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv260-opt.npy
+mean: 81.4, median: 47.0, min: 43.0, max: 296.0, argmax: 87, deciles: [ 43.  43.  43.  45.  45.  47.  47.  67. 171. 187.]
+Scores for bwv260-opt-sa.npy
+mean: 56.2, median: 47.0, min: 43.0, max: 127.0, argmax: 72, deciles: [43.  43.  43.  45.  45.  47.  47.  59.  65.4 75. ]
+
+Worst 6 chords:
+bwv260-opt.npy
+#	Cent values		score
+ 87: 1057  853  355   35	 296.0
+ 48:  884  698  386 1196	 255.0
+ 49:  884  698  386 1196	 255.0
+ 73: 1084  849  266   35	 248.0
+ 72: 1084  849  266   35	 248.0
+ 90: 1084  768  386  386	 227.0
+
+bwv260-opt-sa.npy
+#	Cent values		score
+ 72:  700  202 1086  700	 127.0
+ 87:  700  202 1086  700	 127.0
+ 73:  900  198   47  696	 127.0
+ 89:  900  198   47  696	 124.0
+ 18: 1100  714  216  714	 124.0
+ 19: 1100  714  216  714	 124.0
+Compares bwv261-opt.npy saved @ Sat Oct 25 15:59:28 2025 with bwv261-opt-sa.npy saved @ Tue Dec  9 13:03:46 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv261-opt.npy
+mean: 67.5, median: 47.0, min: 27.0, max: 278.0, argmax: 242, deciles: [ 27.   43.   43.   44.7  45.   47.   64.   67.   78.  114. ]
+Scores for bwv261-opt-sa.npy
+mean: 62.5, median: 55.0, min: 27.0, max: 124.0, argmax: 28, deciles: [ 27.   43.   43.   45.   45.   55.   64.   67.   75.  106.5]
+
+Worst 6 chords:
+bwv261-opt.npy
+#	Cent values		score
+242:  431  204   80 1049	 278.0
+243:  431  204   80 1049	 278.0
+161:  590  906 1137  359	 273.0
+160:  590  906 1137  359	 273.0
+271:   96  359  980  590	 238.0
+270:   96  359  980  590	 238.0
+
+bwv261-opt-sa.npy
+#	Cent values		score
+257:  170  605  872  170	 124.0
+256:  170  605  872  170	 124.0
+259:  227  662  929  431	 124.0
+258:  227  662  929  431	 124.0
+ 28:  900  900  198  584	 124.0
+ 29:  900  900  198  584	 124.0
+Compares bwv262-opt.npy saved @ Sat Oct 25 15:59:28 2025 with bwv262-opt-sa.npy saved @ Tue Dec  9 13:03:47 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv262-opt.npy
+mean: 48.9, median: 43.0, min: 27.0, max: 116.0, argmax: 55, deciles: [27. 27. 36. 43. 43. 43. 45. 47. 64. 74.]
+Scores for bwv262-opt-sa.npy
+mean: 50.8, median: 45.0, min: 27.0, max: 124.0, argmax: 22, deciles: [27. 27. 36. 43. 43. 45. 47. 57. 64. 74.]
+
+Worst 6 chords:
+bwv262-opt.npy
+#	Cent values		score
+183:  200   61  698  902	 116.0
+ 55:  200   61  698  902	 116.0
+115:  100  571 1069  571	 103.0
+113:  100  571 1069  571	 103.0
+114:  100  571 1069  571	 103.0
+112:  100  571 1069  571	 103.0
+
+bwv262-opt-sa.npy
+#	Cent values		score
+ 23:  900  198  584  198	 124.0
+ 22:  900  198  584  198	 124.0
+176:  900  198  584  198	 119.0
+177:  900  198  584  198	 119.0
+ 48:  200  200  586 1084	 119.0
+ 49:  200  200  586 1084	 119.0
+Compares bwv263-opt.npy saved @ Sat Oct 25 15:59:28 2025 with bwv263-opt-sa.npy saved @ Tue Dec  9 13:03:48 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv263-opt.npy
+mean: 51.9, median: 43.0, min: 21.0, max: 188.0, argmax: 104, deciles: [21.  43.  43.  43.  43.  43.  43.  45.  60.8 71. ]
+Scores for bwv263-opt-sa.npy
+mean: 50.0, median: 43.0, min: 21.0, max: 111.0, argmax: 86, deciles: [21.  43.  43.  43.  43.  43.  43.  45.  62.4 74. ]
+
+Worst 6 chords:
+bwv263-opt.npy
+#	Cent values		score
+105:  200  832  516 1084	 188.0
+104:  200  832  516 1084	 188.0
+183:  698  578 1196  200	 155.0
+112: 1168  991  354  852	 142.0
+113: 1168  991  354  852	 142.0
+ 86:  200   61  698  902	 116.0
+
+bwv263-opt-sa.npy
+#	Cent values		score
+183:  700  202 1086  700	 111.0
+ 86:  700  202 1086  700	 111.0
+104:  700  202 1086  700	 105.0
+105:  700  202 1086  700	 105.0
+103:  700  202 1086  700	  96.0
+166:  700  202 1086  700	  96.0
+Compares bwv264-opt.npy saved @ Tue Dec  9 13:03:38 2025 with bwv264-opt-sa.npy saved @ Tue Dec  9 13:03:48 2025 
+  #    original cent values	 score  	transformed cents        score	    delta	 no pitch class change
+Scores for bwv264-opt.npy
+mean: 56.0, median: 43.0, min: 43.0, max: 206.0, argmax: 110, deciles: [ 43.  43.  43.  43.  43.  43.  45.  45.  47. 100.]
+Scores for bwv264-opt-sa.npy
+mean: 50.3, median: 43.0, min: 43.0, max: 124.0, argmax: 18, deciles: [43.  43.  43.  43.  43.  43.  45.  45.  47.  67.9]
+
+Worst 6 chords:
+bwv264-opt.npy
+#	Cent values		score
+110:  700  572  100  368	 206.0
+ 40: 1100  869  216  216	 203.0
+ 41: 1100  869  216  216	 203.0
+ 95:    0  884  235  582	 196.0
+ 94:    0  884  235  582	 196.0
+107:  700  700  931  384	 135.0
+
+bwv264-opt-sa.npy
+#	Cent values		score
+135:  227 1111  725  725	 124.0
+ 19:  227 1111  725  725	 124.0
+ 18:  227 1111  725  725	 124.0
+103:  227 1111  725  725	 124.0
+ 47:  700  384 1086  384	 124.0
+ 94:  700  384 1086  384	 100.0

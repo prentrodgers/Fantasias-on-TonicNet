@@ -1,0 +1,9 @@
+FROM registry.fedoraproject.org/fedora:40
+RUN dnf upgrade -y
+RUN dnf install -y python3-pip csound-devel sox musescore
+RUN dnf clean all -y
+RUN pip install numpy matplotlib scipy jupyterlab jupyter muspy mido music21
+COPY slide_tuning_k8s.ipynb .
+EXPOSE 8888
+CMD ["jupyter", "lab", "--allow-root", "--no-browser", "--ip 0.0.0.0", "port=8888"]
+

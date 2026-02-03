@@ -1,0 +1,283 @@
+2025-10-08 13:47:29,494 - INFO - chord_num = 6, cent_value_chord = array([200, 900, 400, 900]), pitch_class_chord = array([2, 9, 4, 9]), 5079.0
+2025-10-08 13:47:29,494 - INFO - In _select_ratios. interval = array([200, 900]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,494 - INFO - in _select_ratios. initial_ratio_index = 38, delta = 700
+2025-10-08 13:47:29,494 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,494 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([38, 37, 39, 36, 40, 35, 41, 34, 42, 33, 43, 32, 44, 31, 45, 30, 46,
+       29, 47, 28, 48, 27, 49, 26, 50, 25, 51, 24, 52, 23, 53])
+2025-10-08 13:47:29,494 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([38, 37, 39, 36, 40, 35, 41, 34, 42, 33, 43, 32, 44, 31, 45, 30, 46,
+       29, 47, 28, 48, 27, 49, 26, 50, 25, 51, 24, 52, 23, 53])
+2025-10-08 13:47:29,494 - INFO - in _select_ratios. banned_intervals = array([ True,  True,  True, False,  True, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,494 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([38, 37, 39, 40])
+2025-10-08 13:47:29,494 - INFO - in _select_ratios: sorted_indices = array([38, 40, 37, 39])
+2025-10-08 13:47:29,494 - INFO - in _select_ratios: valid intervals: [('3/2', 702, 5), ('20/13', 746, 33), ('22/15', 663, 37), ('26/17', 736, 43)]
+2025-10-08 13:47:29,494 - INFO - in _select_ratios: [array([  1.5, 702. ,   5. ]), array([  1.53846154, 746.        ,  33.        ]), array([  1.46666667, 663.        ,  37.        ]), array([  1.52941176, 736.        ,  43.        ])]
+2025-10-08 13:47:29,494 - INFO - Uncached result. key = (200, 900), interval = array([200, 900]), result = (array([38, 40, 37, 39]), 1) 
+2025-10-08 13:47:29,495 - INFO - Valid alternatives for the interval: [200 900]: [('3/2', 702, 5), ('20/13', 746, 33), ('22/15', 663, 37), ('26/17', 736, 43)]
+2025-10-08 13:47:29,495 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 736.0, cent_moves = 1
+2025-10-08 13:47:29,495 - INFO - pitch_class_chord[inx[1]] = 9, pitch_class_chord[inx[0]] = 2, 7
+2025-10-08 13:47:29,495 - INFO - cent_moves = 1. pitch_class_interval = 7, cent_value_interval_choice = 736.0, pitch_class_interval = 7
+2025-10-08 13:47:29,495 - INFO - ratios[combo_num] = (736.0, 7, 1.5294117647058822)
+2025-10-08 13:47:29,495 - INFO - In _select_ratios. interval = array([200, 400]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,495 - INFO - in _select_ratios. initial_ratio_index = 10, delta = 200
+2025-10-08 13:47:29,495 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,495 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([10,  9, 11,  8, 12,  7, 13,  6, 14,  5, 15,  4, 16,  3, 17,  2, 18,
+        1, 19,  0, 20, -1, 21, -2, 22, -3, 23, -4, 24, -5, 25])
+2025-10-08 13:47:29,495 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([10,  9, 11,  8, 12,  7, 13,  6, 14,  5, 15,  4, 16,  3, 17,  2, 18,
+        1, 19,  0, 20,  0, 21,  0, 22,  0, 23,  0, 24,  0, 25])
+2025-10-08 13:47:29,495 - INFO - in _select_ratios. banned_intervals = array([ True,  True,  True,  True,  True,  True,  True, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,495 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([10,  9, 11,  8, 12,  7, 13])
+2025-10-08 13:47:29,495 - INFO - in _select_ratios: sorted_indices = array([12, 10,  9,  8,  7, 13, 11])
+2025-10-08 13:47:29,495 - INFO - in _select_ratios: valid intervals: [('8/7', 231, 15), ('9/8', 204, 17), ('10/9', 182, 19), ('11/10', 165, 21), ('12/11', 151, 23), ('15/13', 248, 28), ('17/15', 217, 32)]
+2025-10-08 13:47:29,495 - INFO - in _select_ratios: [array([  1.14285714, 231.        ,  15.        ]), array([  1.125, 204.   ,  17.   ]), array([  1.11111111, 182.        ,  19.        ]), array([  1.1, 165. ,  21. ]), array([  1.09090909, 151.        ,  23.        ]), array([  1.15384615, 248.        ,  28.        ]), array([  1.13333333, 217.        ,  32.        ])]
+2025-10-08 13:47:29,495 - INFO - Uncached result. key = (200, 400), interval = array([200, 400]), result = (array([12, 10,  9,  8,  7, 13, 11]), 1) 
+2025-10-08 13:47:29,495 - INFO - Valid alternatives for the interval: [200 400]: [('8/7', 231, 15), ('9/8', 204, 17), ('10/9', 182, 19), ('11/10', 165, 21), ('12/11', 151, 23), ('15/13', 248, 28), ('17/15', 217, 32)]
+2025-10-08 13:47:29,495 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 165.0, cent_moves = 1
+2025-10-08 13:47:29,495 - INFO - pitch_class_chord[inx[1]] = 4, pitch_class_chord[inx[0]] = 2, 2
+2025-10-08 13:47:29,495 - INFO - cent_moves = 1. pitch_class_interval = 2, cent_value_interval_choice = 165.0, pitch_class_interval = 2
+2025-10-08 13:47:29,495 - INFO - ratios[combo_num] = (165.0, 2, 1.1)
+2025-10-08 13:47:29,495 - INFO - Cache hit. Returning the cached value of key = (200, 900), interval = array([200, 900]), self.cache[key] = (array([38, 40, 37, 39]), 1)
+2025-10-08 13:47:29,495 - INFO - Valid alternatives for the interval: [200 900]: [('3/2', 702, 5), ('20/13', 746, 33), ('22/15', 663, 37), ('26/17', 736, 43)]
+2025-10-08 13:47:29,495 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 702.0, cent_moves = 1
+2025-10-08 13:47:29,496 - INFO - pitch_class_chord[inx[1]] = 9, pitch_class_chord[inx[0]] = 2, 7
+2025-10-08 13:47:29,496 - INFO - cent_moves = 1. pitch_class_interval = 7, cent_value_interval_choice = 702.0, pitch_class_interval = 7
+2025-10-08 13:47:29,496 - INFO - ratios[combo_num] = (702.0, 7, 1.5)
+2025-10-08 13:47:29,496 - INFO - Cache hit. Returning the cached value of key = (900, 400), interval = array([900, 400]), self.cache[key] = (array([27, 25, 28, 26]), -1)
+2025-10-08 13:47:29,496 - INFO - Valid alternatives for the interval: [900 400]: [('4/3', 498, 7), ('13/10', 454, 23), ('15/11', 537, 26), ('17/13', 464, 30)]
+2025-10-08 13:47:29,496 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 464.0, cent_moves = -1
+2025-10-08 13:47:29,496 - INFO - pitch_class_chord[inx[1]] = 4, pitch_class_chord[inx[0]] = 9, -5
+2025-10-08 13:47:29,496 - INFO - cent_moves = -1. pitch_class_interval = -5, cent_value_interval_choice = -464.0, pitch_class_interval = -5
+2025-10-08 13:47:29,496 - INFO - ratios[combo_num] = (-464.0, -5, 1.3076923076923077)
+2025-10-08 13:47:29,496 - INFO - Cache hit. Returning the cached value of key = (900, 900), interval = array([900, 900]), self.cache[key] = (array([0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]), -1)
+2025-10-08 13:47:29,496 - INFO - Valid alternatives for the interval: [900 900]: [('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2), ('1/1', 0, 2)]
+2025-10-08 13:47:29,496 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 0.0, cent_moves = -1
+2025-10-08 13:47:29,496 - INFO - pitch_class_chord[inx[1]] = 9, pitch_class_chord[inx[0]] = 9, 0
+2025-10-08 13:47:29,496 - INFO - cent_moves = -1. pitch_class_interval = 0, cent_value_interval_choice = -0.0, pitch_class_interval = 0
+2025-10-08 13:47:29,496 - INFO - ratios[combo_num] = (-0.0, 0, 1.0)
+2025-10-08 13:47:29,496 - INFO - Cache hit. Returning the cached value of key = (400, 900), interval = array([400, 900]), self.cache[key] = (array([27, 25, 28, 26]), 1)
+2025-10-08 13:47:29,496 - INFO - Valid alternatives for the interval: [400 900]: [('4/3', 498, 7), ('13/10', 454, 23), ('15/11', 537, 26), ('17/13', 464, 30)]
+2025-10-08 13:47:29,496 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 498.0, cent_moves = 1
+2025-10-08 13:47:29,496 - INFO - pitch_class_chord[inx[1]] = 9, pitch_class_chord[inx[0]] = 4, 5
+2025-10-08 13:47:29,496 - INFO - cent_moves = 1. pitch_class_interval = 5, cent_value_interval_choice = 498.0, pitch_class_interval = 5
+2025-10-08 13:47:29,496 - INFO - ratios[combo_num] = (498.0, 5, 1.3333333333333333)
+2025-10-08 13:47:29,496 - INFO - All the interval ratios: [(736.0, 7.0, '26/17'), (165.0, 2.0, '11/10'), (702.0, 7.0, '3/2'), (-464.0, -5.0, '17/13'), (-0.0, 0.0, '1/1'), (498.0, 5.0, '4/3')]
+2025-10-08 13:47:29,496 - INFO - Unique interval ratios: [(-464.0, -5.0, '17/13'), (-0.0, 0.0, '1/1'), (165.0, 2.0, '11/10'), (498.0, 5.0, '4/3'), (736.0, 7.0, '26/17')]
+2025-10-08 13:47:29,496 - INFO - Unique pitch class interval: [-5, 0, 2, 5, 7]
+2025-10-08 13:47:29,496 - INFO - Unique ratio in cents:  [-464.0, -0.0, 165.0, 498.0, 736.0]
+2025-10-08 13:47:29,496 - INFO - Unique ratio string: ['17/13', '1/1', '11/10', '4/3', '26/17']
+2025-10-08 13:47:29,496 - INFO - 6: Unique ratios: [(-464.0, -5, '17/13'), (-0.0, 0, '1/1'), (165.0, 2, '11/10'), (498.0, 5, '4/3'), (736.0, 7, '26/17')]
+2025-10-08 13:47:29,496 - INFO - about to call build chord. pitch_class_chord =array([2, 9, 4, 9])
+2025-10-08 13:47:29,496 - INFO - Taking those intervals and building a chord. cent_value_chord = array([200, 900, 400, 900]), pitch_class_chord = array([2, 9, 4, 9])
+2025-10-08 13:47:29,496 - INFO - 1st note in chord: 200
+2025-10-08 13:47:29,496 - INFO - 1: pitch_class_chord[note_num] = 9 - 2 = 7
+2025-10-08 13:47:29,496 - INFO - looking for pitch_class_interval = 7, in unique_sorted_ratios[:,1] = array([-5.,  0.,  2.,  5.,  7.]), pitch_class_interval in unique_sorted_ratios[:,1] = True
+2025-10-08 13:47:29,496 - INFO - cent_value_interval_inx = array([4]), unique_sorted_ratios[cent_value_interval_inx] = array([[736.        ,   7.        ,   1.52941176]])
+2025-10-08 13:47:29,496 - INFO - 1: Chose an interval: pitch_class_interval = 7
+2025-10-08 13:47:29,496 - INFO - cent_value_interval_inx[0] = 4
+2025-10-08 13:47:29,496 - INFO - unique_sorted_ratios[cent_value_interval_inx, 0][0] = 736.0
+2025-10-08 13:47:29,496 - INFO - note_num = 1 value in chord: 936
+2025-10-08 13:47:29,496 - INFO - 2: pitch_class_chord[note_num] = 4 - 9 = -5
+2025-10-08 13:47:29,496 - INFO - looking for pitch_class_interval = -5, in unique_sorted_ratios[:,1] = array([-5.,  0.,  2.,  5.,  7.]), pitch_class_interval in unique_sorted_ratios[:,1] = True
+2025-10-08 13:47:29,497 - INFO - cent_value_interval_inx = array([0]), unique_sorted_ratios[cent_value_interval_inx] = array([[-464.        ,   -5.        ,    1.30769231]])
+2025-10-08 13:47:29,497 - INFO - 2: Chose an interval: pitch_class_interval = -5
+2025-10-08 13:47:29,497 - INFO - cent_value_interval_inx[0] = 0
+2025-10-08 13:47:29,497 - INFO - unique_sorted_ratios[cent_value_interval_inx, 0][0] = -464.0
+2025-10-08 13:47:29,497 - INFO - note_num = 2 value in chord: 472
+2025-10-08 13:47:29,497 - INFO - 3: pitch_class_chord[note_num] = 9 - 4 = 5
+2025-10-08 13:47:29,497 - INFO - looking for pitch_class_interval = 5, in unique_sorted_ratios[:,1] = array([-5.,  0.,  2.,  5.,  7.]), pitch_class_interval in unique_sorted_ratios[:,1] = True
+2025-10-08 13:47:29,497 - INFO - cent_value_interval_inx = array([3]), unique_sorted_ratios[cent_value_interval_inx] = array([[498.        ,   5.        ,   1.33333333]])
+2025-10-08 13:47:29,497 - INFO - 3: Chose an interval: pitch_class_interval = 5
+2025-10-08 13:47:29,497 - INFO - cent_value_interval_inx[0] = 3
+2025-10-08 13:47:29,497 - INFO - unique_sorted_ratios[cent_value_interval_inx, 0][0] = 498.0
+2025-10-08 13:47:29,497 - INFO - note_num = 3 value in chord: 970
+2025-10-08 13:47:29,497 - INFO - Final tuning: cent_value_chord = array([200, 936, 472, 970]), 
+2025-10-08 13:47:29,497 - INFO - pitch_class_violation = True, violation_total = 1 
+2025-10-08 13:47:29,497 - INFO - 6: pitch_class_chord = array([2, 9, 4, 9])
+2025-10-08 13:47:29,497 - INFO - Starting chord: pitch_class_chord = array([ 2,  9,  5, 10]), cent_value_chord = array([200, 936, 472, 970])
+2025-10-08 13:47:29,497 - INFO - Interval: (0, 1), ending pitch_class: 9
+2025-10-08 13:47:29,497 - INFO - max_cent_interval = 749, pitch_class of max target: 9
+2025-10-08 13:47:29,497 - INFO - min_cent_interval = 651, pitch_class of min target: 9
+2025-10-08 13:47:29,497 - INFO - Interval: (0, 2), ending pitch_class: 5
+2025-10-08 13:47:29,497 - INFO - max_cent_interval = 349, pitch_class of max target: 5
+2025-10-08 13:47:29,497 - INFO - min_cent_interval = 251, pitch_class of min target: 5
+2025-10-08 13:47:29,497 - INFO - Interval: (0, 3), ending pitch_class: 10
+2025-10-08 13:47:29,497 - INFO - max_cent_interval = 849, pitch_class of max target: 10
+2025-10-08 13:47:29,497 - INFO - min_cent_interval = 751, pitch_class of min target: 10
+2025-10-08 13:47:29,497 - INFO - Interval: (1, 2), ending pitch_class: 5
+2025-10-08 13:47:29,497 - INFO - max_cent_interval = -387, pitch_class of max target: 5
+2025-10-08 13:47:29,497 - INFO - min_cent_interval = -485, pitch_class of min target: 5
+2025-10-08 13:47:29,497 - INFO - Interval: (1, 3), ending pitch_class: 10
+2025-10-08 13:47:29,497 - INFO - max_cent_interval = 113, pitch_class of max target: 10
+2025-10-08 13:47:29,497 - INFO - min_cent_interval = 15, pitch_class of min target: 10
+2025-10-08 13:47:29,497 - INFO - Interval: (2, 3), ending pitch_class: 10
+2025-10-08 13:47:29,497 - INFO - max_cent_interval = 577, pitch_class of max target: 10
+2025-10-08 13:47:29,497 - INFO - min_cent_interval = 479, pitch_class of min target: 10
+2025-10-08 13:47:29,497 - INFO - chord_num = 6, cent_value_chord = array([200, 936, 472, 970]), pitch_class_chord = array([ 2,  9,  5, 10]), 3170.0
+2025-10-08 13:47:29,497 - INFO - In _select_ratios. interval = array([200, 936]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,497 - INFO - in _select_ratios. initial_ratio_index = 39, delta = 736
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([39, 38, 40, 37, 41, 36, 42, 35, 43, 34, 44, 33, 45, 32, 46, 31, 47,
+       30, 48, 29, 49, 28, 50, 27, 51, 26, 52, 25, 53, 24, 54])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([39, 38, 40, 37, 41, 36, 42, 35, 43, 34, 44, 33, 45, 32, 46, 31, 47,
+       30, 48, 29, 49, 28, 50, 27, 51, 26, 52, 25, 53, 24, 54])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. banned_intervals = array([ True,  True,  True,  True, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([39, 38, 40, 37])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios: sorted_indices = array([38, 40, 37, 39])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios: valid intervals: [('3/2', 702, 5), ('20/13', 746, 33), ('22/15', 663, 37), ('26/17', 736, 43)]
+2025-10-08 13:47:29,498 - INFO - in _select_ratios: [array([  1.5, 702. ,   5. ]), array([  1.53846154, 746.        ,  33.        ]), array([  1.46666667, 663.        ,  37.        ]), array([  1.52941176, 736.        ,  43.        ])]
+2025-10-08 13:47:29,498 - INFO - Uncached result. key = (200, 936), interval = array([200, 936]), result = (array([38, 40, 37, 39]), 1) 
+2025-10-08 13:47:29,498 - INFO - Valid alternatives for the interval: [200 936]: [('3/2', 702, 5), ('20/13', 746, 33), ('22/15', 663, 37), ('26/17', 736, 43)]
+2025-10-08 13:47:29,498 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 663.0, cent_moves = 1
+2025-10-08 13:47:29,498 - INFO - pitch_class_chord[inx[1]] = 9, pitch_class_chord[inx[0]] = 2, 7
+2025-10-08 13:47:29,498 - INFO - cent_moves = 1. pitch_class_interval = 7, cent_value_interval_choice = 663.0, pitch_class_interval = 7
+2025-10-08 13:47:29,498 - INFO - ratios[combo_num] = (663.0, 7, 1.4666666666666666)
+2025-10-08 13:47:29,498 - INFO - In _select_ratios. interval = array([200, 472]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. initial_ratio_index = 15, delta = 272
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([15, 14, 16, 13, 17, 12, 18, 11, 19, 10, 20,  9, 21,  8, 22,  7, 23,
+        6, 24,  5, 25,  4, 26,  3, 27,  2, 28,  1, 29,  0, 30])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([15, 14, 16, 13, 17, 12, 18, 11, 19, 10, 20,  9, 21,  8, 22,  7, 23,
+        6, 24,  5, 25,  4, 26,  3, 27,  2, 28,  1, 29,  0, 30])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. banned_intervals = array([ True,  True,  True, False,  True, False,  True, False,  True,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([15, 14, 16, 17, 18, 19])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios: sorted_indices = array([17, 14, 19, 16, 18, 15])
+2025-10-08 13:47:29,498 - INFO - in _select_ratios: valid intervals: [('6/5', 316, 11), ('7/6', 267, 13), ('11/9', 347, 20), ('13/11', 289, 24), ('17/14', 336, 31), ('20/17', 281, 37)]
+2025-10-08 13:47:29,499 - INFO - in _select_ratios: [array([  1.2, 316. ,  11. ]), array([  1.16666667, 267.        ,  13.        ]), array([  1.22222222, 347.        ,  20.        ]), array([  1.18181818, 289.        ,  24.        ]), array([  1.21428571, 336.        ,  31.        ]), array([  1.17647059, 281.        ,  37.        ])]
+2025-10-08 13:47:29,499 - INFO - Uncached result. key = (200, 472), interval = array([200, 472]), result = (array([17, 14, 19, 16, 18, 15]), 1) 
+2025-10-08 13:47:29,499 - INFO - Valid alternatives for the interval: [200 472]: [('6/5', 316, 11), ('7/6', 267, 13), ('11/9', 347, 20), ('13/11', 289, 24), ('17/14', 336, 31), ('20/17', 281, 37)]
+2025-10-08 13:47:29,499 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 347.0, cent_moves = 1
+2025-10-08 13:47:29,499 - INFO - pitch_class_chord[inx[1]] = 5, pitch_class_chord[inx[0]] = 2, 3
+2025-10-08 13:47:29,499 - INFO - cent_moves = 1. pitch_class_interval = 3, cent_value_interval_choice = 347.0, pitch_class_interval = 3
+2025-10-08 13:47:29,499 - INFO - ratios[combo_num] = (347.0, 3, 1.2222222222222223)
+2025-10-08 13:47:29,499 - INFO - In _select_ratios. interval = array([200, 970]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,499 - INFO - in _select_ratios. initial_ratio_index = 43, delta = 770
+2025-10-08 13:47:29,499 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,499 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([43, 42, 44, 41, 45, 40, 46, 39, 47, 38, 48, 37, 49, 36, 50, 35, 51,
+       34, 52, 33, 53, 32, 54, 31, 55, 30, 56, 29, 57, 28, 58])
+2025-10-08 13:47:29,499 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([43, 42, 44, 41, 45, 40, 46, 39, 47, 38, 48, 37, 49, 36, 50, 35, 51,
+       34, 52, 33, 53, 32, 54, 31, 55, 30, 56, 29, 57, 28, 58])
+2025-10-08 13:47:29,499 - INFO - in _select_ratios. banned_intervals = array([ True,  True,  True,  True,  True, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,499 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([43, 42, 44, 41, 45])
+2025-10-08 13:47:29,499 - INFO - in _select_ratios: sorted_indices = array([44, 43, 45, 42, 41])
+2025-10-08 13:47:29,499 - INFO - in _select_ratios: valid intervals: [('8/5', 814, 13), ('11/7', 782, 18), ('13/8', 840, 21), ('14/9', 765, 23), ('17/11', 754, 28)]
+2025-10-08 13:47:29,499 - INFO - in _select_ratios: [array([  1.6, 814. ,  13. ]), array([  1.57142857, 782.        ,  18.        ]), array([  1.625, 840.   ,  21.   ]), array([  1.55555556, 765.        ,  23.        ]), array([  1.54545455, 754.        ,  28.        ])]
+2025-10-08 13:47:29,499 - INFO - Uncached result. key = (200, 970), interval = array([200, 970]), result = (array([44, 43, 45, 42, 41]), 1) 
+2025-10-08 13:47:29,499 - INFO - Valid alternatives for the interval: [200 970]: [('8/5', 814, 13), ('11/7', 782, 18), ('13/8', 840, 21), ('14/9', 765, 23), ('17/11', 754, 28)]
+2025-10-08 13:47:29,499 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 782.0, cent_moves = 1
+2025-10-08 13:47:29,499 - INFO - pitch_class_chord[inx[1]] = 10, pitch_class_chord[inx[0]] = 2, 8
+2025-10-08 13:47:29,500 - INFO - cent_moves = 1. pitch_class_interval = 8, cent_value_interval_choice = 782.0, pitch_class_interval = 8
+2025-10-08 13:47:29,500 - INFO - ratios[combo_num] = (782.0, 8, 1.5714285714285714)
+2025-10-08 13:47:29,500 - INFO - In _select_ratios. interval = array([936, 472]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. initial_ratio_index = 26, delta = 464
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([26, 25, 27, 24, 28, 23, 29, 22, 30, 21, 31, 20, 32, 19, 33, 18, 34,
+       17, 35, 16, 36, 15, 37, 14, 38, 13, 39, 12, 40, 11, 41])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([26, 25, 27, 24, 28, 23, 29, 22, 30, 21, 31, 20, 32, 19, 33, 18, 34,
+       17, 35, 16, 36, 15, 37, 14, 38, 13, 39, 12, 40, 11, 41])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. banned_intervals = array([ True,  True, False,  True, False,  True, False,  True, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([26, 25, 24, 23, 22])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios: sorted_indices = array([23, 25, 22, 26, 24])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios: valid intervals: [('9/7', 435, 16), ('13/10', 454, 23), ('14/11', 418, 25), ('17/13', 464, 30), ('22/17', 446, 39)]
+2025-10-08 13:47:29,500 - INFO - in _select_ratios: [array([  1.28571429, 435.        ,  16.        ]), array([  1.3, 454. ,  23. ]), array([  1.27272727, 418.        ,  25.        ]), array([  1.30769231, 464.        ,  30.        ]), array([  1.29411765, 446.        ,  39.        ])]
+2025-10-08 13:47:29,500 - INFO - Uncached result. key = (936, 472), interval = array([936, 472]), result = (array([23, 25, 22, 26, 24]), -1) 
+2025-10-08 13:47:29,500 - INFO - Valid alternatives for the interval: [936 472]: [('9/7', 435, 16), ('13/10', 454, 23), ('14/11', 418, 25), ('17/13', 464, 30), ('22/17', 446, 39)]
+2025-10-08 13:47:29,500 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 464.0, cent_moves = -1
+2025-10-08 13:47:29,500 - INFO - pitch_class_chord[inx[1]] = 5, pitch_class_chord[inx[0]] = 9, -4
+2025-10-08 13:47:29,500 - INFO - cent_moves = -1. pitch_class_interval = -4, cent_value_interval_choice = -464.0, pitch_class_interval = -4
+2025-10-08 13:47:29,500 - INFO - ratios[combo_num] = (-464.0, -4, 1.3076923076923077)
+2025-10-08 13:47:29,500 - INFO - In _select_ratios. interval = array([936, 970]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. initial_ratio_index = 1, delta = 34
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([  1,   0,   2,  -1,   3,  -2,   4,  -3,   5,  -4,   6,  -5,   7,
+        -6,   8,  -7,   9,  -8,  10,  -9,  11, -10,  12, -11,  13, -12,
+        14, -13,  15, -14,  16])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([ 1,  0,  2,  0,  3,  0,  4,  0,  5,  0,  6,  0,  7,  0,  8,  0,  9,
+        0, 10,  0, 11,  0, 12,  0, 13,  0, 14,  0, 15,  0, 16])
+2025-10-08 13:47:29,500 - INFO - in _select_ratios. banned_intervals = array([ True, False,  True, False,  True, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([1, 2, 3])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios: sorted_indices = array([3, 2, 1])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios: valid intervals: [('16/15', 112, 31), ('17/16', 105, 33), ('18/17', 99, 35)]
+2025-10-08 13:47:29,501 - INFO - in _select_ratios: [array([  1.06666667, 112.        ,  31.        ]), array([  1.0625, 105.    ,  33.    ]), array([ 1.05882353, 99.        , 35.        ])]
+2025-10-08 13:47:29,501 - INFO - Uncached result. key = (936, 970), interval = array([936, 970]), result = (array([3, 2, 1]), 1) 
+2025-10-08 13:47:29,501 - INFO - Valid alternatives for the interval: [936 970]: [('16/15', 112, 31), ('17/16', 105, 33), ('18/17', 99, 35)]
+2025-10-08 13:47:29,501 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 99.0, cent_moves = 1
+2025-10-08 13:47:29,501 - INFO - pitch_class_chord[inx[1]] = 10, pitch_class_chord[inx[0]] = 9, 1
+2025-10-08 13:47:29,501 - INFO - cent_moves = 1. pitch_class_interval = 1, cent_value_interval_choice = 99.0, pitch_class_interval = 1
+2025-10-08 13:47:29,501 - INFO - ratios[combo_num] = (99.0, 1, 1.0588235294117647)
+2025-10-08 13:47:29,501 - INFO - In _select_ratios. interval = array([472, 970]), tolerance = 1, self.tonal_diamond.shape = (66, 3)
+2025-10-08 13:47:29,501 - INFO - in _select_ratios. initial_ratio_index = 27, delta = 498
+2025-10-08 13:47:29,501 - INFO - in _select_ratios. indices_to_tonal_diamond = array([  0,  -1,   1,  -2,   2,  -3,   3,  -4,   4,  -5,   5,  -6,   6,
+        -7,   7,  -8,   8,  -9,   9, -10,  10, -11,  11, -12,  12, -13,
+        13, -14,  14, -15,  15])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios. after recentering: indices_to_tonal_diamond = array([27, 26, 28, 25, 29, 24, 30, 23, 31, 22, 32, 21, 33, 20, 34, 19, 35,
+       18, 36, 17, 37, 16, 38, 15, 39, 14, 40, 13, 41, 12, 42])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios. after clipping: indices_to_tonal_diamond = array([27, 26, 28, 25, 29, 24, 30, 23, 31, 22, 32, 21, 33, 20, 34, 19, 35,
+       18, 36, 17, 37, 16, 38, 15, 39, 14, 40, 13, 41, 12, 42])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios. banned_intervals = array([ True, False,  True, False,  True, False,  True, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False, False, False, False, False, False,
+       False, False, False, False])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios. after removing banned intervals: indices_to_tonal_diamond = array([27, 28, 29, 30])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios: sorted_indices = array([27, 29, 28, 30])
+2025-10-08 13:47:29,501 - INFO - in _select_ratios: valid intervals: [('4/3', 498, 7), ('11/8', 551, 19), ('15/11', 537, 26), ('18/13', 563, 31)]
+2025-10-08 13:47:29,501 - INFO - in _select_ratios: [array([  1.33333333, 498.        ,   7.        ]), array([  1.375, 551.   ,  19.   ]), array([  1.36363636, 537.        ,  26.        ]), array([  1.38461538, 563.        ,  31.        ])]
+2025-10-08 13:47:29,501 - INFO - Uncached result. key = (472, 970), interval = array([472, 970]), result = (array([27, 29, 28, 30]), 1) 
+2025-10-08 13:47:29,501 - INFO - Valid alternatives for the interval: [472 970]: [('4/3', 498, 7), ('11/8', 551, 19), ('15/11', 537, 26), ('18/13', 563, 31)]
+2025-10-08 13:47:29,501 - INFO - tonal_diamond[interval_indices[suggested_inx],1] = 498.0, cent_moves = 1
+2025-10-08 13:47:29,501 - INFO - pitch_class_chord[inx[1]] = 10, pitch_class_chord[inx[0]] = 5, 5
+2025-10-08 13:47:29,501 - INFO - cent_moves = 1. pitch_class_interval = 5, cent_value_interval_choice = 498.0, pitch_class_interval = 5
+2025-10-08 13:47:29,501 - INFO - ratios[combo_num] = (498.0, 5, 1.3333333333333333)
+2025-10-08 13:47:29,502 - INFO - All the interval ratios: [(663.0, 7.0, '22/15'), (347.0, 3.0, '11/9'), (782.0, 8.0, '11/7'), (-464.0, -4.0, '17/13'), (99.0, 1.0, '18/17'), (498.0, 5.0, '4/3')]
+2025-10-08 13:47:29,502 - INFO - Unique interval ratios: [(-464.0, -4.0, '17/13'), (99.0, 1.0, '18/17'), (347.0, 3.0, '11/9'), (498.0, 5.0, '4/3'), (663.0, 7.0, '22/15'), (782.0, 8.0, '11/7')]
+2025-10-08 13:47:29,502 - INFO - Unique pitch class interval: [-4, 1, 3, 5, 7, 8]
+2025-10-08 13:47:29,502 - INFO - Unique ratio in cents:  [-464.0, 99.0, 347.0, 498.0, 663.0, 782.0]
+2025-10-08 13:47:29,502 - INFO - Unique ratio string: ['17/13', '18/17', '11/9', '4/3', '22/15', '11/7']
+2025-10-08 13:47:29,502 - INFO - 6: Unique ratios: [(-464.0, -4, '17/13'), (99.0, 1, '18/17'), (347.0, 3, '11/9'), (498.0, 5, '4/3'), (663.0, 7, '22/15'), (782.0, 8, '11/7')]
+2025-10-08 13:47:29,502 - INFO - about to call build chord. pitch_class_chord =array([2, 9, 4, 9])
+2025-10-08 13:47:29,502 - INFO - Taking those intervals and building a chord. cent_value_chord = array([200, 936, 472, 970]), pitch_class_chord = array([2, 9, 4, 9])
+2025-10-08 13:47:29,502 - INFO - 1st note in chord: 200
+2025-10-08 13:47:29,502 - INFO - 1: pitch_class_chord[note_num] = 9 - 2 = 7
+2025-10-08 13:47:29,502 - INFO - looking for pitch_class_interval = 7, in unique_sorted_ratios[:,1] = array([-4.,  1.,  3.,  5.,  7.,  8.]), pitch_class_interval in unique_sorted_ratios[:,1] = True
+2025-10-08 13:47:29,502 - INFO - cent_value_interval_inx = array([4]), unique_sorted_ratios[cent_value_interval_inx] = array([[663.        ,   7.        ,   1.46666667]])
+2025-10-08 13:47:29,502 - INFO - 1: Chose an interval: pitch_class_interval = 7
+2025-10-08 13:47:29,502 - INFO - cent_value_interval_inx[0] = 4
+2025-10-08 13:47:29,502 - INFO - unique_sorted_ratios[cent_value_interval_inx, 0][0] = 663.0
+2025-10-08 13:47:29,502 - INFO - note_num = 1 value in chord: 863
+2025-10-08 13:47:29,502 - INFO - 2: pitch_class_chord[note_num] = 4 - 9 = -5
+2025-10-08 13:47:29,502 - INFO - looking for pitch_class_interval = -5, in unique_sorted_ratios[:,1] = array([-4.,  1.,  3.,  5.,  7.,  8.]), pitch_class_interval in unique_sorted_ratios[:,1] = False
+2025-10-08 13:47:29,502 - INFO - Trouble in pitch_class_chord = array([2, 9, 4, 9]). looking for -5 in [-4.  1.  3.  5.  7.  8.] and not finding it. 
+2025-10-08 13:47:29,502 - INFO - Back from build_chord. found_ratios = False, chord_num = 6, cent_value_chord = array([200, 863, 472, 970])

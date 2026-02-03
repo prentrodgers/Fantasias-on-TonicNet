@@ -1,9 +1,8 @@
 """
 adaptive_tuning_util.py — Internal copy
 This file is an internal repository copy of the project's adaptive tuning utilities.
-Author: Prent (project owner).
+Author: Prent Rodgers (project owner).
 Date: 2026-02-03
-Note: This is NOT a third-party vendorized dependency — it is project-owned code.
 """
 
 from . import diamond_music_utils as dmu

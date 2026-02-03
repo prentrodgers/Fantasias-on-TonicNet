@@ -1,0 +1,5 @@
+version: w
+mean: 84.0
+median: 87.0
+min: 39.0
+max: 153.0

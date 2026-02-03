@@ -1,0 +1,5 @@
+version: bwv259
+mean: 53.2
+median: 45.0
+min: 43.0
+max: 104.0

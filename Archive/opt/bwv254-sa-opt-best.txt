@@ -1,0 +1,5 @@
+version: bwv254
+mean: 54.2
+median: 45.0
+min: 28.0
+max: 82.0

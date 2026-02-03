@@ -1,0 +1,2 @@
+01 - INFO - Logger started, writing to compare_chord_files.log, level=INFO
+01 - INFO - limit_value = 19, limit_denominator = 50, tonal_diamond_values.shape = (84, 3)

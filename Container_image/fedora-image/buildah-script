@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -o errexit
+
+# Create a container
+CONTAINER=$(buildah from scratch)
+
+# Mount the container filesystem
+MOUNTPOINT=$(buildah mount $CONTAINER)
+
+# Install a basic filesystem and minimal set of packages
+dnf install -y --installroot $MOUNTPOINT  --releasever 40 python3-pip csound-devel sox musescore lame tree tar --nodocs --setopt install_weak_deps=False
+
+dnf clean all -y --installroot $MOUNTPOINT --releasever 40
+
+# buildah run $CONTAINER ENV TZ="America/Los_Angeles"
+
+buildah run $CONTAINER pip install --root-user-action=ignore jupyter numpy matplotlib scipy jupyterlab muspy mido music21
+
+# Copy the notebook and the helper utilities 
+# I don't need these because the pvc already has them. 
+# buildah copy $CONTAINER slide_tuning_k8s.ipynb .
+buildah copy $CONTAINER adaptive_tuning_util.py .
+buildah copy $CONTAINER diamond_music_utils.py .
+
+# Expose Port 8888/tcp
+buildah config --port 8888 $CONTAINER
+
+# Cleanup
+buildah unmount $CONTAINER
+# Start jupyter
+buildah config --cmd  "jupyter lab --allow-root --no-browser --ip 0.0.0.0 --port=8888" $CONTAINER
+# buildah config --cmd  "bash" $CONTAINER
+# Save the container to an image
+buildah commit --squash $CONTAINER mini-jupyter

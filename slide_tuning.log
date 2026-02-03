@@ -1,0 +1,390 @@
+03 12:41:07 - INFO - limit_value = 19, limit_denominator = 50, tonal_diamond_values.shape = (84, 3)
+03 12:41:07 - INFO - save_midi_file = False, 
+03 12:41:07 - INFO - version = 'bwv253', chorale.shape = (4, 160), root = 9, keys[root] = 'A♮', mode = 'major', time_sig = '4/4'
+03 12:41:07 - INFO - In load_chorale_in_cents. About to load top_notes from file_name = '/home/prent/Dropbox/Tutorials/TonicNet/Archive/opt/bwv253top-notes.npy'
+03 12:41:07 - INFO - chorale_in_cents.shape = (4, 160), chorale.shape = (4, 160)
+03 12:41:07 - INFO - Current top_notes:
+03 12:41:07 - INFO -    0    1    2    3    4    5    6    7    8    9   10   11
+03 12:41:07 - INFO -   A♮   E♮   C♯   B♮   F♯   G♯   D♮   F♮   D♯   G♮   C♮   A♯
+03 12:41:07 - INFO -    9    4    1   11    6    8    2    5    3    7    0   10
+03 12:41:07 - INFO -  914  416  100 1102  586  786  200  486  300  698    0 1000
+03 12:41:07 - INFO - version = 'bwv253', chorale.shape = (4, 160), cent_value_chorale.shape = (4, 160), top_notes.shape = (2, 12), short_repeats = False
+03 12:41:07 - INFO - Using repeat pattern: pattern = array([ 1,  3,  5, 11, 17, 31, 47, 71])
+03 12:41:07 - INFO - After shuffle: pattern = array([ 3, 47, 71,  3, 17,  5, 17,  5])
+03 12:41:07 - INFO - created repeats pattern using primes. primes = array([ 1,  3,  5, 11, 17, 31, 47, 71]), repeats[:primes.shape[0]] = array([ 3, 47, 71,  3, 17,  5, 17,  5])
+03 12:41:07 - INFO - repeats.shape = (160,), after merging octaves and cents chorale_in_cents_octaves.shape = (4, 160, 2), after repeats applied: choral_octaves_repeated.shape = (4, 3360, 2)
+03 12:41:07 - INFO - Before fixing octave values based on 1150+ cent values: (array([3., 4., 5., 6.]), array([ 36, 224, 324,  56]))
+03 12:41:07 - INFO - After fixing octave values based on 1150+ cent values: (array([3., 4., 5., 6.]), array([ 36, 224, 324,  56]))
+03 12:41:07 - INFO - about to call build_glides_array with choral_octaves_repeated.shape = (4, 3360, 2)
+03 12:41:07 - INFO - stored_gliss.shape = (0, 9)
+03 12:41:07 - INFO - min_delta_cents = -22.0, max_delta_cents = 3.0
+03 12:41:07 - INFO - end of build_glides_array. chorale_in_cents_slides.shape = (4, 3360, 2), glides.shape = (4, 3360), stored_gliss.shape = (3, 9), t_num = 1503
+03 12:41:07 - INFO - Back in main line. back from build_glides_array. glides.shape = (4, 3360), stored_gliss.shape = (3, 9), t_num = 1503
+03 12:41:07 - INFO - about to call expand_chorale with choral_octaves_repeated.shape = (4, 3360, 2)
+chorale_in_cents_slides.shape = (4, 3360, 2)
+03 12:41:07 - INFO - In expand_chorale. chorale_in_cents_slides.shape = (4, 3360, 2), glides.shape = (4, 3360), stored_gliss.shape = (3, 9) include_instruments = [],
+03 12:41:07 - INFO - repeats.shape = (160,), repeats_average = 21, quantization = 3
+03 12:41:07 - INFO - repeats_average * quantization = 63, tempo = 84
+03 12:41:07 - INFO - probabilities: probs.shape[0] = 8, round(step,4) = 0.012, round(np.max(probs[:,1]),4) = 0.036, round(np.average(probs[:,1]),4) = 0.018, round(1 - max_silence, 4) = 0.0007
+03 12:41:07 - INFO - time_slots = 42, start_time_slot = 5, repeats.shape = (160,), repeats_average = 21
+03 12:41:07 - INFO - time_slots = 42, max_value = 25, max_section_sum = 70, max_voice_value = 10
+03 12:41:07 - INFO - volume_function.shape = (8, 42)
+03 12:41:07 - INFO - Setting final time_slot 41 to uniform value 1
+03 12:41:07 - INFO - Time slot 0 total 0 < flexible_min 11; increasing by 11
+03 12:41:07 - INFO - Time slot 2 total 5 < flexible_min 8; increasing by 3
+03 12:41:07 - INFO - Time slot 4 total 11 < flexible_min 15; increasing by 4
+03 12:41:07 - INFO - Time slot 5 total 8 < flexible_min 15; increasing by 7
+03 12:41:07 - INFO - Time slot 6 total 6 < flexible_min 15; increasing by 9
+03 12:41:07 - INFO - Time slot 7 total 11 < flexible_min 12; increasing by 1
+03 12:41:07 - INFO - Time slot 9 total 6 < flexible_min 11; increasing by 5
+03 12:41:07 - INFO - Time slot 11 total 8 < flexible_min 9; increasing by 1
+03 12:41:07 - INFO - Time slot 12 total 12 < flexible_min 14; increasing by 2
+03 12:41:07 - INFO - Time slot 13 total 10 < flexible_min 11; increasing by 1
+03 12:41:07 - INFO - Time slot 14 total 5 < flexible_min 10; increasing by 5
+03 12:41:07 - INFO - Time slot 15 total 8 < flexible_min 9; increasing by 1
+03 12:41:07 - INFO - Time slot 16 total 10 < flexible_min 14; increasing by 4
+03 12:41:07 - INFO - Time slot 18 total 10 < flexible_min 15; increasing by 5
+03 12:41:07 - INFO - Time slot 20 total 8 < flexible_min 12; increasing by 4
+03 12:41:07 - INFO - Time slot 21 total 8 < flexible_min 10; increasing by 2
+03 12:41:07 - INFO - Time slot 22 total 0 < flexible_min 10; increasing by 10
+03 12:41:07 - INFO - Time slot 24 total 10 < flexible_min 13; increasing by 3
+03 12:41:07 - INFO - Time slot 25 total 5 < flexible_min 12; increasing by 7
+03 12:41:07 - INFO - Time slot 26 total 6 < flexible_min 12; increasing by 6
+03 12:41:07 - INFO - Time slot 27 total 0 < flexible_min 12; increasing by 12
+03 12:41:07 - INFO - Time slot 28 total 3 < flexible_min 15; increasing by 12
+03 12:41:07 - INFO - Time slot 29 total 0 < flexible_min 13; increasing by 13
+03 12:41:07 - INFO - Time slot 30 total 14 < flexible_min 15; increasing by 1
+03 12:41:07 - INFO - Time slot 31 total 11 < flexible_min 13; increasing by 2
+03 12:41:07 - INFO - Time slot 32 total 6 < flexible_min 12; increasing by 6
+03 12:41:07 - INFO - Time slot 33 total 13 < flexible_min 14; increasing by 1
+03 12:41:07 - INFO - Time slot 34 total 7 < flexible_min 10; increasing by 3
+03 12:41:07 - INFO - Time slot 36 total 8 < flexible_min 10; increasing by 2
+03 12:41:07 - INFO - Sum before final clip: np.sum(volume_function) = 618
+03 12:41:07 - INFO - Sum after final clip: np.sum(final_answer) = 618
+03 12:41:07 - INFO - volume_function.shape = (8, 42)
+03 12:41:07 - INFO - sums of each time_slot: 
+03 12:41:07 - INFO - 0: 11
+03 12:41:07 - INFO - 1: 27
+03 12:41:07 - INFO - 2: 8
+03 12:41:07 - INFO - 3: 16
+03 12:41:07 - INFO - 4: 15
+03 12:41:07 - INFO - 5: 15
+03 12:41:07 - INFO - 6: 15
+03 12:41:07 - INFO - 7: 12
+03 12:41:07 - INFO - 8: 9
+03 12:41:07 - INFO - 9: 11
+03 12:41:07 - INFO - 10: 17
+03 12:41:07 - INFO - 11: 9
+03 12:41:07 - INFO - 12: 14
+03 12:41:07 - INFO - 13: 11
+03 12:41:07 - INFO - 14: 10
+03 12:41:07 - INFO - 15: 9
+03 12:41:07 - INFO - 16: 14
+03 12:41:07 - INFO - 17: 13
+03 12:41:07 - INFO - 18: 15
+03 12:41:07 - INFO - 19: 28
+03 12:41:07 - INFO - 20: 12
+03 12:41:07 - INFO - 21: 10
+03 12:41:07 - INFO - 22: 10
+03 12:41:07 - INFO - 23: 26
+03 12:41:07 - INFO - 24: 13
+03 12:41:07 - INFO - 25: 12
+03 12:41:07 - INFO - 26: 12
+03 12:41:07 - INFO - 27: 12
+03 12:41:07 - INFO - 28: 15
+03 12:41:07 - INFO - 29: 13
+03 12:41:07 - INFO - 30: 15
+03 12:41:07 - INFO - 31: 13
+03 12:41:07 - INFO - 32: 12
+03 12:41:07 - INFO - 33: 14
+03 12:41:07 - INFO - 34: 10
+03 12:41:07 - INFO - 35: 16
+03 12:41:07 - INFO - 36: 10
+03 12:41:07 - INFO - 37: 34
+03 12:41:07 - INFO - 38: 24
+03 12:41:07 - INFO - 39: 21
+03 12:41:07 - INFO - 40: 27
+03 12:41:07 - INFO - 41: 8
+03 12:41:07 - INFO - Average sums: 14
+03 12:41:07 - INFO - before shuffle: [np.sum(vol) for vol in volume_function.T] = [11, 27, 8, 16, 15, 15, 15, 12, 9, 11, 17, 9, 14, 11, 10, 9, 14, 13, 15, 28, 12, 10, 10, 26, 13, 12, 12, 12, 15, 13, 15, 13, 12, 14, 10, 16, 10, 34, 24, 21, 27, 8]
+03 12:41:07 - INFO - after shuffle: [np.sum(vol) for vol in volume_function.T] = [8, 9, 10, 26, 10, 9, 16, 14, 27, 10, 10, 34, 12, 11, 9, 14, 24, 28, 15, 15, 15, 12, 12, 14, 12, 17, 13, 12, 21, 16, 12, 10, 13, 11, 15, 13, 11, 27, 15, 15, 13, 8]
+03 12:41:07 - INFO - in finger_piano_part. chorale.shape = (4, 3360, 2), glides.shape = (4, 3360), repeats = 21, voice_names = array(['fing1', 'fing2', 'fing3', 'fing4', 'fing5', 'fing6', 'fing7',
+       'fing8'], dtype='<U5'), probs = array([[9.879e-01, 1.206e-02],
+       [9.640e-01, 3.597e-02],
+       [9.879e-01, 1.206e-02],
+       [9.760e-01, 2.402e-02],
+       [9.999e-01, 1.000e-04],
+       [9.999e-01, 1.000e-04],
+       [9.760e-01, 2.402e-02],
+       [9.640e-01, 3.597e-02]])
+03 12:41:07 - INFO - in finger_piano_part. About to call build_density_function with volume_function.shape = (42,), vol_arr_size = 168
+03 12:41:07 - INFO - volume_function = array([ 0,  6,  0,  5,  0,  1,  0,  2,  0,  0,  0,  7,  1,  0,  0,  2,  5,
+        6,  5,  5,  0,  8,  0,  1,  0,  0,  0, 11,  0,  6,  1,  2,  5,  5,
+        0,  4,  0,  0,  5,  0,  0,  1])
+03 12:41:07 - INFO - volume_array.shape = (168,)
+03 12:41:07 - INFO - Percentage of zeros:  24.4%
+03 12:41:07 - INFO - volume_array.shape = (3336,)
+03 12:41:07 - INFO - Percentage of zeros:  18.9%
+03 12:41:07 - INFO - number of cycles for density function: num_cycles = 6
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 0, num_cycles = 4, run_length = 106, sparsity = 0.44, np.sum(base_pattern) = 79
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 106, num_cycles = 4, run_length = 104, sparsity = 0.39, np.sum(base_pattern) = 83
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 210, num_cycles = 4, run_length = 84, sparsity = 0.34, np.sum(base_pattern) = 79
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 294, num_cycles = 4, run_length = 113, sparsity = 0.28, np.sum(base_pattern) = 109
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 407, num_cycles = 4, run_length = 94, sparsity = 0.23, np.sum(base_pattern) = 95
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 501, num_cycles = 4, run_length = 89, sparsity = 0.18, np.sum(base_pattern) = 103
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 590, num_cycles = 4, run_length = 80, sparsity = 0.13, np.sum(base_pattern) = 114
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 670, num_cycles = 4, run_length = 98, sparsity = 0.09, np.sum(base_pattern) = 115
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 768, num_cycles = 4, run_length = 109, sparsity = 0.48, np.sum(base_pattern) = 81
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 877, num_cycles = 4, run_length = 101, sparsity = 0.42, np.sum(base_pattern) = 79
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 978, num_cycles = 4, run_length = 112, sparsity = 0.37, np.sum(base_pattern) = 93
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1090, num_cycles = 4, run_length = 88, sparsity = 0.31, np.sum(base_pattern) = 79
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1178, num_cycles = 4, run_length = 86, sparsity = 0.27, np.sum(base_pattern) = 90
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1264, num_cycles = 4, run_length = 82, sparsity = 0.22, np.sum(base_pattern) = 92
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1346, num_cycles = 4, run_length = 81, sparsity = 0.18, np.sum(base_pattern) = 83
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1427, num_cycles = 4, run_length = 80, sparsity = 0.14, np.sum(base_pattern) = 93
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1507, num_cycles = 4, run_length = 89, sparsity = 0.09, np.sum(base_pattern) = 113
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1596, num_cycles = 4, run_length = 110, sparsity = 0.49, np.sum(base_pattern) = 76
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1706, num_cycles = 4, run_length = 82, sparsity = 0.44, np.sum(base_pattern) = 63
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1788, num_cycles = 4, run_length = 88, sparsity = 0.39, np.sum(base_pattern) = 73
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1876, num_cycles = 4, run_length = 75, sparsity = 0.35, np.sum(base_pattern) = 67
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1951, num_cycles = 4, run_length = 110, sparsity = 0.30, np.sum(base_pattern) = 98
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2061, num_cycles = 4, run_length = 79, sparsity = 0.25, np.sum(base_pattern) = 82
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2140, num_cycles = 4, run_length = 93, sparsity = 0.20, np.sum(base_pattern) = 99
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2233, num_cycles = 4, run_length = 110, sparsity = 0.15, np.sum(base_pattern) = 136
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2343, num_cycles = 4, run_length = 105, sparsity = 0.09, np.sum(base_pattern) = 139
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2448, num_cycles = 4, run_length = 94, sparsity = 0.48, np.sum(base_pattern) = 66
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2542, num_cycles = 4, run_length = 107, sparsity = 0.43, np.sum(base_pattern) = 91
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2649, num_cycles = 4, run_length = 76, sparsity = 0.38, np.sum(base_pattern) = 71
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2725, num_cycles = 4, run_length = 94, sparsity = 0.34, np.sum(base_pattern) = 92
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2819, num_cycles = 4, run_length = 82, sparsity = 0.29, np.sum(base_pattern) = 84
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2901, num_cycles = 4, run_length = 94, sparsity = 0.24, np.sum(base_pattern) = 102
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2995, num_cycles = 4, run_length = 75, sparsity = 0.20, np.sum(base_pattern) = 82
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3070, num_cycles = 4, run_length = 73, sparsity = 0.16, np.sum(base_pattern) = 82
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3143, num_cycles = 4, run_length = 96, sparsity = 0.11, np.sum(base_pattern) = 127
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3239, num_cycles = 4, run_length = 77, sparsity = 0.07, np.sum(base_pattern) = 108
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3316, num_cycles = 4, run_length = 44, sparsity = 0.48, np.sum(base_pattern) = 30
+03 12:41:07 - INFO - after creation: np.sum(density_function) = 3348, np.sum(density_function == 0) = 23532, np.sum(density_function == 1) = 3348, Percentage of ones: 14.2%
+03 12:41:07 - INFO - after first creation: chorale[:,:,0].shape = (8, 3360), density_function.shape = (8, 3360)
+03 12:41:07 - INFO - alteration mask: (array([-1,  0,  1,  2,  3]), array([5208, 5544, 3696, 7056, 5376]))
+03 12:41:07 - INFO - finger_piano_part. octave_array prior to octave alteration mask: (array([3., 4., 5., 6.]), array([ 1592,  9352, 13264,  2672]))
+03 12:41:07 - INFO - finger_piano_part. octave_array after octave alteration mask: (array([2., 3., 4., 5., 6., 7., 8., 9.]), array([ 212, 2054, 4307, 5458, 5742, 5728, 2799,  580]))
+03 12:41:07 - INFO - before masking: np.sum(octave_array) = 153264.0
+03 12:41:07 - INFO - about to mask the octave array with the density_function: density_function[:, :octave_array.shape[1]].shape = (8, 3360)
+03 12:41:07 - INFO - octave_array.shape = (8, 3360), np.sum(octave_array) = 153264.0 density_function.shape = (8, 3360), np.sum(density_function) = 3348
+03 12:41:07 - INFO - after masking. np.sum(octave_array) = 19019.0
+03 12:41:07 - INFO - finger_piano_part. after applying density function: (array([0., 2., 3., 4., 5., 6., 7., 8., 9.]), array([23532,    25,   302,   540,   598,   770,   694,   336,    83]))
+03 12:41:07 - INFO - in finger_piano_part. chorale.shape = (4, 3360, 2), glides.shape = (4, 3360), repeats = 21, voice_names = array(['bgui1', 'bgui2', 'bgui3', 'bgui4', 'bgui5', 'bgui6', 'bgui7',
+       'bgui8'], dtype='<U5'), probs = array([[9.879e-01, 1.206e-02],
+       [9.640e-01, 3.597e-02],
+       [9.879e-01, 1.206e-02],
+       [9.760e-01, 2.402e-02],
+       [9.999e-01, 1.000e-04],
+       [9.999e-01, 1.000e-04],
+       [9.760e-01, 2.402e-02],
+       [9.640e-01, 3.597e-02]])
+03 12:41:07 - INFO - in finger_piano_part. About to call build_density_function with volume_function.shape = (42,), vol_arr_size = 126
+03 12:41:07 - INFO - volume_function = array([ 0,  0,  8,  7,  3,  2,  0,  8,  8,  0,  1,  5,  0,  0,  0,  4,  0,
+        8,  0,  4,  0,  1,  0,  0,  0,  8,  0,  0,  0,  0,  0,  0,  1,  1,
+       12,  0,  1,  9,  0,  3,  0,  1])
+03 12:41:07 - INFO - volume_array.shape = (126,)
+03 12:41:07 - INFO - Percentage of zeros:  37.3%
+03 12:41:07 - INFO - volume_array.shape = (3336,)
+03 12:41:07 - INFO - Percentage of zeros:  37.8%
+03 12:41:07 - INFO - number of cycles for density function: num_cycles = 11
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 0, num_cycles = 6, run_length = 92, sparsity = 0.21, np.sum(base_pattern) = 109
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 92, num_cycles = 6, run_length = 99, sparsity = 0.13, np.sum(base_pattern) = 115
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 191, num_cycles = 6, run_length = 98, sparsity = 0.05, np.sum(base_pattern) = 124
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 289, num_cycles = 6, run_length = 98, sparsity = 0.43, np.sum(base_pattern) = 83
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 387, num_cycles = 6, run_length = 94, sparsity = 0.35, np.sum(base_pattern) = 89
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 481, num_cycles = 6, run_length = 98, sparsity = 0.27, np.sum(base_pattern) = 104
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 579, num_cycles = 6, run_length = 97, sparsity = 0.19, np.sum(base_pattern) = 119
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 676, num_cycles = 6, run_length = 92, sparsity = 0.12, np.sum(base_pattern) = 109
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 768, num_cycles = 6, run_length = 91, sparsity = 0.49, np.sum(base_pattern) = 63
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 859, num_cycles = 6, run_length = 91, sparsity = 0.42, np.sum(base_pattern) = 64
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 950, num_cycles = 6, run_length = 96, sparsity = 0.35, np.sum(base_pattern) = 84
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1046, num_cycles = 6, run_length = 94, sparsity = 0.27, np.sum(base_pattern) = 92
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1140, num_cycles = 6, run_length = 94, sparsity = 0.19, np.sum(base_pattern) = 114
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1234, num_cycles = 6, run_length = 92, sparsity = 0.12, np.sum(base_pattern) = 123
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1326, num_cycles = 6, run_length = 100, sparsity = 0.49, np.sum(base_pattern) = 79
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1426, num_cycles = 6, run_length = 102, sparsity = 0.41, np.sum(base_pattern) = 87
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1528, num_cycles = 6, run_length = 97, sparsity = 0.33, np.sum(base_pattern) = 94
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1625, num_cycles = 6, run_length = 91, sparsity = 0.26, np.sum(base_pattern) = 92
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1716, num_cycles = 6, run_length = 102, sparsity = 0.18, np.sum(base_pattern) = 113
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1818, num_cycles = 6, run_length = 94, sparsity = 0.10, np.sum(base_pattern) = 116
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1912, num_cycles = 6, run_length = 99, sparsity = 0.47, np.sum(base_pattern) = 77
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2011, num_cycles = 6, run_length = 96, sparsity = 0.39, np.sum(base_pattern) = 89
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2107, num_cycles = 6, run_length = 94, sparsity = 0.32, np.sum(base_pattern) = 96
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2201, num_cycles = 6, run_length = 99, sparsity = 0.24, np.sum(base_pattern) = 107
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2300, num_cycles = 6, run_length = 92, sparsity = 0.16, np.sum(base_pattern) = 112
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2392, num_cycles = 6, run_length = 85, sparsity = 0.09, np.sum(base_pattern) = 102
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2477, num_cycles = 6, run_length = 99, sparsity = 0.47, np.sum(base_pattern) = 74
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2576, num_cycles = 6, run_length = 100, sparsity = 0.39, np.sum(base_pattern) = 86
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2676, num_cycles = 6, run_length = 99, sparsity = 0.31, np.sum(base_pattern) = 84
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2775, num_cycles = 6, run_length = 86, sparsity = 0.23, np.sum(base_pattern) = 82
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2861, num_cycles = 6, run_length = 101, sparsity = 0.16, np.sum(base_pattern) = 121
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2962, num_cycles = 6, run_length = 101, sparsity = 0.08, np.sum(base_pattern) = 121
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3063, num_cycles = 6, run_length = 88, sparsity = 0.45, np.sum(base_pattern) = 67
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3151, num_cycles = 6, run_length = 98, sparsity = 0.38, np.sum(base_pattern) = 87
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3249, num_cycles = 6, run_length = 98, sparsity = 0.30, np.sum(base_pattern) = 101
+03 12:41:07 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3347, num_cycles = 6, run_length = 13, sparsity = 0.25, np.sum(base_pattern) = 11
+03 12:41:07 - INFO - after creation: np.sum(density_function) = 3390, np.sum(density_function == 0) = 23490, np.sum(density_function == 1) = 3390, Percentage of ones: 14.4%
+03 12:41:07 - INFO - after first creation: chorale[:,:,0].shape = (8, 3360), density_function.shape = (8, 3360)
+03 12:41:07 - INFO - alteration mask: (array([-1,  0,  1,  2,  3]), array([5712, 4200, 5544, 7392, 4032]))
+03 12:41:07 - INFO - finger_piano_part. octave_array prior to octave alteration mask: (array([3., 4., 5., 6.]), array([ 1592,  9352, 13264,  2672]))
+03 12:41:07 - INFO - finger_piano_part. octave_array after octave alteration mask: (array([2., 3., 4., 5., 6., 7., 8., 9.]), array([  19, 2819, 4176, 5378, 5378, 6342, 2415,  353]))
+03 12:41:07 - INFO - before masking: np.sum(octave_array) = 151248.0
+03 12:41:07 - INFO - about to mask the octave array with the density_function: density_function[:, :octave_array.shape[1]].shape = (8, 3360)
+03 12:41:07 - INFO - octave_array.shape = (8, 3360), np.sum(octave_array) = 151248.0 density_function.shape = (8, 3360), np.sum(density_function) = 3390
+03 12:41:07 - INFO - after masking. np.sum(octave_array) = 18884.0
+03 12:41:07 - INFO - finger_piano_part. after applying density function: (array([0., 2., 3., 4., 5., 6., 7., 8., 9.]), array([23490,     2,   402,   539,   641,   702,   769,   297,    38]))
+03 12:41:08 - INFO - volume_function.shape = (42,), chorale_in_cents_slides.shape[1] = 3360, repeats = 21, sustain = 15, vol_arr_size = 42
+03 12:41:08 - INFO - volume_function = array([ 0,  0,  0,  8,  0,  0,  3,  0,  0, 10,  0,  0,  4,  0,  2,  7,  2,
+        5,  0,  6,  0,  3,  3,  0,  7,  0,  0,  0,  7,  8,  6,  0,  0,  0,
+        0,  0,  4,  4,  0,  0,  0,  1])
+03 12:41:08 - INFO - in woodwinds_part. octave_reduce = 0, octave_stretch = 4, stay = 9
+03 12:41:08 - INFO - woodwinds part. octave_alteration_mask buckets: values, counts: (array([0, 1, 2, 3]), array([2856, 9408, 9072, 5544]))
+03 12:41:08 - INFO - octave_array prior to spread (values, counts): (array([3., 4., 5., 6.]), array([ 1592,  9352, 13264,  2672]))
+03 12:41:08 - INFO - octave_array after spread (values, counts): (array([3., 4., 5., 6., 7., 8., 9.]), array([ 126, 1323, 5460, 8965, 6424, 4246,  336]))
+03 12:41:08 - INFO - before build_long_mask_v2. repeats = 21, voices = 8, chorale_in_cents_slides.shape = (8, 3360, 2), prob_silence = [0.9992562153972019, 0.0007437846027981143] 
+03 12:41:08 - INFO - before masking octave_array. np.average(octave_array) = 6.276785714285714
+03 12:41:08 - INFO - octave_array (values, counts): (array([3., 4., 5., 6., 7., 8., 9.]), array([ 126, 1323, 5460, 8965, 6424, 4246,  336]))
+03 12:41:08 - INFO - octave_silence_mask (values, counts): (array([0]), array([26880])), np.average(octave_silence_mask) = 0.0
+03 12:41:08 - INFO - after masking octave_array. np.average(octave_array) = 0.0
+03 12:41:08 - INFO - octave_array (values, counts): (array([0.]), array([26880]))
+03 12:41:08 - INFO - in finger_piano_part. chorale.shape = (4, 3360, 2), glides.shape = (4, 3360), repeats = 21, voice_names = array(['ebss1', 'ebss2', 'ebss3', 'ebss4', 'ebss5', 'ebss6', 'ebss7',
+       'ebss8'], dtype='<U5'), probs = array([[9.879e-01, 1.206e-02],
+       [9.640e-01, 3.597e-02],
+       [9.879e-01, 1.206e-02],
+       [9.760e-01, 2.402e-02],
+       [9.999e-01, 1.000e-04],
+       [9.999e-01, 1.000e-04],
+       [9.760e-01, 2.402e-02],
+       [9.640e-01, 3.597e-02]])
+03 12:41:08 - INFO - in finger_piano_part. About to call build_density_function with volume_function.shape = (42,), vol_arr_size = 84
+03 12:41:08 - INFO - volume_function = array([ 0,  3,  0,  2,  2,  0,  5,  4,  8,  0,  5,  5,  2,  1,  0,  0,  0,
+        1,  4,  0,  9,  0,  0, 10,  0,  0,  0,  1,  8,  2,  0,  0,  0,  1,
+        0,  0,  0,  0,  3,  3,  0,  1])
+03 12:41:08 - INFO - volume_array.shape = (84,)
+03 12:41:08 - INFO - Percentage of zeros:  33.3%
+03 12:41:08 - INFO - volume_array.shape = (3336,)
+03 12:41:08 - INFO - Percentage of zeros:  24.5%
+03 12:41:08 - INFO - number of cycles for density function: num_cycles = 12
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 0, num_cycles = 5, run_length = 115, sparsity = 0.13, np.sum(base_pattern) = 118
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 115, num_cycles = 5, run_length = 115, sparsity = 0.28, np.sum(base_pattern) = 118
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 230, num_cycles = 5, run_length = 107, sparsity = 0.43, np.sum(base_pattern) = 92
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 337, num_cycles = 5, run_length = 117, sparsity = 0.42, np.sum(base_pattern) = 91
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 454, num_cycles = 5, run_length = 108, sparsity = 0.27, np.sum(base_pattern) = 108
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 562, num_cycles = 5, run_length = 104, sparsity = 0.12, np.sum(base_pattern) = 127
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 666, num_cycles = 5, run_length = 103, sparsity = 0.11, np.sum(base_pattern) = 121
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 769, num_cycles = 5, run_length = 112, sparsity = 0.26, np.sum(base_pattern) = 123
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 881, num_cycles = 5, run_length = 101, sparsity = 0.40, np.sum(base_pattern) = 98
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 982, num_cycles = 5, run_length = 110, sparsity = 0.46, np.sum(base_pattern) = 82
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1092, num_cycles = 5, run_length = 114, sparsity = 0.31, np.sum(base_pattern) = 111
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1206, num_cycles = 5, run_length = 100, sparsity = 0.16, np.sum(base_pattern) = 124
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1306, num_cycles = 5, run_length = 117, sparsity = 0.08, np.sum(base_pattern) = 154
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1423, num_cycles = 5, run_length = 113, sparsity = 0.23, np.sum(base_pattern) = 117
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1536, num_cycles = 5, run_length = 102, sparsity = 0.38, np.sum(base_pattern) = 84
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1638, num_cycles = 5, run_length = 106, sparsity = 0.48, np.sum(base_pattern) = 71
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1744, num_cycles = 5, run_length = 102, sparsity = 0.34, np.sum(base_pattern) = 98
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1846, num_cycles = 5, run_length = 117, sparsity = 0.20, np.sum(base_pattern) = 125
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 1963, num_cycles = 5, run_length = 114, sparsity = 0.06, np.sum(base_pattern) = 156
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2077, num_cycles = 5, run_length = 112, sparsity = 0.21, np.sum(base_pattern) = 126
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2189, num_cycles = 5, run_length = 109, sparsity = 0.36, np.sum(base_pattern) = 94
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2298, num_cycles = 5, run_length = 108, sparsity = 0.50, np.sum(base_pattern) = 82
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2406, num_cycles = 5, run_length = 112, sparsity = 0.35, np.sum(base_pattern) = 107
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2518, num_cycles = 5, run_length = 113, sparsity = 0.20, np.sum(base_pattern) = 127
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2631, num_cycles = 5, run_length = 102, sparsity = 0.05, np.sum(base_pattern) = 133
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2733, num_cycles = 5, run_length = 112, sparsity = 0.19, np.sum(base_pattern) = 137
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2845, num_cycles = 5, run_length = 111, sparsity = 0.34, np.sum(base_pattern) = 101
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 2956, num_cycles = 5, run_length = 117, sparsity = 0.49, np.sum(base_pattern) = 86
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3073, num_cycles = 5, run_length = 114, sparsity = 0.35, np.sum(base_pattern) = 105
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3187, num_cycles = 5, run_length = 101, sparsity = 0.21, np.sum(base_pattern) = 110
+03 12:41:08 - INFO - In arpeggio_mask_variable_runs. Started new run at t = 3288, num_cycles = 5, run_length = 72, sparsity = 0.09, np.sum(base_pattern) = 81
+03 12:41:08 - INFO - after creation: np.sum(density_function) = 3407, np.sum(density_function == 0) = 23473, np.sum(density_function == 1) = 3407, Percentage of ones: 14.5%
+03 12:41:08 - INFO - after first creation: chorale[:,:,0].shape = (8, 3360), density_function.shape = (8, 3360)
+03 12:41:08 - INFO - alteration mask: (array([-1,  0,  1,  2,  3]), array([8904, 8568, 4200, 2352, 2856]))
+03 12:41:08 - INFO - finger_piano_part. octave_array prior to octave alteration mask: (array([3., 4., 5., 6.]), array([ 1592,  9352, 13264,  2672]))
+03 12:41:08 - INFO - finger_piano_part. octave_array after octave alteration mask: (array([2., 3., 4., 5., 6., 7., 8., 9.]), array([ 548, 3517, 7970, 5947, 4699, 2091, 1961,  147]))
+03 12:41:08 - INFO - before masking: np.sum(octave_array) = 133104.0
+03 12:41:08 - INFO - about to mask the octave array with the density_function: density_function[:, :octave_array.shape[1]].shape = (8, 3360)
+03 12:41:08 - INFO - octave_array.shape = (8, 3360), np.sum(octave_array) = 133104.0 density_function.shape = (8, 3360), np.sum(density_function) = 3407
+03 12:41:08 - INFO - after masking. np.sum(octave_array) = 17062.0
+03 12:41:08 - INFO - finger_piano_part. after applying density function: (array([0., 2., 3., 4., 5., 6., 7., 8., 9.]), array([23473,    54,   444,   968,   755,   615,   298,   258,    15]))
+03 12:41:08 - INFO - in bass_part at the start of the function. chorale.shape = (4, 3360, 2), glides.shape = (4, 3360)
+03 12:41:08 - INFO - In bass_part. About to smooth the volume function using build_density_function with volume_function.shape = (42,), vol_arr_size = 168
+03 12:41:08 - INFO - volume_function = array([ 0,  0,  0,  4,  0,  0,  0,  0,  5,  0,  0,  3,  5,  4,  0,  1,  6,
+        0,  5,  0,  0,  0,  8,  0,  1,  4, 12,  0,  6,  0,  0,  0,  6,  0,
+        1,  0,  5,  6,  7,  0,  0,  1])
+03 12:41:08 - INFO - volume_array.shape = (168,)
+03 12:41:08 - INFO - volume_array = array([ 0.000e+00,  5.590e-01,  6.487e-01,  4.218e-01,  3.089e-02,
+       -3.711e-01, -6.316e-01, -5.978e-01, -1.170e-01,  9.053e-01,
+        2.201e+00,  3.361e+00,  3.978e+00,  3.708e+00,  2.722e+00,
+        1.435e+00,  2.616e-01, -4.169e-01, -5.799e-01, -4.142e-01,
+       -1.091e-01,  1.535e-01,  2.897e-01,  2.842e-01,  1.233e-01,
+       -1.992e-01, -5.562e-01, -7.070e-01, -4.073e-01,  5.726e-01,
+        2.102e+00,  3.678e+00,  4.781e+00,  4.904e+00,  3.973e+00,
+        2.456e+00,  8.557e-01, -3.290e-01, -8.487e-01, -8.313e-01,
+       -4.363e-01,  1.773e-01,  8.887e-01,  1.648e+00,  2.411e+00,
+        3.137e+00,  3.786e+00,  4.334e+00,  4.755e+00,  5.024e+00,
+        5.114e+00,  4.991e+00,  4.618e+00,  3.961e+00,  3.022e+00,
+        1.940e+00,  8.830e-01,  1.731e-02, -5.034e-01, -5.863e-01,
+       -1.554e-01,  8.659e-01,  2.476e+00,  4.253e+00,  5.636e+00,
+        6.063e+00,  5.107e+00,  3.233e+00,  1.279e+00,  8.206e-02,
+        3.592e-01,  1.799e+00,  3.571e+00,  4.838e+00,  4.844e+00,
+        3.690e+00,  2.009e+00,  4.421e-01, -4.093e-01, -5.072e-01,
+       -2.368e-01,  6.500e-03, -1.496e-01, -6.300e-01, -9.527e-01,
+       -6.210e-01,  8.391e-01,  3.273e+00,  5.835e+00,  7.643e+00,
+        7.835e+00,  6.271e+00,  3.784e+00,  1.270e+00, -3.789e-01,
+       -7.720e-01, -3.262e-01,  4.678e-01,  1.122e+00,  1.437e+00,
+        1.791e+00,  2.625e+00,  4.384e+00,  7.122e+00,  9.963e+00,
+        1.189e+01,  1.189e+01,  9.469e+00,  5.743e+00,  2.111e+00,
+       -2.327e-02,  2.720e-01,  2.183e+00,  4.489e+00,  5.970e+00,
+        5.698e+00,  4.096e+00,  1.979e+00,  1.617e-01, -6.832e-01,
+       -7.014e-01, -3.329e-01, -1.772e-02, -1.219e-01, -4.718e-01,
+       -6.551e-01, -2.583e-01,  1.060e+00,  2.982e+00,  4.829e+00,
+        5.922e+00,  5.645e+00,  4.177e+00,  2.221e+00,  4.862e-01,
+       -3.550e-01, -2.612e-01,  3.055e-01,  8.693e-01,  9.736e-01,
+        5.853e-01,  8.168e-02, -1.432e-01,  2.937e-01,  1.430e+00,
+        2.899e+00,  4.312e+00,  5.282e+00,  5.688e+00,  5.779e+00,
+        5.833e+00,  6.125e+00,  6.708e+00,  7.255e+00,  7.401e+00,
+        6.781e+00,  5.279e+00,  3.303e+00,  1.328e+00, -1.717e-01,
+       -8.898e-01, -9.579e-01, -5.775e-01,  4.990e-02,  7.229e-01,
+        1.240e+00,  1.399e+00,  1.000e+00])
+03 12:41:08 - INFO - number of cycles for density function: num_cycles = 6
+03 12:41:08 - INFO - after first creation: density_function.shape = (8, 3360)
+03 12:41:08 - INFO - after creation: np.sum(density_function) = 1333, np.sum(density_function == 0) = 25547, np.sum(density_function == 1) = 1333, Percentage of ones: 5.2%
+03 12:41:08 - INFO - octave_array.shape = (8, 3360), np.sum(octave_array) = 109328.0 density_function.shape = (8, 3360), np.sum(density_function) = 1333
+03 12:41:08 - INFO - bass_part. octave_alteration_mask buckets: values, counts
+03 12:41:08 - INFO - octave_array prior to spread:  (array([3., 4., 5.]), array([ 3184, 18704,  4992]))
+03 12:41:08 - INFO - before masking: np.sum(octave_array) = 17768.0
+03 12:41:08 - INFO - about to mask the octave array with the density_function: density_function[:, :octave_array.shape[1]].shape = (8, 3360)
+03 12:41:08 - INFO - after masking. np.sum(octave_array) = 1134.0
+03 12:41:08 - INFO - octave_array after spread: (array([-2., -1., -0.,  1.,  2.]), array([   36,    81, 25902,   435,   426]))
+03 12:41:08 - INFO - after clipping negatives to 0: (array([0., 1., 2.]), array([26019,   435,   426]))
+03 12:41:08 - INFO - notes_features_6.shape = (6, 8, 3360)
+03 12:41:08 - INFO - About to call build_density_function: passing in volume_function.shape = (42,), vol_arr_size = 126, repeats = 21, sustain = 15
+03 12:41:08 - INFO - in melody_part. octave_reduce = 2, octave_stretch = 5
+03 12:41:08 - INFO - melody part. octave_alteration_mask buckets: values, counts: (array([-2, -1,  0,  1,  2]), array([5544, 3360, 5712, 5880, 6384]))
+03 12:41:08 - INFO - octave_array prior to spread (values, counts): (array([0., 5., 6.]), array([13440, 10768,  2672]))
+03 12:41:08 - INFO - octave_array after spread (values, counts): (array([0., 3., 4., 5., 6., 7., 8.]), array([13440,  2266,  1982,  2543,  2661,  3339,   649]))
+03 12:41:08 - INFO - before build_long_mask_v2. repeats = 21, voices = 8, chorale_in_cents_slides.shape = (8, 3360, 2), prob_silence = [0.9992562153972019, 0.0007437846027981143] 
+03 12:41:08 - INFO - before masking octave_array. np.average(octave_array) = 2.6775297619047618
+03 12:41:08 - INFO - octave_array (values, counts): (array([0., 3., 4., 5., 6., 7., 8.]), array([13440,  2266,  1982,  2543,  2661,  3339,   649]))
+03 12:41:08 - INFO - octave_silence_mask (values, counts): (array([0]), array([26880])), np.average(octave_silence_mask) = 0.0
+03 12:41:08 - INFO - after masking octave_array. np.average(octave_array) = 0.0
+03 12:41:08 - INFO - octave_array (values, counts): (array([0.]), array([26880]))
+03 12:41:08 - INFO - print_only = 10
+03 12:41:08 - INFO -  1	2	3	4	5	6	7	8	9	0	11	12	13	14
+03 12:41:08 - INFO - Sta	Hold	Vel	Ton	Oct	Voi	Ste	En1	Gls	Ups	Ren	2gl	3gl	Vol
+03 12:41:08 - INFO - 0.0	11.11	72.0	397.0	1.0	24.0	9.0	2.0	0.0	1.0	2.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 0.0	33.58	72.0	895.0	2.0	24.0	6.0	8.0	0.0	1.0	8.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 0.01	8.59	72.0	397.0	1.0	24.0	8.0	2.0	0.0	1.0	2.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 0.01	31.56	75.0	895.0	2.0	24.0	3.0	2.0	0.0	-2.0	2.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 0.01	10.86	75.0	397.0	2.0	24.0	16.0	2.0	0.0	-2.0	2.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 0.01	34.09	75.0	895.0	2.0	24.0	8.0	2.0	0.0	-2.0	2.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 0.01	32.32	75.0	895.0	2.0	24.0	10.0	8.0	0.0	1.0	8.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 0.01	8.84	72.0	397.0	2.0	24.0	10.0	2.0	0.0	-2.0	2.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 8.49	0.25	72.0	397.0	2.0	24.0	7.0	2.0	0.0	1.0	2.0	0.0	0.0	2.0
+03 12:41:08 - INFO - 8.74	0.76	72.0	397.0	1.0	24.0	2.0	2.0	0.0	1.0	2.0	0.0	0.0	2.0
+03 12:41:34 - INFO - about to call trim_csound. mod = '53a_a0.02_w0.00_d20_02_t084', duration = 1202.0
+03 12:41:54 - INFO - End of song generation step

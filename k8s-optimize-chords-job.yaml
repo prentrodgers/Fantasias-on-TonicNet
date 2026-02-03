@@ -1,0 +1,107 @@
+# Kubernetes Job to optimize Bach chorale tunings using Simulated Annealing
+# Run multiple times to continuously seek better chord tuning results
+#
+# Usage:
+#   kubectl apply -f k8s-optimize-chords-job.yaml          # Run once
+#   kubectl get jobs                                        # Monitor
+#   kubectl logs -f job/optimize-chords-sa                  # View logs
+#   kubectl delete job optimize-chords-sa                   # Clean up
+#
+# To run multiple times:
+#   kubectl apply -f k8s-optimize-chords-job.yaml
+#   kubectl wait --for=condition=complete job/optimize-chords-sa --timeout=2h
+#   kubectl delete job optimize-chords-sa
+#   kubectl apply -f k8s-optimize-chords-job.yaml
+
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: optimize-chords-sa-grid-refined
+  labels:
+    app: optimize-chords-sa-grid-refined
+spec:
+  completions: 24  # 2 tolerance × 4 limit_max × 3 max_iterations = 24 combinations (refined search)
+  parallelism: 6   # Run sequentially to avoid I/O contention on PVC
+  completionMode: Indexed
+  backoffLimit: 10
+  ttlSecondsAfterFinished: 3600  # Clean up job after 1 hour
+  
+  template:
+    metadata:
+      labels:
+        app: optimize-chords-sa-grid-refined
+    spec:
+      restartPolicy: OnFailure
+      securityContext:
+        fsGroup: 1000
+        fsGroupChangePolicy: OnRootMismatch
+      # Allow scheduling on any available node (Ceph mount issues on fs4)
+      # Using sequential execution (parallelism=1) for safety
+      
+      containers:
+      - name: optimize-chords
+        # Use custom image with numpy pre-installed
+        image: quay.io/prentrodgers/python-music:0.4
+        imagePullPolicy: IfNotPresent
+        
+        # Set working directory
+        workingDir: /home/prent/Dropbox/Tutorials/TonicNet
+        
+        # Environment variables
+        env:
+        - name: PYTHONUNBUFFERED
+          value: "1"
+        - name: HOME
+          value: "/home/prent"
+        - name: TZ
+          value: "America/Los_Angeles"
+        
+        # Resource requests and limits (reduced from 2CPU/2Gi to match actual usage)
+        resources:
+          requests:
+            cpu: "500m"
+            memory: "512Mi"
+          limits:
+            cpu: "2"
+            memory: "2Gi"
+        
+        # Volume mounts
+        volumeMounts:
+        - mountPath: /home/prent
+          name: ceph-files
+        
+        # Run the optimization script with grid search parameters
+        command: ["/bin/bash", "-c"]
+        args:
+          - |
+            set -euxo pipefail
+            script=/home/prent/Dropbox/Tutorials/TonicNet/optimize_chords_sa.py
+            grid_script=/home/prent/Dropbox/Tutorials/TonicNet/grid_search_params.py
+            if [ ! -f "$script" ]; then
+              echo "Missing expected script at $script" >&2
+              exit 3
+            fi
+            if [ ! -f "$grid_script" ]; then
+              echo "Missing expected grid search script at $grid_script" >&2
+              exit 3
+            fi
+            cd /home/prent/Dropbox/Tutorials/TonicNet
+            
+            # Get grid search parameters for this job completion index
+            params=$(python "$grid_script" "$JOB_COMPLETION_INDEX")
+            echo "Job completion index: $JOB_COMPLETION_INDEX"
+            echo "Parameters: $params"
+            
+            echo "Starting chord tuning optimization (Simulated Annealing)"
+            python optimize_chords_sa.py $params
+            echo "Optimization complete"
+      # Persistent volume
+      volumes:
+      - name: ceph-files
+        persistentVolumeClaim:
+          claimName: dropbox-pvc
+          readOnly: false
+      
+      # Image pull secrets for private registry
+      imagePullSecrets:
+      - name: regcred

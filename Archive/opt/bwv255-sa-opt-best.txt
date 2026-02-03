@@ -1,0 +1,5 @@
+version: bwv255
+mean: 50.7
+median: 43.0
+min: 43.0
+max: 82.0
