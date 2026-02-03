@@ -1,3 +1,5 @@
 {
-      "git.ignoreLimitWarning": true
+      "git.ignoreLimitWarning": true,
+      "git.confirmSync": false,
+      "ansible.python.interpreterPath": "/home/prent/virtual_python3.11/bin/python"
 }

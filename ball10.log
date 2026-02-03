@@ -1,0 +1,250 @@
+889.0 - INFO - time signatures: 4/4
+889.0 - INFO - music.resolution: q = 24. q16 = 12, time_steps = 129 1/16th notes. piano_roll.shape = (1537, 128)
+890.0 - INFO - piano_roll.shape = (1537, 128), pit_cl_ent = 3.0856061837938578, pcu = 12, sample.shape = (129, 4)
+905.0 - INFO - sample.shape = (129, 4)
+905.0 - INFO - sample.shape = (128, 4)
+906.0 - INFO - chorale.shape = (4, 128), root = 9, mode = 'major'
+92.0 - INFO - version = 'bwv245.14', mod = 'w'
+93.0 - INFO - repeats = 12
+94.0 - INFO - chorale.shape = (4, 128), version = 'bwv245.14'
+94.0 - INFO - chorale.shape = (4, 128), keys[root] = 'A♮', mode = 'major'
+94.0 - INFO - sliced chorale: chorale.shape = (4, 128)
+94.0 - INFO - you should have successfully read the corpus into a numpy array by this point.
+95.0 - INFO - repeats = 12
+96.0 - INFO - This is what will be added at the end of the chorale. chorale.shape = (4, 128), chorale[:,-1]= array([69, 64, 61, 45])
+96.0 - INFO - after adding the last bit. chorale.shape = (4, 140)
+97.0 - INFO - all notes used in this MIDI file: [ 0  1  2  3  4  5  6  7  8  9 10 11]
+Names of the notes: ['C♮' 'C♯' 'D♮' 'D♯' 'E♮' 'F♮' 'F♯' 'G♮' 'G♯' 'A♮' 'A♯' 'B♮']
+How often each not appears in the chorale: [ 10  93  37   5  96  12  59  13  43 110   7  75]
+98.0 - INFO - Use some of these to anchor key notes by transposing chords: 1 most used in the chorale, last is the most used: 
+98.0 - INFO - default cent values for top_notes before tuning from 5th to 1st most used: top_notes_in_cents = array([900]).
+99.0 - INFO - top_notes.shape = (2, 1)
+top_notes = array([[  9],
+       [900]])
+99.0 - INFO - ['A♮']
+101.0 - INFO - chorale.shape = (4, 140), len(voice_time) = 58, keys = array(['C♮', 'C♯', 'D♮', 'D♯', 'E♮', 'F♮', 'F♯', 'G♮', 'G♯', 'A♮', 'A♯',
+       'B♮'], dtype='<U2'), top_notes = array([[  9],
+       [900]]), stored_gliss = array([], shape=(0, 70), dtype=float64), finger_pianos = array(['fing1', 'fing2', 'fing3', 'bfin1', 'fing4', 'fing5', 'fing6',
+       'bfin2'], dtype='<U5'), wood_winds = array(['flut1', 'oboe1', 'frnh1', 'basn1', 'clar1', 'oboe2', 'frnh2',
+       'basn2'], dtype='<U5'), pizz_strings = array(['vlip1', 'vlip2', 'vlap1', 'celp1', 'vlip3', 'vlip4', 'vlap2',
+       'celp2'], dtype='<U5'), bowed_strings = array(['vliv1', 'vliv2', 'vlav1', 'celv1', 'vliv3', 'vliv4', 'vlav2',
+       'celv2'], dtype='<U5'), brass_section = array(['trmp1', 'trmp2', 'trmb1', 'tuba1', 'trmp3', 'trmp4', 'trmb2',
+       'tuba2'], dtype='<U5'), perc_guitar = array(['xylp1', 'mari1', 'vibp1', 'harp1', 'bgui1', 'ebss1', 'stri1',
+       'long1'], dtype='<U5')
+101.0 - INFO - ratio_factor = 2, dist_factor = 0.35
+119.0 - INFO - tonal_diamond.shape = (214, 3)
+120.0 - INFO - top_notes.shape = (2, 7), top_notes = array([[   9,    4,    1,   11,    6,    8,    2],
+       [ 900,  402,   86, 1104,  584,  788,  198]])
+121.0 - INFO - keys[top_notes[0] % 12] = array(['A♮', 'E♮', 'C♯', 'B♮', 'F♯', 'G♯', 'D♮'], dtype='<U2')
+752.0 - INFO - chorale_in_cents.shape = (4, 140, 2), tonal_diamond.shape = (214, 3), ratio_factor = 2
+757.0 - INFO - repeats = 12, tempo = 98
+758.0 - INFO - probs was too small. Added more to probs.shape = (8, 2)
+759.0 - INFO - decreased woodwinds_part odds of max_silence by .2. {max_silence = }
+759.0 - INFO - woodwinds_part instruments density: prob_silence = [0.99, 0.010000000000000009]
+759.0 - INFO - mask = True
+760.0 - INFO - before shuffle: [np.sum(vol) for vol in volume_function.T] = [14, 14, 14, 15, 17, 15, 16, 24, 40]
+760.0 - INFO - after shuffle: [np.sum(vol) for vol in volume_function.T] = [15, 17, 14, 24, 14, 16, 15, 14, 40]
+761.0 - INFO - in finger_piano_part. chorale.shape = (4, 140, 2), repeats = 12, voice_names = array(['fing1', 'fing2', 'fing3', 'bfin1', 'fing4', 'fing5', 'fing6',
+       'bfin2'], dtype='<U5'), probs = array([[0.99      , 0.01      ],
+       [0.93524041, 0.06475959],
+       [0.88048082, 0.11951918],
+       [0.99      , 0.01      ],
+       [0.82572123, 0.17427877],
+       [0.88048082, 0.11951918],
+       [0.93524041, 0.06475959],
+       [0.82572123, 0.17427877]])
+761.0 - INFO - after repeating each note repeats = 12: chorale.shape = (4, 1680, 2)
+762.0 - INFO - after doubling voices: chorale.shape = (8, 1680, 2)
+762.0 - INFO - volume_function = array([2, 0, 0, 4, 8, 0, 0, 8, 6])
+770.0 - INFO - volume_array.shape = (10,)
+770.0 - INFO - after repeat & clip: volume_array.shape = (1656,), repeats = 12, sustain = 15
+771.0 - INFO - In finger piano. feature array after stack. guev_array.shape = (8, 4, 2)
+900.0 - INFO - after first creation: density_function.shape = (8, 40)
+901.0 - INFO - after creation: np.sum(density_function) = 33
+901.0 - INFO - after adding ones to first beat: density_function.shape = (8, 41)
+901.0 - INFO - after tiling: np.sum(density_function) = 1353
+901.0 - INFO - octave_array.shape = (8, 1680), density_function.shape = (8, 1681)
+905.0 - INFO - finger_piano_part. octave_alteration_mask buckets: values, counts
+906.0 - INFO - [(array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108])), (array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108])), (array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108])), (array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108])), (array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108])), (array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108])), (array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108])), (array([-2, -1,  0,  1,  2]), array([120, 540, 456, 456, 108]))]
+910.0 - INFO - octave_alteration_mask.shape = (8, 1680)
+910.0 - INFO - octave_array prior to spread (values, counts): 
+911.0 - INFO - [(array([0, 5, 6]), array([ 96, 696, 888])), (array([0, 5, 6]), array([ 96, 696, 888])), (array([5, 6]), array([1584,   96])), (array([5, 6]), array([1584,   96])), (array([4, 5]), array([ 516, 1164])), (array([4, 5]), array([ 516, 1164])), (array([3, 4, 5]), array([ 456, 1200,   24])), (array([3, 4, 5]), array([ 456, 1200,   24]))]
+946.0 - INFO - before masking: np.sum(octave_array) = 62172
+946.0 - INFO - about to mask the octave array with the density_function: density_function[:, :octave_array.shape[1]].shape = (8, 1680)
+946.0 - INFO - after masking. np.sum(octave_array) = 5871
+946.0 - INFO - notes_features_6.shape = (6, 8, 1680)
+628.0 - INFO - in finger_piano_part. chorale.shape = (4, 140, 2), repeats = 12, voice_names = array(['xylp1', 'mari1', 'vibp1', 'harp1', 'bgui1', 'ebss1', 'stri1',
+       'long1'], dtype='<U5'), probs = array([[0.99      , 0.01      ],
+       [0.93524041, 0.06475959],
+       [0.88048082, 0.11951918],
+       [0.99      , 0.01      ],
+       [0.82572123, 0.17427877],
+       [0.88048082, 0.11951918],
+       [0.93524041, 0.06475959],
+       [0.82572123, 0.17427877]])
+628.0 - INFO - after repeating each note repeats = 12: chorale.shape = (4, 1680, 2)
+628.0 - INFO - after doubling voices: chorale.shape = (8, 1680, 2)
+629.0 - INFO - volume_function = array([8, 1, 4, 4, 0, 8, 1, 0, 8])
+629.0 - INFO - volume_array.shape = (10,)
+630.0 - INFO - after repeat & clip: volume_array.shape = (1656,), repeats = 12, sustain = 15
+630.0 - INFO - In finger piano. feature array after stack. guev_array.shape = (8, 4, 2)
+756.0 - INFO - after first creation: density_function.shape = (8, 40)
+757.0 - INFO - after creation: np.sum(density_function) = 36
+757.0 - INFO - after adding ones to first beat: density_function.shape = (8, 41)
+757.0 - INFO - after tiling: np.sum(density_function) = 1476
+757.0 - INFO - octave_array.shape = (8, 1680), density_function.shape = (8, 1681)
+762.0 - INFO - finger_piano_part. octave_alteration_mask buckets: values, counts
+763.0 - INFO - [(array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84])), (array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84])), (array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84])), (array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84])), (array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84])), (array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84])), (array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84])), (array([-2, -1,  0,  1,  2]), array([ 84, 384, 588, 540,  84]))]
+767.0 - INFO - octave_alteration_mask.shape = (8, 1680)
+768.0 - INFO - octave_array prior to spread (values, counts): 
+768.0 - INFO - [(array([0, 5, 6]), array([ 96, 696, 888])), (array([0, 5, 6]), array([ 96, 696, 888])), (array([5, 6]), array([1584,   96])), (array([5, 6]), array([1584,   96])), (array([4, 5]), array([ 516, 1164])), (array([4, 5]), array([ 516, 1164])), (array([3, 4, 5]), array([ 456, 1200,   24])), (array([3, 4, 5]), array([ 456, 1200,   24]))]
+798.0 - INFO - before masking: np.sum(octave_array) = 64212
+798.0 - INFO - about to mask the octave array with the density_function: density_function[:, :octave_array.shape[1]].shape = (8, 1680)
+799.0 - INFO - after masking. np.sum(octave_array) = 6760
+799.0 - INFO - notes_features_6.shape = (6, 8, 1680)
+712.0 - INFO - in finger_piano_part. chorale.shape = (4, 140, 2), repeats = 12, voice_names = array(['vlip1', 'vlip2', 'vlap1', 'celp1', 'vlip3', 'vlip4', 'vlap2',
+       'celp2'], dtype='<U5'), probs = array([[0.99      , 0.01      ],
+       [0.93524041, 0.06475959],
+       [0.88048082, 0.11951918],
+       [0.99      , 0.01      ],
+       [0.82572123, 0.17427877],
+       [0.88048082, 0.11951918],
+       [0.93524041, 0.06475959],
+       [0.82572123, 0.17427877]])
+712.0 - INFO - after repeating each note repeats = 12: chorale.shape = (4, 1680, 2)
+712.0 - INFO - after doubling voices: chorale.shape = (8, 1680, 2)
+713.0 - INFO - volume_function = array([0, 8, 4, 4, 0, 0, 6, 0, 7])
+713.0 - INFO - volume_array.shape = (10,)
+714.0 - INFO - after repeat & clip: volume_array.shape = (1656,), repeats = 12, sustain = 15
+714.0 - INFO - In finger piano. feature array after stack. guev_array.shape = (8, 4, 2)
+837.0 - INFO - after first creation: density_function.shape = (8, 40)
+837.0 - INFO - after creation: np.sum(density_function) = 29
+838.0 - INFO - after adding ones to first beat: density_function.shape = (8, 41)
+838.0 - INFO - after tiling: np.sum(density_function) = 1517
+838.0 - INFO - octave_array.shape = (8, 1680), density_function.shape = (8, 1681)
+845.0 - INFO - finger_piano_part. octave_alteration_mask buckets: values, counts
+847.0 - INFO - [(array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120])), (array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120])), (array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120])), (array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120])), (array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120])), (array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120])), (array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120])), (array([-2, -1,  0,  1,  2]), array([ 72, 552, 360, 576, 120]))]
+854.0 - INFO - octave_alteration_mask.shape = (8, 1680)
+854.0 - INFO - octave_array prior to spread (values, counts): 
+855.0 - INFO - [(array([0, 5, 6]), array([ 96, 696, 888])), (array([0, 5, 6]), array([ 96, 696, 888])), (array([5, 6]), array([1584,   96])), (array([5, 6]), array([1584,   96])), (array([4, 5]), array([ 516, 1164])), (array([4, 5]), array([ 516, 1164])), (array([3, 4, 5]), array([ 456, 1200,   24])), (array([3, 4, 5]), array([ 456, 1200,   24]))]
+889.0 - INFO - before masking: np.sum(octave_array) = 63852
+890.0 - INFO - about to mask the octave array with the density_function: density_function[:, :octave_array.shape[1]].shape = (8, 1680)
+890.0 - INFO - after masking. np.sum(octave_array) = 7116
+890.0 - INFO - notes_features_6.shape = (6, 8, 1680)
+706.0 - INFO - in woodwinds_part. chorale.shape = (4, 140, 2), repeats = 12, voice_names = array(['trmp1', 'trmp2', 'trmb1', 'tuba1', 'trmp3', 'trmp4', 'trmb2',
+       'tuba2'], dtype='<U5') prob_silence = [0.99, 0.010000000000000009]
+707.0 - INFO - volume_function = array([0, 0, 6, 4, 0, 2, 4, 6, 7])
+708.0 - INFO - volume_array.shape = (10,)
+708.0 - INFO - after repeat and clip. volume_array.shape = (1680,)
+873.0 - INFO - in woodwinds_part. octave_reduce = 1
+879.0 - INFO - woodwinds part. octave_alteration_mask buckets: values, counts
+880.0 - INFO - [(array([-1,  0,  1,  2]), array([324, 168, 840, 348])), (array([-1,  0,  1,  2]), array([324, 168, 840, 348])), (array([-1,  0,  1,  2]), array([324, 168, 840, 348])), (array([-1,  0,  1,  2]), array([324, 168, 840, 348])), (array([-1,  0,  1,  2]), array([324, 168, 840, 348])), (array([-1,  0,  1,  2]), array([324, 168, 840, 348])), (array([-1,  0,  1,  2]), array([324, 168, 840, 348])), (array([-1,  0,  1,  2]), array([324, 168, 840, 348]))]
+886.0 - INFO - octave_alteration_mask.shape = (8, 1680)
+886.0 - INFO - octave_array prior to spread (values, counts): 
+887.0 - INFO - [(array([0, 5, 6]), array([ 96, 696, 888])), (array([0, 5, 6]), array([ 96, 696, 888])), (array([5, 6]), array([1584,   96])), (array([5, 6]), array([1584,   96])), (array([4, 5]), array([ 516, 1164])), (array([4, 5]), array([ 516, 1164])), (array([3, 4, 5]), array([ 456, 1200,   24])), (array([3, 4, 5]), array([ 456, 1200,   24]))]
+919.0 - INFO - after spread: np.sum(octave_array) = 72600
+919.0 - INFO - octave_array after spread (values, counts): 
+920.0 - INFO - [(array([0, 4, 5, 6, 7, 8]), array([ 96,  60, 300, 456, 600, 168])), (array([0, 4, 5, 6, 7, 8]), array([ 96,  72, 324, 420, 600, 168])), (array([4, 5, 6, 7, 8]), array([276, 216, 816, 348,  24])), (array([4, 5, 6, 7, 8]), array([288, 204, 816, 336,  36])), (array([3, 4, 5, 6, 7]), array([156, 204, 324, 780, 216])), (array([3, 4, 5, 6, 7]), array([156, 216, 312, 768, 228])), (array([2, 3, 4, 5, 6, 7]), array([180, 192, 324, 648, 324,  12])), (array([2, 3, 4, 5, 6]), array([180, 168, 360, 636, 336]))]
+931.0 - INFO - octave_array after masking (values, counts): 
+932.0 - INFO - [(array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680]))]
+286.0 - INFO - in woodwinds_part. chorale.shape = (4, 140, 2), repeats = 12, voice_names = array(['vliv1', 'vliv2', 'vlav1', 'celv1', 'vliv3', 'vliv4', 'vlav2',
+       'celv2'], dtype='<U5') prob_silence = [0.99, 0.010000000000000009]
+287.0 - INFO - volume_function = array([0, 8, 0, 4, 0, 0, 0, 0, 6])
+288.0 - INFO - volume_array.shape = (10,)
+288.0 - INFO - after repeat and clip. volume_array.shape = (1680,)
+427.0 - INFO - in woodwinds_part. octave_reduce = 1
+433.0 - INFO - woodwinds part. octave_alteration_mask buckets: values, counts
+434.0 - INFO - [(array([-1,  0,  1,  2]), array([204, 396, 636, 444])), (array([-1,  0,  1,  2]), array([204, 396, 636, 444])), (array([-1,  0,  1,  2]), array([204, 396, 636, 444])), (array([-1,  0,  1,  2]), array([204, 396, 636, 444])), (array([-1,  0,  1,  2]), array([204, 396, 636, 444])), (array([-1,  0,  1,  2]), array([204, 396, 636, 444])), (array([-1,  0,  1,  2]), array([204, 396, 636, 444])), (array([-1,  0,  1,  2]), array([204, 396, 636, 444]))]
+439.0 - INFO - octave_alteration_mask.shape = (8, 1680)
+439.0 - INFO - octave_array prior to spread (values, counts): 
+440.0 - INFO - [(array([0, 5, 6]), array([ 96, 696, 888])), (array([0, 5, 6]), array([ 96, 696, 888])), (array([5, 6]), array([1584,   96])), (array([5, 6]), array([1584,   96])), (array([4, 5]), array([ 516, 1164])), (array([4, 5]), array([ 516, 1164])), (array([3, 4, 5]), array([ 456, 1200,   24])), (array([3, 4, 5]), array([ 456, 1200,   24]))]
+471.0 - INFO - after spread: np.sum(octave_array) = 73536
+472.0 - INFO - octave_array after spread (values, counts): 
+472.0 - INFO - [(array([0, 4, 5, 6, 7, 8]), array([ 96,  48, 216, 600, 504, 216])), (array([0, 4, 5, 6, 7, 8]), array([ 96,  36, 204, 624, 516, 204])), (array([4, 5, 6, 7, 8]), array([192, 336, 708, 432,  12])), (array([4, 5, 6, 7, 8]), array([192, 360, 672, 432,  24])), (array([3, 4, 5, 6, 7]), array([ 48, 408, 324, 492, 408])), (array([3, 4, 5, 6, 7]), array([ 60, 372, 372, 456, 420])), (array([2, 3, 4, 5, 6, 7]), array([ 12, 276, 540, 528, 312,  12])), (array([2, 3, 4, 5, 6]), array([ 24, 276, 492, 564, 324]))]
+480.0 - INFO - octave_array after masking (values, counts): 
+481.0 - INFO - [(array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680]))]
+718.0 - INFO - in woodwinds_part. chorale.shape = (4, 140, 2), repeats = 12, voice_names = array(['flut1', 'oboe1', 'frnh1', 'basn1', 'clar1', 'oboe2', 'frnh2',
+       'basn2'], dtype='<U5') prob_silence = [0.99, 0.010000000000000009]
+719.0 - INFO - volume_function = array([5, 0, 0, 4, 6, 6, 4, 0, 6])
+720.0 - INFO - volume_array.shape = (10,)
+720.0 - INFO - after repeat and clip. volume_array.shape = (1680,)
+839.0 - INFO - in woodwinds_part. octave_reduce = 1
+844.0 - INFO - woodwinds part. octave_alteration_mask buckets: values, counts
+845.0 - INFO - [(array([-1,  0,  1,  2]), array([108, 324, 408, 840])), (array([-1,  0,  1,  2]), array([108, 324, 408, 840])), (array([-1,  0,  1,  2]), array([108, 324, 408, 840])), (array([-1,  0,  1,  2]), array([108, 324, 408, 840])), (array([-1,  0,  1,  2]), array([108, 324, 408, 840])), (array([-1,  0,  1,  2]), array([108, 324, 408, 840])), (array([-1,  0,  1,  2]), array([108, 324, 408, 840])), (array([-1,  0,  1,  2]), array([108, 324, 408, 840]))]
+850.0 - INFO - octave_alteration_mask.shape = (8, 1680)
+850.0 - INFO - octave_array prior to spread (values, counts): 
+851.0 - INFO - [(array([0, 5, 6]), array([ 96, 696, 888])), (array([0, 5, 6]), array([ 96, 696, 888])), (array([5, 6]), array([1584,   96])), (array([5, 6]), array([1584,   96])), (array([4, 5]), array([ 516, 1164])), (array([4, 5]), array([ 516, 1164])), (array([3, 4, 5]), array([ 456, 1200,   24])), (array([3, 4, 5]), array([ 456, 1200,   24]))]
+880.0 - INFO - after spread: np.sum(octave_array) = 78504
+881.0 - INFO - octave_array after spread (values, counts): 
+882.0 - INFO - [(array([0, 4, 5, 6, 7, 8]), array([ 96,  48, 204, 276, 648, 408])), (array([0, 4, 5, 6, 7, 8]), array([ 96,  48, 216, 264, 684, 372])), (array([4, 5, 6, 7, 8]), array([ 96, 336, 396, 780,  72])), (array([4, 5, 6, 7, 8]), array([ 96, 336, 384, 804,  60])), (array([3, 4, 5, 6, 7]), array([ 24, 312, 168, 528, 648])), (array([3, 4, 5, 6, 7]), array([ 36, 288, 204, 480, 672])), (array([3, 4, 5, 6, 7]), array([288, 168, 636, 564,  24])), (array([3, 4, 5, 6, 7]), array([252, 216, 636, 564,  12]))]
+892.0 - INFO - octave_array after masking (values, counts): 
+893.0 - INFO - [(array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680])), (array([0]), array([1680]))]
+715.0 - INFO - print_only = 25
+715.0 - INFO -  1	2	3	4	5	6	7	8	9	0	11	12	13	14
+715.0 - INFO - Sta	Hold	Vel	Ton	Oct	Voi	Ste	En1	Gls	Ups	Ren	2gl	3gl	Vol
+716.0 - INFO - 0.0	6.06	66.0	584.0	3.0	13.0	2.0	1.0	0.0	2.0	1.0	0.0	0.0	4.0
+716.0 - INFO - 0.0	6.06	64.0	900.0	1.0	12.0	9.0	16.0	0.0	2.0	16.0	0.0	0.0	6.0
+716.0 - INFO - 0.0	1.52	76.0	584.0	2.0	1.0	13.0	8.0	0.0	-2.0	8.0	0.0	0.0	2.0
+716.0 - INFO - 0.0	3.79	77.0	584.0	3.0	21.0	13.0	8.0	0.0	-2.0	8.0	0.0	0.0	8.0
+717.0 - INFO - 0.0	0.5	76.0	584.0	1.0	24.0	4.0	8.0	0.0	-2.0	8.0	0.0	0.0	3.0
+717.0 - INFO - 0.0	0.5	77.0	584.0	1.0	20.0	8.0	2.0	0.0	-2.0	2.0	0.0	0.0	9.0
+717.0 - INFO - 0.01	6.06	77.0	900.0	2.0	8.0	10.0	8.0	0.0	1.0	8.0	0.0	0.0	10.0
+717.0 - INFO - 0.01	5.56	74.0	86.0	4.0	6.0	14.0	2.0	0.0	1.0	2.0	0.0	0.0	8.0
+718.0 - INFO - 0.01	6.06	73.0	900.0	1.0	24.0	3.0	8.0	0.0	-1.0	8.0	0.0	0.0	3.0
+718.0 - INFO - 0.01	3.54	77.0	900.0	4.0	7.0	9.0	2.0	0.0	-2.0	2.0	0.0	0.0	9.0
+718.0 - INFO - 0.01	6.06	64.0	900.0	1.0	16.0	6.0	16.0	0.0	2.0	16.0	0.0	0.0	6.0
+718.0 - INFO - 0.01	1.77	73.0	900.0	2.0	1.0	7.0	2.0	0.0	-1.0	2.0	0.0	0.0	2.0
+719.0 - INFO - 0.01	2.27	77.0	86.0	4.0	5.0	5.0	2.0	0.0	1.0	2.0	0.0	0.0	8.0
+719.0 - INFO - 0.01	3.28	77.0	584.0	1.0	23.0	1.0	8.0	0.0	1.0	8.0	0.0	0.0	8.0
+719.0 - INFO - 0.01	0.5	76.0	584.0	2.0	1.0	7.0	8.0	0.0	-2.0	8.0	0.0	0.0	2.0
+719.0 - INFO - 0.01	6.06	64.0	584.0	1.0	12.0	2.0	16.0	0.0	1.0	16.0	0.0	0.0	6.0
+720.0 - INFO - 0.01	1.26	76.0	86.0	2.0	1.0	5.0	8.0	0.0	-1.0	8.0	0.0	0.0	2.0
+720.0 - INFO - 0.01	6.06	66.0	584.0	1.0	16.0	15.0	16.0	0.0	2.0	16.0	0.0	0.0	6.0
+720.0 - INFO - 0.01	0.5	77.0	584.0	1.0	22.0	6.0	8.0	0.0	-2.0	8.0	0.0	0.0	8.0
+721.0 - INFO - 0.01	6.06	66.0	584.0	3.0	15.0	8.0	16.0	0.0	2.0	16.0	0.0	0.0	5.0
+721.0 - INFO - 0.02	5.81	76.0	584.0	2.0	1.0	3.0	8.0	0.0	-1.0	8.0	0.0	0.0	2.0
+721.0 - INFO - 0.02	6.06	66.0	86.0	3.0	14.0	10.0	1.0	0.0	1.0	1.0	0.0	0.0	7.0
+721.0 - INFO - 0.02	2.02	76.0	86.0	2.0	1.0	15.0	8.0	0.0	-2.0	8.0	0.0	0.0	2.0
+721.0 - INFO - 0.02	6.06	66.0	86.0	3.0	15.0	4.0	16.0	0.0	2.0	16.0	0.0	0.0	5.0
+722.0 - INFO - 0.49	0.25	77.0	584.0	5.0	20.0	15.0	2.0	0.0	-2.0	2.0	0.0	0.0	9.0
+329.0 - INFO - duration in seconds: 263.0
+330.0 - INFO - duration = 263.0, volume_function.shape = (6, 9), len(voice_time) = 58
+616.0 - INFO - version = 'bwv245.14'
+351.0 - INFO - time signatures: 4/4
+351.0 - INFO - music.resolution: q = 24. q16 = 4, time_steps = 289 1/16th notes. piano_roll.shape = (1153, 128)
+352.0 - INFO - piano_roll.shape = (1153, 128), pit_cl_ent = 3.0317459349904783, pcu = 11, sample.shape = (289, 4)
+400.0 - INFO - sample.shape = (289, 4)
+401.0 - INFO - sample.shape = (288, 4)
+403.0 - INFO - chorale.shape = (4, 288), root = 4, mode = 'major'
+215.0 - INFO - version = 'bwv245.22', mod = 'w'
+216.0 - INFO - repeats = 15
+216.0 - INFO - chorale.shape = (4, 288), version = 'bwv245.22'
+216.0 - INFO - chorale.shape = (4, 288), keys[root] = 'E♮', mode = 'major'
+216.0 - INFO - sliced chorale: chorale.shape = (4, 288)
+216.0 - INFO - you should have successfully read the corpus into a numpy array by this point.
+217.0 - INFO - repeats = 15
+217.0 - INFO - This is what will be added at the end of the chorale. chorale.shape = (4, 288), chorale[:,-1]= array([64, 59, 56, 40])
+217.0 - INFO - after adding the last bit. chorale.shape = (4, 303)
+219.0 - INFO - all notes used in this MIDI file: [ 0  1  2  3  4  5  6  8  9 10 11]
+Names of the notes: ['C♮' 'C♯' 'D♮' 'D♯' 'E♮' 'F♮' 'F♯' 'G♯' 'A♮' 'A♯' 'B♮']
+How often each not appears in the chorale: [ 18 153  24 102 222   6 153 158  70  42 264]
+219.0 - INFO - Use some of these to anchor key notes by transposing chords: 1 most used in the chorale, last is the most used: 
+219.0 - INFO - default cent values for top_notes before tuning from 5th to 1st most used: top_notes_in_cents = array([1100]).
+220.0 - INFO - top_notes.shape = (2, 1)
+top_notes = array([[  11],
+       [1100]])
+220.0 - INFO - ['B♮']
+221.0 - INFO - chorale.shape = (4, 303), len(voice_time) = 58, keys = array(['C♮', 'C♯', 'D♮', 'D♯', 'E♮', 'F♮', 'F♯', 'G♮', 'G♯', 'A♮', 'A♯',
+       'B♮'], dtype='<U2'), top_notes = array([[  11],
+       [1100]]), stored_gliss = array([], shape=(0, 70), dtype=float64), finger_pianos = array(['fing1', 'fing2', 'fing3', 'bfin1', 'fing4', 'fing5', 'fing6',
+       'bfin2'], dtype='<U5'), wood_winds = array(['flut1', 'oboe1', 'frnh1', 'basn1', 'clar1', 'oboe2', 'frnh2',
+       'basn2'], dtype='<U5'), pizz_strings = array(['vlip1', 'vlip2', 'vlap1', 'celp1', 'vlip3', 'vlip4', 'vlap2',
+       'celp2'], dtype='<U5'), bowed_strings = array(['vliv1', 'vliv2', 'vlav1', 'celv1', 'vliv3', 'vliv4', 'vlav2',
+       'celv2'], dtype='<U5'), brass_section = array(['trmp1', 'trmp2', 'trmb1', 'tuba1', 'trmp3', 'trmp4', 'trmb2',
+       'tuba2'], dtype='<U5'), perc_guitar = array(['xylp1', 'mari1', 'vibp1', 'harp1', 'bgui1', 'ebss1', 'stri1',
+       'long1'], dtype='<U5')
+221.0 - INFO - ratio_factor = 2, dist_factor = 0.35
+237.0 - INFO - tonal_diamond.shape = (214, 3)
+238.0 - INFO - top_notes.shape = (2, 6), top_notes = array([[  11,    4,    8,    6,    1,    3],
+       [1100,  398,  784,  602,   82,  286]])
+238.0 - INFO - keys[top_notes[0] % 12] = array(['B♮', 'E♮', 'G♯', 'F♯', 'C♯', 'D♯'], dtype='<U2')

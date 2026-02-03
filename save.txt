@@ -1,0 +1,204 @@
+save_cents.shape = (4, 66, 2), save_cents.shape[0:2] = (4, 66)
+top notes:
+A♮	E♮	C♯	B♮	F♯
+900	402	86	1104	584
+glides.shape = (4, 66)
+chord# 0, chord_cents = array([1104,  606,  303,  900]), chord_12 = array([11,  6,  3,  9]), note_names = array(['B♮', 'F♯', 'D♯', 'A♮'], dtype='<U2'), octave = array([5, 5, 5, 4])
+chord# 1, chord_cents = array([1104,  606,  303,  900]), chord_12 = array([11,  6,  3,  9]), note_names = array(['B♮', 'F♯', 'D♯', 'A♮'], dtype='<U2'), octave = array([5, 5, 5, 4])
+chord# 2, chord_cents = array([1104,  606,  303,  900]), chord_12 = array([11,  6,  3,  9]), note_names = array(['B♮', 'F♯', 'D♯', 'A♮'], dtype='<U2'), octave = array([5, 5, 5, 4])
+chord# 3, chord_cents = array([1104,  606,  303,  900]), chord_12 = array([11,  6,  3,  9]), note_names = array(['B♮', 'F♯', 'D♯', 'A♮'], dtype='<U2'), octave = array([5, 5, 5, 4])
+chord# 4, chord_cents = array([1104, 1104,  402,  806]), chord_12 = array([11, 11,  4,  8]), note_names = array(['B♮', 'B♮', 'E♮', 'G♯'], dtype='<U2'), octave = array([0, 5, 5, 4])
+chord# 5, chord_cents = array([1104, 1104,  402,  806]), chord_12 = array([11, 11,  4,  8]), note_names = array(['B♮', 'B♮', 'E♮', 'G♯'], dtype='<U2'), octave = array([0, 5, 5, 4])
+chord# 6, chord_cents = array([1104, 1104,  402,  806]), chord_12 = array([11, 11,  4,  8]), note_names = array(['B♮', 'B♮', 'E♮', 'G♯'], dtype='<U2'), octave = array([0, 5, 5, 4])
+chord# 7, chord_cents = array([1104, 1104,  402,  806]), chord_12 = array([11, 11,  4,  8]), note_names = array(['B♮', 'B♮', 'E♮', 'G♯'], dtype='<U2'), octave = array([0, 5, 5, 4])
+chord# 8, chord_cents = array([ 99, 900, 402, 696]), chord_12 = array([1, 9, 4, 7]), note_names = array(['C♯', 'A♮', 'E♮', 'G♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 9, chord_cents = array([ 99, 900, 402, 696]), chord_12 = array([1, 9, 4, 7]), note_names = array(['C♯', 'A♮', 'E♮', 'G♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 10, chord_cents = array([296, 900, 598, 697]), chord_12 = array([3, 9, 6, 7]), note_names = array(['D♯', 'A♮', 'F♯', 'G♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+same 12 TET note, delta_cents = 1, chord# 10, note# 3, G♮, prev_note_cents = 696, note_cents = 697
+prev_chord_num = 9, save_cents[3, 9, 0]: 696
+prev_chord_num = 8, save_cents[3, 8, 0]: 696
+found first instance of prev_note_cents = 696 at 3 in chord# 8
+next_chord_num = 10, save_cents[3, 10, 0]697
+next_chord_num = 11, save_cents[3, 11, 0]697
+found last instance of note_cents = 697 at 3 in chord# 11
+need a slide from 8 to 12 slide_array = array([696, 696, 697, 697]), slide_array.shape = (4,), np.unique(slide_array) = array([696, 697])
+delta_cents = 1, ratio = 1.000578
+save_cents[3, 8:12: [696 696 696 696]
+fn_array = array([  1.      ,   0.      , 256.      ,  -6.      ,   1.      ,
+        64.      ,   1.000289, 128.      ,   1.000578,  64.      ,
+         1.000578]), fn_array.shape = (11,)
+found = False
+store this array as glide 1 at glides[3, 8:12]
+chord# 11, chord_cents = array([296, 900, 598, 696]), chord_12 = array([3, 9, 6, 7]), note_names = array(['D♯', 'A♮', 'F♯', 'G♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 12, chord_cents = array([ 402, 1104,  700,  606]), chord_12 = array([ 4, 11,  7,  6]), note_names = array(['E♮', 'B♮', 'G♮', 'F♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 13, chord_cents = array([ 402, 1104,  700,  606]), chord_12 = array([ 4, 11,  7,  6]), note_names = array(['E♮', 'B♮', 'G♮', 'F♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 14, chord_cents = array([ 402, 1104,  700,  402]), chord_12 = array([ 4, 11,  7,  4]), note_names = array(['E♮', 'B♮', 'G♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 15, chord_cents = array([ 402, 1104,  700,  402]), chord_12 = array([ 4, 11,  7,  4]), note_names = array(['E♮', 'B♮', 'G♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 16, chord_cents = array([ 402,  107,  605, 1005]), chord_12 = array([ 4,  1,  6, 10]), note_names = array(['E♮', 'C♯', 'F♯', 'A♯'], dtype='<U2'), octave = array([6, 6, 5, 3])
+chord# 17, chord_cents = array([ 402,  107,  605, 1005]), chord_12 = array([ 4,  1,  6, 10]), note_names = array(['E♮', 'C♯', 'F♯', 'A♯'], dtype='<U2'), octave = array([6, 6, 5, 3])
+chord# 18, chord_cents = array([ 402,  107,  605, 1005]), chord_12 = array([ 4,  1,  6, 10]), note_names = array(['E♮', 'C♯', 'F♯', 'A♯'], dtype='<U2'), octave = array([6, 6, 5, 3])
+chord# 19, chord_cents = array([ 402,  107,  605, 1005]), chord_12 = array([ 4,  1,  6, 10]), note_names = array(['E♮', 'C♯', 'F♯', 'A♯'], dtype='<U2'), octave = array([6, 6, 5, 3])
+chord# 20, chord_cents = array([ 303, 1104, 1104, 1104]), chord_12 = array([ 3, 11, 11, 11]), note_names = array(['D♯', 'B♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 21, chord_cents = array([ 303, 1104, 1104, 1104]), chord_12 = array([ 3, 11, 11, 11]), note_names = array(['D♯', 'B♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 22, chord_cents = array([ 303,  900, 1104, 1104]), chord_12 = array([ 3,  9, 11, 11]), note_names = array(['D♯', 'A♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 23, chord_cents = array([ 303,  900, 1104, 1104]), chord_12 = array([ 3,  9, 11, 11]), note_names = array(['D♯', 'A♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 24, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 25, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 26, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 27, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 28, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 29, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 30, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 31, chord_cents = array([ 402,  806, 1104,  402]), chord_12 = array([ 4,  8, 11,  4]), note_names = array(['E♮', 'G♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 3])
+chord# 32, chord_cents = array([402, 806, 104, 104]), chord_12 = array([4, 8, 1, 1]), note_names = array(['E♮', 'G♯', 'C♯', 'C♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 33, chord_cents = array([402, 806, 104, 104]), chord_12 = array([4, 8, 1, 1]), note_names = array(['E♮', 'G♯', 'C♯', 'C♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 34, chord_cents = array([402, 806, 104, 104]), chord_12 = array([4, 8, 1, 1]), note_names = array(['E♮', 'G♯', 'C♯', 'C♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 35, chord_cents = array([402, 806, 104, 104]), chord_12 = array([4, 8, 1, 1]), note_names = array(['E♮', 'G♯', 'C♯', 'C♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 36, chord_cents = array([ 86, 882,  86, 584]), chord_12 = array([1, 9, 1, 6]), note_names = array(['C♯', 'A♮', 'C♯', 'F♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+same 12 TET note, delta_cents = -18, chord# 36, note# 2, C♯, prev_note_cents = 104, note_cents = 86
+prev_chord_num = 35, save_cents[2, 35, 0]: 104
+prev_chord_num = 34, save_cents[2, 34, 0]: 104
+prev_chord_num = 33, save_cents[2, 33, 0]: 104
+prev_chord_num = 32, save_cents[2, 32, 0]: 104
+found first instance of prev_note_cents = 104 at 2 in chord# 32
+next_chord_num = 36, save_cents[2, 36, 0]86
+next_chord_num = 37, save_cents[2, 37, 0]86
+next_chord_num = 38, save_cents[2, 38, 0]86
+next_chord_num = 39, save_cents[2, 39, 0]86
+found last instance of note_cents = 86 at 2 in chord# 39
+need a slide from 32 to 40 slide_array = array([104, 104, 104, 104,  86,  86,  86,  86]), slide_array.shape = (8,), np.unique(slide_array) = array([ 86, 104])
+delta_cents = -18, ratio = 0.989657
+save_cents[2, 32:40: [104 104 104 104 104 104 104 104]
+fn_array = array([  2.       ,   0.       , 256.       ,  -6.       ,   1.       ,
+        64.       ,   0.9948285, 128.       ,   0.989657 ,  64.       ,
+         0.989657 ]), fn_array.shape = (11,)
+found = False
+store this array as glide 2 at glides[2, 32:40]
+chord# 37, chord_cents = array([ 86, 882, 104, 584]), chord_12 = array([1, 9, 1, 6]), note_names = array(['C♯', 'A♮', 'C♯', 'F♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 38, chord_cents = array([ 86, 882, 104, 584]), chord_12 = array([1, 9, 1, 6]), note_names = array(['C♯', 'A♮', 'C♯', 'F♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 39, chord_cents = array([ 86, 882, 104, 584]), chord_12 = array([1, 9, 1, 6]), note_names = array(['C♯', 'A♮', 'C♯', 'F♯'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 40, chord_cents = array([ 598,  900, 1194,  198]), chord_12 = array([6, 9, 0, 2]), note_names = array(['F♯', 'A♮', 'C♮', 'D♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+same 12 TET note, delta_cents = 18, chord# 40, note# 1, A♮, prev_note_cents = 882, note_cents = 900
+prev_chord_num = 39, save_cents[1, 39, 0]: 882
+prev_chord_num = 38, save_cents[1, 38, 0]: 882
+prev_chord_num = 37, save_cents[1, 37, 0]: 882
+prev_chord_num = 36, save_cents[1, 36, 0]: 882
+found first instance of prev_note_cents = 882 at 1 in chord# 36
+next_chord_num = 40, save_cents[1, 40, 0]900
+next_chord_num = 41, save_cents[1, 41, 0]900
+next_chord_num = 42, save_cents[1, 42, 0]900
+next_chord_num = 43, save_cents[1, 43, 0]900
+found last instance of note_cents = 900 at 1 in chord# 43
+need a slide from 36 to 44 slide_array = array([882, 882, 882, 882, 900, 900, 900, 900]), slide_array.shape = (8,), np.unique(slide_array) = array([882, 900])
+delta_cents = 18, ratio = 1.010451
+save_cents[1, 36:44: [882 882 882 882 882 882 882 882]
+fn_array = array([  3.       ,   0.       , 256.       ,  -6.       ,   1.       ,
+        64.       ,   1.0052255, 128.       ,   1.010451 ,  64.       ,
+         1.010451 ]), fn_array.shape = (11,)
+found = False
+store this array as glide 3 at glides[1, 36:44]
+chord# 41, chord_cents = array([ 598,  882, 1194,  198]), chord_12 = array([6, 9, 0, 2]), note_names = array(['F♯', 'A♮', 'C♮', 'D♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 42, chord_cents = array([ 598,  882, 1194,  198]), chord_12 = array([6, 9, 0, 2]), note_names = array(['F♯', 'A♮', 'C♮', 'D♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 43, chord_cents = array([ 598,  882, 1194,  198]), chord_12 = array([6, 9, 0, 2]), note_names = array(['F♯', 'A♮', 'C♮', 'D♮'], dtype='<U2'), octave = array([6, 5, 5, 4])
+chord# 44, chord_cents = array([ 606,  705, 1104,  705]), chord_12 = array([ 6,  7, 11,  7]), note_names = array(['F♯', 'G♮', 'B♮', 'G♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+same 12 TET note, delta_cents = 8, chord# 44, note# 0, F♯, prev_note_cents = 598, note_cents = 606
+prev_chord_num = 43, save_cents[0, 43, 0]: 598
+prev_chord_num = 42, save_cents[0, 42, 0]: 598
+prev_chord_num = 41, save_cents[0, 41, 0]: 598
+prev_chord_num = 40, save_cents[0, 40, 0]: 598
+found first instance of prev_note_cents = 598 at 0 in chord# 40
+next_chord_num = 44, save_cents[0, 44, 0]606
+next_chord_num = 45, save_cents[0, 45, 0]606
+found last instance of note_cents = 606 at 0 in chord# 45
+need a slide from 40 to 46 slide_array = array([598, 598, 598, 598, 606, 606]), slide_array.shape = (6,), np.unique(slide_array) = array([598, 606])
+delta_cents = 8, ratio = 1.004632
+save_cents[0, 40:46: [598 598 598 598 598 598]
+fn_array = array([  4.      ,   0.      , 256.      ,  -6.      ,   1.      ,
+        64.      ,   1.002316, 128.      ,   1.004632,  64.      ,
+         1.004632]), fn_array.shape = (11,)
+found = False
+store this array as glide 4 at glides[0, 40:46]
+chord# 45, chord_cents = array([ 598,  705, 1104,  705]), chord_12 = array([ 6,  7, 11,  7]), note_names = array(['F♯', 'G♮', 'B♮', 'G♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+chord# 46, chord_cents = array([402, 701, 999, 701]), chord_12 = array([ 4,  7, 10,  7]), note_names = array(['E♮', 'G♮', 'A♯', 'G♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+same 12 TET note, delta_cents = -4, chord# 46, note# 1, G♮, prev_note_cents = 705, note_cents = 701
+prev_chord_num = 45, save_cents[1, 45, 0]: 705
+prev_chord_num = 44, save_cents[1, 44, 0]: 705
+found first instance of prev_note_cents = 705 at 1 in chord# 44
+next_chord_num = 46, save_cents[1, 46, 0]701
+next_chord_num = 47, save_cents[1, 47, 0]701
+found last instance of note_cents = 701 at 1 in chord# 47
+need a slide from 44 to 48 slide_array = array([705, 705, 701, 701]), slide_array.shape = (4,), np.unique(slide_array) = array([701, 705])
+delta_cents = -4, ratio = 0.997692
+save_cents[1, 44:48: [705 705 705 705]
+fn_array = array([  5.      ,   0.      , 256.      ,  -6.      ,   1.      ,
+        64.      ,   0.998846, 128.      ,   0.997692,  64.      ,
+         0.997692]), fn_array.shape = (11,)
+found = False
+store this array as glide 5 at glides[1, 44:48]
+same 12 TET note, delta_cents = -4, chord# 46, note# 3, G♮, prev_note_cents = 705, note_cents = 701
+prev_chord_num = 45, save_cents[3, 45, 0]: 705
+prev_chord_num = 44, save_cents[3, 44, 0]: 705
+found first instance of prev_note_cents = 705 at 3 in chord# 44
+next_chord_num = 46, save_cents[3, 46, 0]701
+next_chord_num = 47, save_cents[3, 47, 0]701
+found last instance of note_cents = 701 at 3 in chord# 47
+need a slide from 44 to 48 slide_array = array([705, 705, 701, 701]), slide_array.shape = (4,), np.unique(slide_array) = array([701, 705])
+delta_cents = -4, ratio = 0.997692
+save_cents[3, 44:48: [705 705 705 705]
+fn_array = array([  6.      ,   0.      , 256.      ,  -6.      ,   1.      ,
+        64.      ,   0.998846, 128.      ,   0.997692,  64.      ,
+         0.997692]), fn_array.shape = (11,)
+found = False
+store this array as glide 6 at glides[3, 44:48]
+chord# 47, chord_cents = array([402, 705, 999, 705]), chord_12 = array([ 4,  7, 10,  7]), note_names = array(['E♮', 'G♮', 'A♯', 'G♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+chord# 48, chord_cents = array([ 198,  696, 1104,  402]), chord_12 = array([ 2,  7, 11,  4]), note_names = array(['D♮', 'G♮', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+same 12 TET note, delta_cents = -9, chord# 48, note# 1, G♮, prev_note_cents = 705, note_cents = 696
+prev_chord_num = 47, save_cents[1, 47, 0]: 705
+prev_chord_num = 46, save_cents[1, 46, 0]: 705
+prev_chord_num = 45, save_cents[1, 45, 0]: 705
+prev_chord_num = 44, save_cents[1, 44, 0]: 705
+found first instance of prev_note_cents = 705 at 1 in chord# 44
+next_chord_num = 48, save_cents[1, 48, 0]696
+next_chord_num = 49, save_cents[1, 49, 0]696
+found last instance of note_cents = 696 at 1 in chord# 49
+need a slide from 44 to 50 slide_array = array([705, 705, 705, 705, 696, 696]), slide_array.shape = (6,), np.unique(slide_array) = array([696, 705])
+delta_cents = -9, ratio = 0.994815
+save_cents[1, 44:50: [705 705 705 705 705 705]
+fn_array = array([  7.       ,   0.       , 256.       ,  -6.       ,   1.       ,
+        64.       ,   0.9974075, 128.       ,   0.994815 ,  64.       ,
+         0.994815 ]), fn_array.shape = (11,)
+found = False
+store this array as glide 7 at glides[1, 44:50]
+chord# 49, chord_cents = array([ 198,  705, 1104,  402]), chord_12 = array([ 2,  7, 11,  4]), note_names = array(['D♮', 'G♮', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+chord# 50, chord_cents = array([ 198,  606, 1104,  402]), chord_12 = array([ 2,  6, 11,  4]), note_names = array(['D♮', 'F♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+chord# 51, chord_cents = array([ 198,  606, 1104,  402]), chord_12 = array([ 2,  6, 11,  4]), note_names = array(['D♮', 'F♯', 'B♮', 'E♮'], dtype='<U2'), octave = array([6, 5, 4, 4])
+chord# 52, chord_cents = array([ 108,  402, 1006,  606]), chord_12 = array([ 1,  4, 10,  6]), note_names = array(['C♯', 'E♮', 'A♯', 'F♯'], dtype='<U2'), octave = array([6, 5, 4, 4])
+chord# 53, chord_cents = array([ 108,  402, 1006,  606]), chord_12 = array([ 1,  4, 10,  6]), note_names = array(['C♯', 'E♮', 'A♯', 'F♯'], dtype='<U2'), octave = array([6, 5, 4, 4])
+chord# 54, chord_cents = array([1104,  402, 1005,  606]), chord_12 = array([11,  4, 10,  6]), note_names = array(['B♮', 'E♮', 'A♯', 'F♯'], dtype='<U2'), octave = array([5, 5, 4, 4])
+same 12 TET note, delta_cents = -1, chord# 54, note# 2, A♯, prev_note_cents = 1006, note_cents = 1005
+prev_chord_num = 53, save_cents[2, 53, 0]: 1006
+prev_chord_num = 52, save_cents[2, 52, 0]: 1006
+found first instance of prev_note_cents = 1006 at 2 in chord# 52
+next_chord_num = 54, save_cents[2, 54, 0]1005
+next_chord_num = 55, save_cents[2, 55, 0]1005
+found last instance of note_cents = 1005 at 2 in chord# 55
+need a slide from 52 to 56 slide_array = array([1006, 1006, 1005, 1005]), slide_array.shape = (4,), np.unique(slide_array) = array([1005, 1006])
+delta_cents = -1, ratio = 0.999423
+save_cents[2, 52:56: [1006 1006 1006 1006]
+fn_array = array([  8.       ,   0.       , 256.       ,  -6.       ,   1.       ,
+        64.       ,   0.9997115, 128.       ,   0.999423 ,  64.       ,
+         0.999423 ]), fn_array.shape = (11,)
+found = False
+store this array as glide 8 at glides[2, 52:56]
+chord# 55, chord_cents = array([1104,  402, 1006,  606]), chord_12 = array([11,  4, 10,  6]), note_names = array(['B♮', 'E♮', 'A♯', 'F♯'], dtype='<U2'), octave = array([5, 5, 4, 4])
+chord# 56, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 57, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 58, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 59, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 60, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 61, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 62, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 63, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 64, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+chord# 65, chord_cents = array([1104,  202, 1104, 1104]), chord_12 = array([11,  2, 11, 11]), note_names = array(['B♮', 'D♮', 'B♮', 'B♮'], dtype='<U2'), octave = array([5, 5, 4, 3])
+glides[3, 8:12] = array([1, 1, 1, 1]), glides.shape = (4, 66), t_num = 9

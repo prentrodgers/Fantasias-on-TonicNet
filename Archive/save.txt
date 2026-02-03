@@ -1,0 +1,72 @@
+144. start here initial_chord = array([73, 71, 67, 52]), ['C♯' 'B♮' 'G♮' 'E♮']
+final_result = array([ 102, 1098,  684,  395]), round(score,1) = 1150.0
+intervals between notes in the chord in ratios and cents: [('45/38', 293), ('16/9', 996), ('47/37', 414), ('13/11', 289)]
+145. start here initial_chord = array([73, 71, 52, 67]), ['C♯' 'B♮' 'E♮' 'G♮']
+final_result = array([ 102, 1098,  396,  685]), round(score,1) = 1150.0
+intervals between notes in the chord in ratios and cents: [('7/5', 583), ('16/9', 996), ('3/2', 702), ('13/11', 289)]
+146. start here initial_chord = array([73, 67, 71, 52]), ['C♯' 'G♮' 'B♮' 'E♮']
+final_result = array([ 102,  684, 1098,  396]), round(score,1) = 1150.0
+intervals between notes in the chord in ratios and cents: [('32/27', 294), ('7/5', 582), ('47/37', 414), ('3/2', 702)]
+147. start here initial_chord = array([73, 67, 52, 71]), ['C♯' 'G♮' 'E♮' 'B♮']
+final_result = array([ 102,  684,  417, 1119]), round(score,1) = 71.0
+intervals between notes in the chord in ratios and cents: [('9/5', 1017), ('7/5', 582), ('7/6', 267), ('3/2', 702)]
+148. start here initial_chord = array([73, 52, 71, 67]), ['C♯' 'E♮' 'B♮' 'G♮']
+final_result = array([ 102,  418, 1120,  685]), round(score,1) = 71.0
+intervals between notes in the chord in ratios and cents: [('7/5', 583), ('6/5', 316), ('3/2', 702), ('9/7', 435)]
+149. start here initial_chord = array([73, 52, 67, 71]), ['C♯' 'E♮' 'G♮' 'B♮']
+final_result = array([ 102,  418,  685, 1120]), round(score,1) = 71.0
+intervals between notes in the chord in ratios and cents: [('9/5', 1018), ('6/5', 316), ('7/6', 267), ('9/7', 435)]
+150. start here initial_chord = array([71, 73, 67, 52]), ['B♮' 'C♯' 'G♮' 'E♮']
+final_result = array([1120,  102,  734,  418]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('3/2', 702), ('9/5', 1018), ('49/34', 632), ('6/5', 316)]
+151. start here initial_chord = array([71, 73, 52, 67]), ['B♮' 'C♯' 'E♮' 'G♮']
+final_result = array([1120,  102,  418,  734]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('5/4', 386), ('9/5', 1018), ('6/5', 316), ('6/5', 316)]
+152. start here initial_chord = array([71, 67, 73, 52]), ['B♮' 'G♮' 'C♯' 'E♮']
+final_result = array([1120,  734,  102,  418]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('3/2', 702), ('5/4', 386), ('49/34', 632), ('6/5', 316)]
+153. start here initial_chord = array([71, 67, 52, 73]), ['B♮' 'G♮' 'E♮' 'C♯']
+final_result = array([1120,  734,  418,  102]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('9/5', 1018), ('5/4', 386), ('6/5', 316), ('6/5', 316)]
+154. start here initial_chord = array([71, 52, 73, 67]), ['B♮' 'E♮' 'C♯' 'G♮']
+final_result = array([1120,  418,  102,  734]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('5/4', 386), ('3/2', 702), ('6/5', 316), ('49/34', 632)]
+155. start here initial_chord = array([71, 52, 67, 73]), ['B♮' 'E♮' 'G♮' 'C♯']
+final_result = array([1120,  418,  734,  102]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('9/5', 1018), ('3/2', 702), ('6/5', 316), ('49/34', 632)]
+156. start here initial_chord = array([67, 73, 71, 52]), ['G♮' 'C♯' 'B♮' 'E♮']
+final_result = array([ 684,  102, 1071,  369]), round(score,1) = 61.0
+intervals between notes in the chord in ratios and cents: [('6/5', 315), ('7/5', 582), ('7/4', 969), ('3/2', 702)]
+157. start here initial_chord = array([67, 73, 52, 71]), ['G♮' 'C♯' 'E♮' 'B♮']
+final_result = array([ 684,  102,  369, 1071]), round(score,1) = 61.0
+intervals between notes in the chord in ratios and cents: [('5/4', 387), ('7/5', 582), ('7/6', 267), ('3/2', 702)]
+158. start here initial_chord = array([67, 71, 73, 52]), ['G♮' 'B♮' 'C♯' 'E♮']
+final_result = array([ 685, 1071,  102,  369]), round(score,1) = 61.0
+intervals between notes in the chord in ratios and cents: [('6/5', 316), ('5/4', 386), ('7/4', 969), ('7/6', 267)]
+159. start here initial_chord = array([67, 71, 52, 73]), ['G♮' 'B♮' 'E♮' 'C♯']
+final_result = array([ 685, 1071,  369,  102]), round(score,1) = 61.0
+intervals between notes in the chord in ratios and cents: [('7/5', 583), ('5/4', 386), ('3/2', 702), ('7/6', 267)]
+160. start here initial_chord = array([67, 52, 73, 71]), ['G♮' 'E♮' 'C♯' 'B♮']
+final_result = array([ 685,  369,  102, 1071]), round(score,1) = 61.0
+intervals between notes in the chord in ratios and cents: [('5/4', 386), ('6/5', 316), ('7/6', 267), ('7/4', 969)]
+161. start here initial_chord = array([67, 52, 71, 73]), ['G♮' 'E♮' 'B♮' 'C♯']
+final_result = array([ 685,  369, 1071,  102]), round(score,1) = 61.0
+intervals between notes in the chord in ratios and cents: [('7/5', 583), ('6/5', 316), ('3/2', 702), ('7/4', 969)]
+162. start here initial_chord = array([52, 73, 71, 67]), ['E♮' 'C♯' 'B♮' 'G♮']
+final_result = array([ 418,  102, 1120,  734]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('6/5', 316), ('6/5', 316), ('9/5', 1018), ('5/4', 386)]
+163. start here initial_chord = array([52, 73, 67, 71]), ['E♮' 'C♯' 'G♮' 'B♮']
+final_result = array([ 418,  102,  734, 1120]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('3/2', 702), ('6/5', 316), ('49/34', 632), ('5/4', 386)]
+164. start here initial_chord = array([52, 71, 73, 67]), ['E♮' 'B♮' 'C♯' 'G♮']
+final_result = array([ 418, 1120,  102,  734]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('6/5', 316), ('3/2', 702), ('9/5', 1018), ('49/34', 632)]
+165. start here initial_chord = array([52, 71, 67, 73]), ['E♮' 'B♮' 'G♮' 'C♯']
+final_result = array([ 418, 1120,  734,  102]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('6/5', 316), ('3/2', 702), ('5/4', 386), ('49/34', 632)]
+166. start here initial_chord = array([52, 67, 73, 71]), ['E♮' 'G♮' 'C♯' 'B♮']
+final_result = array([ 418,  734,  102, 1120]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('3/2', 702), ('6/5', 316), ('49/34', 632), ('9/5', 1018)]
+167. start here initial_chord = array([52, 67, 71, 73]), ['E♮' 'G♮' 'B♮' 'C♯']
+final_result = array([ 418,  734, 1120,  102]), round(score,1) = 111.0
+intervals between notes in the chord in ratios and cents: [('6/5', 316), ('6/5', 316), ('5/4', 386), ('9/5', 1018)]

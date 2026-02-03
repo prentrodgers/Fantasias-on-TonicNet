@@ -1,0 +1,46 @@
+# start with just one anchored note and see what other notes are chosen by the algorithm
+top_notes = np.array([[9,],[900]]) # start with just one anchored note and see what other notes are chosen by the algorithm for the first time through
+top_notes = np.array([[4,9,1],[402, 900, 86]]) # try 3 notes for 2nd time
+top_notes = np.array([[4,9,1,6],[402, 900, 86, 584]]) # 3rd time through add one more note
+top_notes = np.array([[4,9,1,6,11],[402, 900, 86, 584, 1104]]) # 4th time through add one more note
+top_notes = np.array([[4,9,1,11,6,8],[402, 900, 86, 1104, 584, 788]]) # 5th time through add one more note and move the notes around to prioritize the most used notes. This is the final set of notes that I used for the final version of the piece, since it didn't change any of the values after this run. 4,9,1,11,6,8
+print(f'top_notes after explicitly assigning them: {top_notes = }')
+# 1st time through found these as the most common choices
+# (400, 4, 46) <-- notice there are two notes that represent E, 400 and 402, they will combine to become more common as one in the second run through
+# (1100, 11, 51)
+# (0, 0, 52)
+# (402, 4, 77)
+# (584, 6, 82)
+# (86, 1, 108)
+# (900, 9, 172)
+# 2nd time through:
+# (0, 0, 52)
+# (788, 8, 60)
+# (1104, 11, 70)
+# (584, 6, 94)
+# (86, 1, 169)
+# (900, 9, 172)
+# (402, 4, 174) <-- see how they combined
+# 3rd time through:
+# (788, 8, 60)
+# (1104, 11, 70)
+# (584, 6, 106)
+# (86, 1, 169)
+# (900, 9, 172)
+# (402, 4, 174)
+# 4th time through:
+# (0, 0, 52)
+# (788, 8, 66)
+# (584, 6, 106)
+# (1104, 11, 118)
+# (86, 1, 169)
+# (900, 9, 172)
+# (402, 4, 174)
+# 5th time through:
+# (0, 0, 52)
+# (788, 8, 70)
+# (584, 6, 100)
+# (1104, 11, 122)
+# (86, 1, 169)
+# (900, 9, 170)
+# (402, 4, 174) # make then 4,9,1,11,6,8

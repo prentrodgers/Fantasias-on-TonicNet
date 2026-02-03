@@ -1,0 +1,16 @@
+UnifiedCSD:  new_output.csd
+sorting score ...
+	... done
+--Csound version 6.17 (double samples) 2022-04-08
+[commit: none]
+libsndfile-1.0.31
+graphics suppressed, ascii substituted
+sr = 44100.0, kr = 8820.000, ksmps = 5
+0dBFS level = 32768.0, A4 tuning = 440.0
+orch now loaded
+audio buffered in 256 sample-frame blocks
+sfinit: cannot open /home/prent/Music/sflib/ball6.wav
+inactive allocs returned to freespace
+end of score.		   overall amps:      0.0      0.0
+	   overall samples out of range:        0        0
+1 errors in performance

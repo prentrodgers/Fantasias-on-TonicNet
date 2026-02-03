@@ -1,0 +1,25 @@
+Note: I discovered a bug in one of my tuning function calls and have rewritten this post to reflect the correct results of the exercise.
+
+There is a concept in deep learning called “temperature”. It’s used to control the amount of stochasticity (randomness) in the sampling process.  If you want wild experimentation, you raise the temperature. If you want sober, boring results, you lower the temperature. 
+
+I have a control lever in my auto just intonation tuning algorithm called ratio_factor, which has some of the same effect as temperature. The algorithm optimizes two goals at once: use the lowest possible numbers for the numerator and denominator of the ratios in an interval, and simultaneously try to stay as close as possible to the 12 TET note. The variable ratio_factor causes it to favor one goal at the expense of the other. If ratio_factor is high, then the algorithm will work hard to find a ratio with low numbers for the numerator and denominator. It does this in an optimization process where it evaluates the ratio after multiplying the sum of the numerator and denominator by the ratio_factor. If the ratio_factor is high, it tends to penalize large number ratios and favor small number ratios, at the expense of straying far from 12 TET note.  If ratio_factor is low, then the size of the ratios is less important in the optimization, as it tries to stay close to 12 TET, even if that means choosing a ratio with high numbers in the numerator and denominator. 
+
+Today’s post shows how that affects the automatic just intonation process. I chose a short section from the Bach chorale bwv245.14, "Jesu Leiden, Pein und Tod" (Suffering, pain and death of Jesus). I pulled the chorale from the Music21 corpus, which create an array of 4-note chords, one for each sixteenth note in time. There are a total of 256 chords in the piece. I chose the chords from 160 through 224, which covers the 11th measure to the 14th measure. 
+
+
+
+I ran this section of the chorale through the tuning model using values for ratio_factor of between 0.125 and 2. These values cause the algorithm to favor ratios close to 12 TET when low and favor ratios using low numbers for numerator and denominator when high.
+
+Here is the passage with ratio_factor set to 0.125. It’s still just intonation, but it’s open to ratios with high numbers for numerator and denominator, since the primary optimization is on closeness to 12 tone equal. I calculate the sum of all the numerators and denominators in all the intervals in all the chords in this passage, and I get a score of 3,325. Most major thirds are 24/19, which is close to the 12TET major third. The minor third is 25/21 at 302 cents. The tritone is 24/17 at 597 cents. Since it sounds so much like 12 TET, it’s not too jarring to the Western sensibilities. You might say the temperature of this rendition is cold. I would call it sweet but with low interestingness. But it is Just Intonation, in the sense that all the intervals are ratios. Not low number ratios, but ratios non-the-less.
+
+Listen here:
+
+Here is the passage with ratio_factor set to 2.0 which is 16 times higher than the previous version. The major thirds are 5/4, the minor thirds 6/5 or 7/6. The tritone is 7/5 at 582 cents, compared to the 597 cents of the previous version. The sum of the ratios in all the chords is 1,377 which is around 40% lower than the previous version. Chord 44, which is F♯ for a dotted quarter note in the soprano part, is turned into a quarter note at 584 cents and an eighth note at 606 cents. I have code that tries to keep important notes from moving about, but it thinks keeping the B♮ on 1104 cents is more important than keeping the F♯ at 584 cents. Since B♮ is the most common note in the chorale, I didn’t want to do that. We are left with that artifact of the choices my algorithm made. 
+
+Listen here:
+
+Here is the same passage with ratio_factor set to 0.75. The total sum of the numerators and denominators is 1,635, still relatively low compared to the ratio_factor of 0.125 in the first example. Major thirds are 5/4, minor thirds are 6/5, 7/6 and 25/21 at 302 cents. The latter is caused by the distance from 12 TET having more importance than low number ratios. Tritones are 49/34 at 632 cents. Instead of 9/8 major seconds at 204 cents, we have lots of 10/9 at 182 cents.
+
+Listen here:
+
+This experiment shows the flexibility of the algorithm to produce a variety of flavors of just intonation, all automatically. Here are 0.75, 1.0, and 2.0 for comparison.
